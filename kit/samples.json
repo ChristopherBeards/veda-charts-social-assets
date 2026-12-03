@@ -1,0 +1,154 @@
+[
+  {
+    "file": "01-moon-diwali-new-moon.png",
+    "template": "moonCard",
+    "data": {
+      "phase": "new",
+      "palette": "carina",
+      "kicker": "Diwali new moon",
+      "title": "Amavasya in Vishakha",
+      "subtitle": "The darkest night of Kartika, and the night the lamps go on.",
+      "facts": [
+        [
+          "Exact",
+          "Mon, Nov 9 · 2:02 AM ET"
+        ],
+        [
+          "Sign",
+          "Tula (Libra)"
+        ],
+        [
+          "Nakshatra",
+          "Vishakha, pada 1"
+        ],
+        [
+          "Lakshmi Puja",
+          "Sun, Nov 8, after sunset"
+        ]
+      ]
+    }
+  },
+  {
+    "file": "02-nakshatra-vishakha.png",
+    "template": "nakshatraCard",
+    "data": {
+      "number": 16,
+      "palette": "rosette",
+      "meaning": "the forked branch",
+      "name": "Vishakha",
+      "span": "20°00′ Tula to 3°20′ Vrischika",
+      "facts": [
+        [
+          "Ruler",
+          "Jupiter"
+        ],
+        [
+          "Deity",
+          "Indra-Agni"
+        ],
+        [
+          "Symbol",
+          "Triumphal arch, potter's wheel"
+        ],
+        [
+          "Drive",
+          "Dharma"
+        ]
+      ]
+    }
+  },
+  {
+    "file": "03a-list-cover.png",
+    "template": "listCover",
+    "data": {
+      "palette": "lagoon",
+      "kicker": "Moon sign edition",
+      "title": "What your Moon sign needs after a long week",
+      "subtitle": "Read this for your Moon sign, not your Sun sign. Your birth time decides it."
+    }
+  },
+  {
+    "file": "03b-list-slide-1.png",
+    "template": "listSlide",
+    "data": {
+      "palette": "lagoon",
+      "kicker": "Your Moon sign needs",
+      "page": "1 / 2",
+      "items": [
+        [
+          "Mesha",
+          "Aries",
+          "Something physical. A hard walk, or a loud song in the car."
+        ],
+        [
+          "Vrishabha",
+          "Taurus",
+          "A real meal, a soft blanket, nowhere to be."
+        ],
+        [
+          "Mithuna",
+          "Gemini",
+          "A long call with the friend who gets your jokes."
+        ],
+        [
+          "Karka",
+          "Cancer",
+          "Home. Your people, your kitchen, your bed."
+        ],
+        [
+          "Simha",
+          "Leo",
+          "To hear that someone noticed."
+        ],
+        [
+          "Kanya",
+          "Virgo",
+          "Fifteen minutes to clean one drawer. Then actual rest."
+        ]
+      ]
+    }
+  },
+  {
+    "file": "04-quote-photo.png",
+    "template": "quoteCard",
+    "data": {
+      "photo": "bg/example-nebula.jpg",
+      "photoPos": "50% 40%",
+      "photoCredit": "Image: NASA/JPL-Caltech",
+      "kicker": "For Diwali",
+      "text": "Light one lamp for the thing you want to grow this year."
+    }
+  },
+  {
+    "file": "05-transit-classic.png",
+    "template": "transitCard",
+    "data": {
+      "classic": true,
+      "kicker": "Friday, Nov 13",
+      "planets": [
+        "mercury",
+        "venus"
+      ],
+      "title": "Mercury and Venus turn direct",
+      "subtitle": "Both stop moving backward on the same day. Yes, it's Friday the 13th.",
+      "facts": [
+        [
+          "Mercury",
+          "10:54 AM ET · 10°48′ Tula"
+        ],
+        [
+          "Venus",
+          "7:29 PM ET · 28°38′ Kanya"
+        ],
+        [
+          "Venus back in Tula",
+          "Sun, Nov 22"
+        ],
+        [
+          "Mercury into Vrischika",
+          "Wed, Dec 2"
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "vedacharts-social-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VedaCharts social card templates (HTML + Playwright) and sky calculations",
+  "scripts": {
+    "render": "node render.js samples.json out/"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.0.0",
+    "@fontsource/inter": "^5.0.0"
+  }
+}
