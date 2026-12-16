@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Cinzel;font-weight:500;src:url(node_modules/@fontsource/cinzel/files/cinzel-latin-500-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:700;src:url(node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050a1c;color:#f3ecdc;font-family:Inter,sans-serif}
+#sky{position:absolute;left:-270px;top:-60px;width:1632px;height:2040px;object-fit:cover}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,28,.5),rgba(5,10,28,.3) 30%,rgba(5,10,28,.45) 70%,rgba(5,10,28,.8))}
+#dark{position:absolute;inset:0;background:#070c22}
+.scene{position:absolute;inset:0;opacity:0}
+.mid{position:absolute;left:80px;right:80px;text-align:center}
+.h{font-family:Cinzel;font-weight:700;line-height:1.1;text-wrap:balance;text-shadow:0 3px 30px rgba(5,10,28,.9)}
+.k{font-weight:500;font-size:32px;letter-spacing:.26em;text-transform:uppercase;color:#f4b942}
+.cap{font-weight:500;font-size:52px;line-height:1.3;text-wrap:balance;text-shadow:0 2px 20px rgba(5,10,28,.95)}
+.row{position:absolute;left:84px;width:880px;height:172px}
+.pair{display:flex;align-items:center;font-family:Cinzel;font-weight:700;font-size:54px;line-height:1.15}
+.pair .was{width:400px;color:#c3cae2}
+.pair .ar{width:76px;flex:none}
+.pair .now{color:#f4b942}
+.quip{font-size:37px;line-height:1.35;margin-top:8px;color:#f3ecdc}
+.line{position:absolute;left:0;right:0;bottom:12px;height:1px;background:rgba(244,185,66,.25)}
+.mark{position:absolute;left:0;right:0;top:170px;text-align:center;font-family:Cinzel;font-weight:500;font-size:30px;letter-spacing:.42em;text-indent:.42em;color:rgba(244,185,66,.8)}
+</style></head><body>
+<img id="sky" alt=""><div class="veil"></div><div id="dark"></div>
+<div class="mark">VEDACHARTS</div>
+<div class="scene" id="s1"><div class="mid" style="top:620px"><div class="k" id="kick"></div><div class="h" id="hook" style="font-size:112px;margin-top:40px"></div></div></div>
+<div class="scene" id="s2"><svg id="wheel" width="1080" height="1000" viewBox="0 0 1080 1000" style="position:absolute;left:0;top:270px"></svg>
+  <div class="mid cap" id="cap" style="top:1270px"></div></div>
+<div class="scene" id="s3"><div style="position:absolute;left:84px;width:880px;top:262px;display:flex;font-weight:500;font-size:31px;letter-spacing:.14em;text-transform:uppercase;color:#d3d8ec"><span id="colA" style="width:476px"></span><span id="colB"></span></div><div id="rows"></div></div>
+<div class="scene" id="s5"><div id="pts"></div><div id="ticks" style="position:absolute;left:0;right:0;top:1390px;display:flex;justify-content:center;gap:18px"></div></div>
+<div class="scene" id="s4"><div class="mid" style="top:640px"><div class="h" id="end1" style="font-size:88px"></div><div class="cap" id="end2" style="margin-top:56px;font-size:50px"></div><div class="h" id="end3" style="margin-top:14px;font-size:66px;color:#f4b942"></div></div></div>
+<script>
+const $=i=>document.getElementById(i), clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=clamp(x);return 1-Math.pow(1-x,3)}, inout=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const N="Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces".split(" "), GL=[..."♈♉♊♋♌♍♎♏♐♑♒♓"];
+let S;
+// sit each symbol in the middle of its slot by its drawn shape, not its line box
+const cx2=document.createElement('canvas').getContext('2d'); const off={};
+function glyph(ch,x,y,size,fill,op=1){const key=ch+size;if(!off[key]){cx2.font=`${size}px "DejaVu Sans","Apple Symbols",sans-serif`;const m=cx2.measureText(ch+'︎');off[key]=[(m.actualBoundingBoxRight-m.actualBoundingBoxLeft)/2,(m.actualBoundingBoxAscent-m.actualBoundingBoxDescent)/2]}
+ const o=off[key];return `<text x="${x-o[0]}" y="${y+o[1]}" font-size="${size}" fill="${fill}" opacity="${op}" style="font-family:'DejaVu Sans','Apple Symbols',sans-serif">${ch}&#xFE0E;</text>`}
+const C0=[540,520], SUN=130; // Sun at 10° Leo in the Western zodiac
+const P=(l,r)=>{const a=(-90-(l-SUN))*Math.PI/180;return [C0[0]+r*Math.cos(a),C0[1]+r*Math.sin(a)]};
+function sector(l0,r0,r1,fill){const a=P(l0,r1),b=P(l0+30,r1),c=P(l0+30,r0),d=P(l0,r0);return `<path d="M${a} A${r1} ${r1} 0 0 0 ${b} L${c} A${r0} ${r0} 0 0 1 ${d} Z" fill="${fill}"/>`}
+function wheel(shift,show){let s='';const R=[190,300,425];
+ for(let i=0;i<12;i++){const w=i*30,v=i*30+shift;const litW=Math.floor(SUN/30)===i,litV=Math.floor((((SUN-shift)%360)+360)%360/30)===i;
+  s+=sector(w,R[0],R[1],litW?'rgba(243,236,220,.92)':'rgba(12,20,56,.72)');s+=sector(v,R[1]+8,R[2],litV?'#f4b942':'rgba(12,20,56,.72)');
+  for(const [l,a,b,c] of [[w,R[0],R[1],'rgba(243,236,220,.35)'],[v,R[1]+8,R[2],'rgba(244,185,66,.5)']]){const p=P(l,a),q=P(l,b);s+=`<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="2"/>`}
+  let g=P(w+15,(R[0]+R[1])/2);s+=glyph(GL[i],g[0],g[1],50,litW?'#0b1533':'#d3d8ec');g=P(v+15,(R[1]+8+R[2])/2);s+=glyph(GL[i],g[0],g[1],60,litV?'#0b1533':'#f4b942')}
+ for(const [r,c] of [[R[0],'rgba(243,236,220,.5)'],[R[1],'rgba(243,236,220,.5)'],[R[1]+8,'#f4b942'],[R[2],'#f4b942']])s+=`<circle cx="${C0[0]}" cy="${C0[1]}" r="${r}" fill="none" stroke="${c}" stroke-width="2.5"/>`;
+ const t=P(SUN,R[2]+46);s+=`<circle cx="${t[0]}" cy="${t[1]}" r="46" fill="url(#halo)"/><circle cx="${t[0]}" cy="${t[1]}" r="23" fill="#ffd877"/>`;
+ const sg=N[Math.floor((((SUN-shift)%360)+360)%360/30)];
+ s+=`<text x="540" y="478" text-anchor="middle" font-family="Inter" font-weight="500" font-size="30" fill="#d3d8ec">Western</text><text x="540" y="524" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="44" fill="#f3ecdc">Leo</text>
+ <text x="540" y="582" text-anchor="middle" font-family="Inter" font-weight="500" font-size="30" fill="#d3d8ec">Vedic</text><text x="540" y="630" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="44" fill="#f4b942">${sg}</text>`;
+ $('wheel').innerHTML=`<defs><radialGradient id="halo"><stop offset="35%" stop-color="#ffd877" stop-opacity=".65"/><stop offset="100%" stop-color="#ffd877" stop-opacity="0"/></radialGradient></defs>`+s}
+const ARROW='<svg width="44" height="28" viewBox="0 0 44 28"><path d="M2 14H40M28 3L40 14L28 25" stroke="#f4b942" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+// T: when each scene starts, in seconds. Built from the spec by init().
+let T={};
+function init(spec){S=spec;const shift=S.design==='signShift';
+ $('kick').textContent=S.kicker;$('hook').textContent=S.hook;if(S.hookSize)$('hook').style.fontSize=S.hookSize+'px';
+ $('end1').textContent=S.end[0];$('end2').textContent=S.end[1]||'';$('end3').textContent=S.end[2]||'';
+ let t=2.2;T={};
+ if(shift){T.wheel=t;t+=6.2}
+ if(S.rows){T.list=t;t+=5.8;T.list2=t;t+=5.8;T.rowsEnd=t;
+  $('colA').textContent=shift?'You thought':(S.listTitle||'');$('colB').textContent=shift?'Most likely':'';if(!shift){$('colA').style.width='auto';$('colA').style.color='#f4b942'}
+  $('rows').innerHTML=S.rows.map((r,i)=>`<div class="row" id="r${i}" style="top:${330+(i%6)*186}px"><div class="pair">${shift?`<span class="was">${N[i]}</span><span class="ar">${ARROW}</span><span class="now">${N[(i+11)%12]}</span>`:`<svg width="76" height="64" viewBox="0 0 76 64" style="flex:none">${glyph(GL[i],28,32,52,'#f4b942')}</svg><span class="now" style="color:#f3ecdc">${N[i]}</span>`}</div><div class="quip"></div><div class="line"></div></div>`).join('');
+  S.rows.forEach((r,i)=>$('r'+i).querySelector('.quip').textContent=r)}
+ if(S.points){T.pts=S.points.map(p=>{const at=t;t+=Math.max(2.8,(p.title+' '+p.text).split(/\s+/).length/3.2);return at});T.ptsEnd=t;
+  $('pts').innerHTML=S.points.map((p,i)=>`<div class="mid" id="p${i}" style="top:560px;height:760px;display:flex;flex-direction:column;justify-content:center"><div class="h" style="font-size:88px;color:#f4b942"></div><div class="cap" style="margin-top:44px;font-size:56px"></div></div>`).join('');
+  S.points.forEach((p,i)=>{$('p'+i).children[0].textContent=p.title;$('p'+i).children[1].textContent=p.text});
+  $('ticks').innerHTML=S.points.map((p,i)=>`<i id="k${i}" style="display:block;width:64px;height:5px;border-radius:3px;background:#f4b942"></i>`).join('')}
+ T.end=t;T.len=t+3.2;
+ // what reel.js needs: length, moments for the bells, and one still per scene to look at
+ const bells=[[.02,440,.16],[T.end+.05,440,.2],[T.end+.3,659.25,.14]],stills=[1];
+ if(shift){bells.push([T.wheel,554.37,.12],[T.wheel+3,659.25,.2]);stills.push(T.wheel+1,T.wheel+3.1,T.wheel+5.5)}
+ if(S.rows){for(const b of [T.list,T.list2])[440,493.88,554.37,659.25,739.99,880].forEach((f,k)=>bells.push([b+.15+k*.3,f,.11]));stills.push(T.list+4,T.list2+4)}
+ if(S.points)T.pts.forEach((a,i)=>{bells.push([a+.05,[493.88,554.37,659.25,739.99,880][i%5],.15]);stills.push(a+1.8)});
+ stills.push(T.end+2);return {len:T.len,bells,stills}}
+const win=(t,a,b,f=.35)=>Math.min(ease((t-a)/f),1-ease((t-(b-f))/f));
+function seek(t){
+ $('sky').style.transform=`translate(${-40+t*3.2}px,${-30+t*1.6}px) scale(${1.02+t*.003})`;
+ $('s1').style.opacity=1-ease((t-1.95)/.25);$('s1').style.transform=`scale(${1+t*.012})`;
+ if(T.wheel){const w=win(t,T.wheel,T.wheel+6.2,.3);$('s2').style.opacity=w;
+  if(w>0){const q=t-T.wheel;wheel(24*inout((q-2.2)/1.8));const c=q<2.05?0:q<4.3?1:2;$('cap').textContent=S.wheel[c];$('cap').style.opacity=c===2?ease((q-4.3)/.3):win(q,[0,2.05][c],[2.05,4.3][c],.22)}}
+ let dim=0;
+ if(S.rows){const o=win(t,T.list,T.rowsEnd,.3);$('s3').style.opacity=o;dim=o;
+  for(let i=0;i<12;i++){const h=i>5,a=(h?T.list2:T.list)+.1+(i%6)*.3,v=ease((t-a)/.4)*(h?1:1-ease((t-(T.list2-.25))/.25));const e=$('r'+i);e.style.opacity=v;e.style.transform=`translateY(${(1-ease((t-a)/.45))*26}px)`}}
+ if(S.points){const o=win(t,T.pts[0],T.ptsEnd,.3);$('s5').style.opacity=o;dim=o;
+  S.points.forEach((p,i)=>{const a=T.pts[i],b=T.pts[i+1]||T.ptsEnd+1,e=$('p'+i);e.style.opacity=win(t,a,b,.28);e.style.transform=`translateY(${(1-ease((t-a)/.45))*26}px)`;$('k'+i).style.opacity=t>=a?1:.28})}
+ $('dark').style.opacity=.5*dim;
+ $('s4').style.opacity=ease((t-T.end)/.3);$('s4').style.transform=`translateY(${(1-ease((t-T.end)/.5))*24}px)`;
+}
+// text must stay inside the area the Reels buttons and caption leave clear
+function outside(){const bad=[];document.querySelectorAll('.scene').forEach(s=>{if(+s.style.opacity<.5)return;s.querySelectorAll('div,span').forEach(e=>{
+ if(![...e.childNodes].some(n=>n.nodeType===3&&n.textContent.trim()))return;let o=1;for(let p=e;p&&p!==s;p=p.parentElement)o*=p.style.opacity===''?1:+p.style.opacity;if(o<.5)return;
+ const g=document.createRange();g.selectNodeContents(e);const r=g.getBoundingClientRect();if(r.left<60||r.right>1010||r.top<200||r.bottom>1500)bad.push(e.textContent.slice(0,50)+` [${[r.left,r.top,r.right,r.bottom].map(Math.round)}]`)})
+ const row=[...s.querySelectorAll('.quip')].filter(q=>q.getBoundingClientRect().height>60&&q.textContent);row.forEach(q=>bad.push('runs to two lines: '+q.textContent))});return bad}
+</script></body></html>
