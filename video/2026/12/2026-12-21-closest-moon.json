@@ -1,0 +1,179 @@
+{
+ "look": "sky",
+ "file": "2026-12-21-closest-moon",
+ "seed": 1,
+ "len": 24.6,
+ "when": "2026-12-23T21:12:00Z",
+ "lat": 40.7,
+ "lon": -74,
+ "ground": "snow",
+ "treeDeg": 0.62,
+ "snowfall": true,
+ "moonMin": 62,
+ "day": [
+  [
+   0,
+   0.36
+  ],
+  [
+   3.4,
+   0.3
+  ],
+  [
+   7.6,
+   0.22
+  ],
+  [
+   10.4,
+   0
+  ],
+  [
+   19.4,
+   0
+  ],
+  [
+   21.4,
+   0.3
+  ]
+ ],
+ "cam": [
+  {
+   "t": 0,
+   "look": "Moon",
+   "y": 820,
+   "zoom": 330
+  },
+  {
+   "t": 3.8,
+   "look": "Moon",
+   "y": 820,
+   "zoom": 330,
+   "when": "2026-12-23T21:17:00Z"
+  },
+  {
+   "t": 7.2,
+   "look": "Moon",
+   "y": 820,
+   "zoom": 330,
+   "when": "2026-12-23T21:17:00Z"
+  },
+  {
+   "t": 10.6,
+   "look": "Moon",
+   "y": 1090,
+   "x": 440,
+   "zoom": 14.2,
+   "when": "2026-12-24T01:00:00Z"
+  },
+  {
+   "t": 18.8,
+   "look": "Moon",
+   "y": 1090,
+   "x": 440,
+   "zoom": 14.6,
+   "when": "2026-12-24T01:10:00Z"
+  },
+  {
+   "t": 21.2,
+   "look": "Moon",
+   "y": 900,
+   "zoom": 300,
+   "when": "2026-12-23T21:17:00Z"
+  },
+  {
+   "t": 24.6,
+   "look": "Moon",
+   "y": 860,
+   "zoom": 320,
+   "when": "2026-12-23T21:20:00Z"
+  }
+ ],
+ "split": {
+  "from": 3.7,
+  "to": 7.6,
+  "y": 930,
+  "px": 840,
+  "left": {
+   "km": 406136
+  },
+  "right": {
+   "km": 356738
+  }
+ },
+ "figures": [
+  {
+   "name": "taurus",
+   "at": 10.4,
+   "to": 18.6
+  },
+  {
+   "name": "gemini",
+   "at": 11.2,
+   "to": 18.6
+  }
+ ],
+ "labels": [
+  {
+   "text": "May",
+   "at": 4.3,
+   "to": 7.5,
+   "x": 300,
+   "y": 1400
+  },
+  {
+   "text": "Wednesday",
+   "at": 4.3,
+   "to": 7.5,
+   "x": 780,
+   "y": 1400
+  },
+  {
+   "text": "Taurus",
+   "of": "taurus",
+   "dx": 0,
+   "dy": 230,
+   "at": 11.4,
+   "to": 18.4
+  },
+  {
+   "text": "Gemini",
+   "of": "gemini",
+   "dx": 0,
+   "dy": 195,
+   "at": 12.2,
+   "to": 18.4
+  }
+ ],
+ "words": [
+  {
+   "from": 0,
+   "to": 3.4,
+   "text": "The closest full Moon of 2026 is Wednesday."
+  },
+  {
+   "from": 3.9,
+   "to": 7.5,
+   "text": "It looks 14% wider than the one in May."
+  },
+  {
+   "from": 9.6,
+   "to": 12.6,
+   "text": "Find it between the Bull and the Twins."
+  },
+  {
+   "from": 12.9,
+   "to": 16.2,
+   "text": "In Vedic astrology, the Moon is your mind."
+  },
+  {
+   "from": 16.4,
+   "to": 19.4,
+   "text": "This one’s in Gemini, the sign of talking."
+  },
+  {
+   "from": 20.8,
+   "to": 24.6,
+   "text": "So call someone and go look at it together.<small>Wednesday, December 23.<br>Look east at dusk.</small>"
+  }
+ ]
+}

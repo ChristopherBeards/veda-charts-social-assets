@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fat;src:url(../node_modules/@fontsource/abril-fatface/files/abril-fatface-latin-400-normal.woff2)}
+@font-face{font-family:Std;src:url(../node_modules/@fontsource/old-standard-tt/files/old-standard-tt-latin-400-normal.woff2)}
+@font-face{font-family:Std;font-style:italic;src:url(../node_modules/@fontsource/old-standard-tt/files/old-standard-tt-latin-400-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;font-family:Fat}
+#stage{position:absolute;inset:0;overflow:hidden}.sheet{position:absolute;left:-80px;top:-80px;width:1240px;height:2080px;box-shadow:0 0 50px rgba(20,10,0,.5)}
+.tex{position:absolute;inset:0;background:url(art/paper.jpg);background-size:1200px 2133px;mix-blend-mode:multiply;z-index:9}
+.cut{position:absolute;filter:drop-shadow(0 3px 2px rgba(30,15,5,.45)) drop-shadow(10px 22px 18px rgba(30,15,5,.38));transform-origin:50% 55%}
+.cut>*{display:block;width:100%}.t{position:absolute;line-height:.98;letter-spacing:-.005em;transform-origin:0 50%}.t.italic{font-family:Std;font-style:italic;line-height:1.1}
+.strip{position:absolute;height:410px;left:0;filter:drop-shadow(4px 12px 10px rgba(30,15,5,.35))}.blk{position:absolute;top:0;height:410px;width:620px;overflow:hidden;border-right:5px solid #f7f0e0}
+.blk b{position:absolute;left:28px;top:20px;font-weight:400;font-size:64px}.blk img{position:absolute}
+.tag{position:absolute;left:76px;font-family:Std;font-style:italic;font-size:62px;line-height:1.1}
+</style></head><body><div id="stage"><div id="sheets"></div><div id="strips"></div><div id="arts"></div><div id="words"></div><div class="tex"></div></div>
+<script src="meta.js"></script><script src="common.js"></script><script>
+const SIGNS='aries taurus gemini cancer leo virgo libra scorpio sagittarius capricorn aquarius pisces'.split(' ');
+const TINT={aries:'#b3341f',taurus:'#d9795d',gemini:'#e8b23f',cancer:'#a9cdd2',leo:'#15535f',virgo:'#d98a7a',libra:'#6d5a94',scorpio:'#eec25a',sagittarius:'#2b4a7a',capricorn:'#8c3b4a',aquarius:'#c9b7df',pisces:'#e58f7b'};
+const light=h=>{const n=parseInt(h.slice(1),16);return((n>>16)*.3+(n>>8&255)*.59+(n&255)*.11)>135},INK='#1d1a16',CREAM='#f8efdb',GOLD='#e8b23f';
+const cap=s=>s[0].toUpperCase()+s.slice(1);let SC=[],LEN=0,pose=0;
+const ray=(n,r,q,w)=>{let d='';for(let i=0;i<n;i++){const a=i*2*Math.PI/n,o=i%2?q:r;d+=`${i?'L':'M'}${Math.cos(a-w)*62} ${Math.sin(a-w)*62}L${Math.cos(a)*o} ${Math.sin(a)*o}L${Math.cos(a+w)*62} ${Math.sin(a+w)*62}`}return d+'Z'};
+function shape(a){const w=a.what;
+ if(META[w])return`<img src="${art(w)}">`;
+ if(w==='sun')return`<svg viewBox="-115 -115 230 230"><path d="${ray(16,106,74,.13)}" fill="${a.color||GOLD}" stroke="${CREAM}" stroke-width="7" stroke-linejoin="round"/><circle r="58" fill="#f3c95d" stroke="#8a5a12" stroke-width="2.5"/><circle cx="-19" cy="-9" r="5" fill="#5a3508"/><circle cx="19" cy="-9" r="5" fill="#5a3508"/><path d="M-20 17Q0 31 20 17" stroke="#5a3508" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`;
+ if(w==='moon'){const p=a.phase??.25,x=Math.cos(2*Math.PI*p)*96,wax=p<=.5;return`<svg viewBox="-115 -115 230 230"><circle r="106" fill="${CREAM}"/><circle r="98" fill="#33405e"/><path d="M0 -96A96 96 0 0 ${wax?1:0} 0 96A${Math.abs(x)} 96 0 0 ${(x>0)===wax?0:1} 0 -96Z" fill="${a.color||'#f0e3bd'}"/></svg>`}
+ if(w==='star')return`<svg viewBox="-115 -115 230 230"><path d="${Array.from({length:16},(_,i)=>{const r=i%2?38:104,b=i*Math.PI/8;return`${i?'L':'M'}${Math.sin(b)*r} ${-Math.cos(b)*r}`}).join('')}Z" fill="${a.color||GOLD}" stroke="${CREAM}" stroke-width="7" stroke-linejoin="round"/></svg>`;
+ if(w==='disc')return`<svg viewBox="-115 -115 230 230"><circle r="108" fill="${CREAM}"/><circle r="99" fill="${a.color||'#b3341f'}"/>${a.bands?`<g clip-path="circle(99px at 0 0)" fill="rgba(255,255,255,.22)"><rect x="-110" y="-58" width="220" height="20"/><rect x="-110" y="-14" width="220" height="34"/><rect x="-110" y="46" width="220" height="16"/></g>`:''}${a.ring?`<ellipse rx="113" ry="26" fill="none" stroke="${a.ring}" stroke-width="11" transform="rotate(-14)"/>`:''}</svg>`;
+ if(w==='label')return`<div style="font-family:Std;font-style:italic;font-size:${a.size||62}px;line-height:1.1;white-space:nowrap;width:max-content;padding:14px 34px 20px;background:${a.color||CREAM};color:${light(a.color||CREAM)?INK:CREAM}">${a.text}</div>`;
+ if(w==='wheel'){let g='';for(let i=0;i<12;i++){const p=q=>[Math.cos(q*R)*108,Math.sin(q*R)*108],[x,y]=p(i*30-90),[u,v]=p(i*30-60);g+=`<path d="M0 0L${x} ${y}A108 108 0 0 1 ${u} ${v}Z" fill="${a.only&&!a.only.includes(SIGNS[i])?'#d8cbb0':TINT[SIGNS[i]]}" stroke="${CREAM}" stroke-width="2.5"/>`}return`<svg viewBox="-115 -115 230 230"><circle r="112" fill="${CREAM}"/>${g}<circle r="30" fill="${CREAM}"/></svg>`}
+ throw Error('unknown art: '+w)}
+async function init(spec){let t0=0,H='',A='',T='',ev=[];
+ spec.scenes.forEach((s,i)=>{s.t0=t0;s.t1=t0+=s.dur;s.ink=s.ink||(light(s.bg)?INK:CREAM);H+=`<div class="sheet" id="s${i}" style="background:${s.bg}"></div>`;
+  (s.art||[]).forEach((a,j)=>{a.id=`a${i}_${j}`;a.at=a.at??.15;A+=`<div class="cut" id="${a.id}" style="width:${a.w}px${a.what==='label'?';width:max-content':''}">${shape(a)}</div>`});
+  (s.words||[]).forEach((w,j)=>{w.id=`w${i}_${j}`;w.at=w.at??0;T+=`<div class="t ${w.style||''}" id="${w.id}" style="left:${w.x??76}px;top:${w.y}px;width:${w.w??928}px;font-size:${w.size}px;color:${w.color||s.ink}${w.lh?';line-height:'+w.lh:''}${w.align?';text-align:'+w.align:''}">${w.text}</div>`});
+  if(s.strips){const z=s.strips,k=SIGNS.indexOf(z.sign);s.strips.k=k;$('strips').innerHTML+=`<div id="g${i}"><div class="tag" id="tw${i}" style="top:${z.y-82}px;color:${s.ink}">${z.top||'Western'}</div><div class="tag" id="te${i}" style="top:${z.y+448}px;color:${s.ink}">${z.bottom||'Vedic'}</div>`+['w','e'].map((q,n)=>`<div class="strip" id="${q}${i}" style="top:${z.y+n*530}px">`+[-2,-1,0,1].map(d=>{const nm=SIGNS[(k+d+12)%12],m=META[nm].size,f=Math.min(440/m[0],340/m[1]);return`<div class="blk" style="left:${540-(z.at??10)/30*620+d*620}px;background:${TINT[nm]};color:${light(TINT[nm])?INK:CREAM}"><img src="${art(nm)}" style="width:${m[0]*f}px;right:24px;bottom:18px"><b>${cap(nm)}</b></div>`}).join('')+'</div>').join('')+`<div id="pin${i}" style="position:absolute;left:536px;top:${z.y}px;width:8px;height:950px;background:#c43f2c;box-shadow:3px 5px 5px rgba(30,15,5,.4)"></div><div class="cut" id="sun${i}" style="left:425px;top:${z.y-140}px;width:230px">${shape({what:'sun'})}</div></div>`}
+  if(i)ev.push({k:'slide',t:s.t0,d:.4});else ev.push({k:'thud',t:.02});
+  for(const a of s.art||[]){if(a.in!=='none')ev.push(a.in==='rise'||a.in==='spin'?{k:'slide',t:s.t0+a.at,d:.4}:{k:'thud',t:s.t0+a.at+.12});if(a.out)ev.push({k:'slide',t:s.t0+a.outAt,d:.5})}
+  for(const w of s.words||[])if(w.at>.1)ev.push({k:'thud',t:s.t0+w.at+.06,g:.6});if(s.strips)ev.push({k:'slide',t:s.t0+(s.strips.slideAt??2.8),d:1.9,g:1.3});if(i)ev.push({k:'snip',t:s.t0-.25})});
+ LEN=t0;SC=spec.scenes;$('sheets').innerHTML=H;$('arts').innerHTML=A;$('words').innerHTML=T;await ready();
+ // four little plucked tunes, so two in a row don't sound the same
+ const N={a:[[220,0,329.6,0,261.6,329.6,0,293.7,196,0,293.7,0,246.9,293.7,0,261.6],[110,98]],b:[[293.7,0,0,370,0,440,370,0,329.6,0,0,392,0,493.9,392,0],[146.8,110]],c:[[196,246.9,293.7,0,392,0,293.7,246.9,174.6,220,261.6,0,349.2,0,261.6,220],[98,87.3]],d:[[261.6,0,311.1,392,0,311.1,0,261.6,233.1,0,293.7,349.2,0,293.7,0,233.1],[130.8,116.5]]}[spec.tune||'a'],st=spec.beat||.25;
+ for(let i=0;i*st<LEN-.6;i++){const f=N[0][i%16];if(f)ev.push({k:'pluck',t:.05+i*st,f,g:.62,p:i%2?.3:-.3});if(i%4===0)ev.push({k:'pluck',t:.05+i*st,f:N[1][i%16<8?0:1],g:.8})}
+ return{len:LEN,ev}}
+// cut paper is moved by hand: each pose is held for a few frames, and sits a little differently each time
+const jit=(k,a)=>(((Math.sin(pose*12.9898+k*78.233)*43758.5453)%1+1)%1-.5)*a;
+const MOVE={still:()=>[0,0,0],sway:t=>[0,0,Math.sin(t*5)*2.4],scuttle:t=>[Math.sin(t*4)*34,0,Math.sin(t*9)*3],bob:t=>[0,Math.sin(t*4)*16,Math.sin(t*2)*1.5],charge:t=>[Math.max(0,Math.sin(t*3.2))*46,Math.abs(Math.sin(t*6.4))*-14,Math.sin(t*6.4)*2.5],spin:t=>[0,0,t*14],drift:t=>[t*16,0,0]};
+function seek(real){const t=Math.floor(real*12+1e-6)/12;pose=Math.floor(real*6);let cur=SC.length-1;while(cur&&t<SC[cur].t0)cur--;
+ SC.forEach((s,i)=>{const e=$('s'+i),p=i?out3((t-s.t0)/.38):1,q=1-p,m={right:[1320,90,7],left:[-1320,60,-6],up:[40,2100,4],down:[-40,-2100,-4],none:[0,0,0]}[s.enter||'right'];e.style.display=t>=s.t0&&i>=cur-1?'block':'none';e.style.transform=`translate(${q*m[0]}px,${q*m[1]}px) rotate(${q*m[2]}deg)`;
+  const live=i===cur&&(i===0||t>=s.t0+.1);
+  for(const[j,a]of(s.art||[]).entries()){const e=$(a.id),u=t-s.t0-a.at;if(!live||(u<0&&a.in!=='none')){e.style.display='none';continue}e.style.display='block';const p=a.in==='none'?1:back(u/.4),q=1-p,I={'slap-right':[1250,0,14],'slap-left':[-1250,0,-14],drop:[0,-1700,-9],rise:[0,1600,6],pop:[0,0,0],spin:[700,900,200],none:[0,0,0]}[a.in||'pop'];let[mx,my,mr]=(MOVE[a.move||'still'])(Math.max(0,t-s.t0));let ox=0,oy=0,or=0;
+   if(a.out&&t-s.t0>a.outAt){const k=(t-s.t0-a.outAt)/.7;if(k>1){e.style.display='none';continue}ox=(a.out==='knock-left'?-1:a.out==='knock-right'?1:0)*k*1000;oy=k*k*(a.out==='fall'?2000:900);or=(a.out==='knock-right'?80:-80)*k}
+   e.style.left=(a.x-(a.what==='label'?e.offsetWidth/2:a.w/2))+'px';e.style.top=(a.y-e.offsetHeight/2)+'px';e.style.zIndex=a.z||0;e.style.transform=`translate(${I[0]*q+mx+ox}px,${I[1]*q+my+oy}px) rotate(${(a.tilt||0)+I[2]*q+mr+or+jit(j*7+i,.8)}deg) scale(${(a.in==='pop'||!a.in?.2+.8*p:1)*(a.flip?-1:1)},${a.in==='pop'||!a.in?.2+.8*p:1})`}
+  for(const[j,w]of(s.words||[]).entries()){const e=$(w.id),on=live&&t-s.t0>=w.at&&(w.until==null||t-s.t0<w.until);e.style.display=on?'block':'none';if(on){const p=i===0&&w.at===0?1:back((t-s.t0-w.at)/.25);e.style.transform=`rotate(${(w.tilt||-.5)+jit(20+j+i*3,.5)}deg) scale(${.9+.1*p})`}}
+  if(s.strips){const g=$('g'+i),z=s.strips,u=t-s.t0;g.style.display=live?'block':'none';const a=back((u-.2)/.4),b=back((u-.45)/.4),sh=(z.shift??24)/30*620*io((u-(z.slideAt??2.8))/1.8),q=back((u-1)/.35);$('w'+i).style.transform=`translateX(${(1-a)*-1300}px) rotate(${-.5+jit(3,.16)}deg)`;$('e'+i).style.transform=`translateX(${(1-b)*1300+sh}px) rotate(${.4+jit(4,.16)}deg)`;$('tw'+i).style.display=u>.45?'block':'none';$('te'+i).style.display=u>.7?'block':'none';$('sun'+i).style.display=$('pin'+i).style.display=u>1?'block':'none';$('sun'+i).style.transform=`scale(${q}) rotate(${jit(5,3)}deg)`;$('pin'+i).style.transform=`scaleY(${q})`;$('pin'+i).style.transformOrigin='top'}});
+ document.querySelector('.tex').style.transform=`scale(1.05) translate(${jit(50,22)}px,${jit(51,22)}px)`}
+// one still per scene, plus the frame the cover uses
+const stills=()=>[0,...SC.map(s=>s.t1-.25)];
+function audit(){const P=[],cv=document.createElement('canvas').getContext('2d',{willReadFrequently:true}),px={};
+ for(const[i,s]of SC.entries()){for(const t of new Set([s.t1-.3,...(s.words||[]).filter(w=>w.until!=null).map(w=>s.t0+w.until-.15)])){seek(t);for(const w of s.words||[]){const e=$(w.id);if(e.style.display==='none')continue;auditText(e,`scene ${i+1} "${w.text}"`,P);if(w.over)continue;
+   for(const a of s.art||[]){const q=$(a.id);if(q.style.display==='none')continue;const im=q.querySelector('img');let hit=0,n=0;const M=new DOMMatrix(getComputedStyle(q).transform),o=getComputedStyle(q).transformOrigin.split(' ').map(parseFloat),L=q.offsetLeft,T=q.offsetTop;
+    if(im&&!px[a.what]){const[W,H]=META[a.what].size;cv.canvas.width=W/4;cv.canvas.height=H/4;cv.drawImage(im,0,0,W/4,H/4);try{px[a.what]=[cv.getImageData(0,0,W/4|0,H/4|0),W/4|0,H/4|0]}catch{px[a.what]=0}}
+    for(const r of rects(e))for(let x=r.left;x<r.right;x+=12)for(let y=r.top+r.height*.22;y<r.bottom-r.height*.2;y+=12){n++;const p=M.inverse().transformPoint(new DOMPoint(x-L-o[0],y-T-o[1])),u=(p.x+o[0])/q.offsetWidth,v=(p.y+o[1])/q.offsetHeight;if(u<0||u>1||v<0||v>1)continue;const d=px[a.what];if(!d||d[0].data[((v*d[2]|0)*d[1]+(u*d[1]|0))*4+3]>120)hit++}
+    if(hit/n>.015)P.push(`scene ${i+1} "${w.text}": the ${a.what} covers ${Math.round(hit/n*100)}% of it at ${t.toFixed(1)}s. Move one, or set "over": true if it still reads`)}}}}
+ return P}
+</script></body></html>

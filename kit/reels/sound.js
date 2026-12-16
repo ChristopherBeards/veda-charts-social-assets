@@ -1,0 +1,18 @@
+// Every sound is made here, so there is nothing to license.
+const fs=require('fs');
+function synth(wav,len,ev,bed){const sr=48000,n=Math.round(sr*len),L=new Float64Array(n),R=new Float64Array(n);let seed=7;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/2147483648-1};
+ const put=(at,dur,fn,pan=0)=>{const s=Math.round(at*sr);for(let i=0;i<dur*sr&&s+i<n;i++)if(s+i>=0){const v=fn(i/sr);L[s+i]+=v*(1-Math.max(0,pan));R[s+i]+=v*(1+Math.min(0,pan))}};
+ for(const e of ev){const g=e.g||1;
+  if(e.k==='thud'){let lp=0;put(e.t,.28,x=>{lp+=.12*(rnd()-lp);return g*(.55*Math.sin(2*Math.PI*(88-110*x)*x)*Math.exp(-18*x)+1.1*lp*Math.exp(-30*x))})}
+  if(e.k==='slide'){let lp=0,hp=0;const d=e.d||.35;put(e.t,d,x=>{const r=rnd();lp+=.35*(r-lp);hp+=.04*(lp-hp);return g*.34*(lp-hp)*Math.sin(Math.PI*x/d)**1.5})}
+  if(e.k==='snip'){let p=0;for(const o of[0,.07])put(e.t+o,.04,x=>{const r=rnd(),h=r-p;p=r;return g*.13*h*Math.exp(-90*x)})}
+  if(e.k==='pluck'){const N=Math.round(sr/e.f),b=Array.from({length:N},()=>rnd());let j=0;for(let q=0;q<2;q++)for(let i=0;i<N;i++)b[i]=(b[i]+b[(i+1)%N])/2;put(e.t,1.5,x=>{const v=b[j];b[j]=.4985*(b[j]+b[(j+1)%N]);j=(j+1)%N;return g*.42*v*Math.min(1,x/.002)*Math.min(1,(1.5-x)/.1)},e.p||0)}
+  if(e.k==='pop'){const f=e.f||520;put(e.t,.11,x=>g*.34*Math.sin(2*Math.PI*(f*x+f*2.2*x*x))*Math.exp(-34*x)*Math.min(1,x/.003))}
+  if(e.k==='tick'){let p=0;put(e.t,.02,x=>{const r=rnd(),h=r-p;p=r;return g*.05*h*Math.exp(-200*x)})}
+  if(e.k==='swell'){const d=e.d||4;for(const [m,a]of[[1,.2],[1.5,.12],[2,.1],[3,.04]])put(e.t,d,x=>g*a*Math.sin(2*Math.PI*e.f*m*x*(1+.0006*Math.sin(5*x)))*Math.sin(Math.PI*Math.min(1,x/d))**1.2)}
+  if(e.k==='chime'){put(e.t,2.6,x=>g*.15*(Math.sin(2*Math.PI*e.f*x)+.35*Math.sin(2*Math.PI*e.f*2.76*x)*Math.exp(-4*x))*Math.exp(-2*x)*Math.min(1,x/.004),e.p||0)}}
+ if(bed==='air'){let a=0,b=0;for(let i=0;i<n;i++){a+=.02*(rnd()-a);b+=.02*(rnd()-b);const g=1.1*(.6+.4*Math.sin(i/sr*.7));L[i]+=a*g;R[i]+=b*g}}
+ let pk=0;for(let i=0;i<n;i++){const t=i/sr,e=Math.min(1,(len-t)/.5);L[i]=Math.tanh(L[i]*1.3)*e;R[i]=Math.tanh(R[i]*1.3)*e;pk=Math.max(pk,Math.abs(L[i]),Math.abs(R[i]))}
+ const b=Buffer.alloc(44+n*4);b.write('RIFF',0);b.writeUInt32LE(36+n*4,4);b.write('WAVEfmt ',8);b.writeUInt32LE(16,16);b.writeUInt16LE(1,20);b.writeUInt16LE(2,22);b.writeUInt32LE(sr,24);b.writeUInt32LE(sr*4,28);b.writeUInt16LE(4,32);b.writeUInt16LE(16,34);b.write('data',36);b.writeUInt32LE(n*4,40);
+ for(let i=0;i<n;i++){b.writeInt16LE(Math.round(L[i]/pk*22000),44+i*4);b.writeInt16LE(Math.round(R[i]/pk*22000),46+i*4)}fs.writeFileSync(wav,b)}
+module.exports=synth;

@@ -1,0 +1,170 @@
+{
+ "look": "chat",
+ "file": "2026-12-18-nye-group-chat",
+ "len": 30.6,
+ "seed": 1,
+ "theme": {
+  "bg": "#f6c445",
+  "me": "#2238b8"
+ },
+ "title": "nye plans 🎆",
+ "title2": "nye plans (no plans) 🎆",
+ "titleAt": 26.1,
+ "sub": "12 signs",
+ "people": {
+  "ari": {
+   "name": "Aries",
+   "face": "aries"
+  },
+  "tau": {
+   "name": "Taurus",
+   "face": "taurus"
+  },
+  "gem": {
+   "name": "Gemini",
+   "face": "gemini"
+  },
+  "can": {
+   "name": "Cancer",
+   "face": "cancer"
+  },
+  "leo": {
+   "name": "Leo",
+   "face": "leo"
+  },
+  "vir": {
+   "name": "Virgo",
+   "face": "virgo"
+  },
+  "lib": {
+   "name": "Libra",
+   "face": "libra"
+  },
+  "sco": {
+   "name": "Scorpio",
+   "face": "scorpio"
+  },
+  "sag": {
+   "name": "Sagittarius",
+   "face": "sagittarius"
+  },
+  "cap": {
+   "name": "Capricorn",
+   "face": "capricorn"
+  },
+  "aqu": {
+   "name": "Aquarius",
+   "face": "aquarius"
+  },
+  "pis": {
+   "name": "Pisces",
+   "face": "pisces"
+  }
+ },
+ "messages": [
+  {
+   "who": "ari",
+   "text": "ok new year’s. my place. decided",
+   "at": -1
+  },
+  {
+   "who": "vir",
+   "text": "i made a spreadsheet",
+   "at": -1,
+   "react": "💀 4",
+   "reactAt": 1.1
+  },
+  {
+   "who": "tau",
+   "text": "what’s the food situation",
+   "at": 2.2
+  },
+  {
+   "who": "leo",
+   "text": "i’m wearing gold so nobody else wear gold",
+   "at": 4.2,
+   "react": "👑",
+   "reactAt": 5.6
+  },
+  {
+   "who": "lib",
+   "text": "i’m good with anything!!",
+   "at": 6.5
+  },
+  {
+   "who": "lib",
+   "text": "not that though",
+   "at": 8.1,
+   "react": "😂 6"
+  },
+  {
+   "who": "gem",
+   "text": "wait which group chat is this",
+   "at": 10.2
+  },
+  {
+   "who": "cap",
+   "text": "i can stay until 9:30",
+   "at": 12.2,
+   "react": "🫡"
+  },
+  {
+   "who": "sag",
+   "text": "i’m at the airport",
+   "at": 14.3
+  },
+  {
+   "who": "can",
+   "text": "has everyone eaten today? be honest",
+   "at": 16.1,
+   "react": "🥹 5"
+  },
+  {
+   "who": "aqu",
+   "text": "what if we did it on january 4th",
+   "at": 18.5
+  },
+  {
+   "who": "pis",
+   "text": "it’s december???",
+   "at": 20.9,
+   "react": "😭 8"
+  },
+  {
+   "who": "sys",
+   "text": "Scorpio has been typing for 3 days",
+   "at": 23.1
+  },
+  {
+   "who": "sco",
+   "text": "k",
+   "at": 25.2,
+   "typing": 1.2
+  }
+ ],
+ "end": {
+  "at": 27.2,
+  "bg": "#2238b8",
+  "text": "Which one are you?",
+  "size": 150,
+  "y": 300,
+  "sub": "Read it for your Vedic sign. That’s usually one sign back.<br><b>vedacharts.com</b>",
+  "subY": 640,
+  "art": [
+   {
+    "what": "scorpio",
+    "x": 790,
+    "y": 1400,
+    "w": 560,
+    "tilt": 14
+   },
+   {
+    "what": "aries",
+    "x": 330,
+    "y": 1330,
+    "w": 620,
+    "tilt": -8
+   }
+  ]
+ }
+}
