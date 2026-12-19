@@ -1,0 +1,256 @@
+{
+ "look": "atlas",
+ "file": "2026-12-20-galaxy-root",
+ "tune": "b",
+ "beat": 0.27,
+ "scenes": [
+  {
+   "dur": 3.0,
+   "bg": "#1e1838",
+   "enter": "none",
+   "ink": "#f3e9d2",
+   "words": [
+    {
+     "text": "You’re orbiting this.",
+     "size": 140,
+     "y": 210
+    },
+    {
+     "text": "The middle of the Milky Way, more than 25,000 light-years away.",
+     "size": 64,
+     "y": 1330,
+     "color": "#f2b65a"
+    }
+   ],
+   "art": [
+    {
+     "what": "galaxy",
+     "x": 540,
+     "y": 880,
+     "w": 640,
+     "in": "none",
+     "move": "spin",
+     "color": "#e8a93f",
+     "color2": "#b8a6dc"
+    },
+    {
+     "what": "star",
+     "x": 150,
+     "y": 1150,
+     "w": 70,
+     "in": "none",
+     "color": "#cfc3e3"
+    },
+    {
+     "what": "star",
+     "x": 940,
+     "y": 560,
+     "w": 60,
+     "in": "none",
+     "color": "#f2b65a"
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": "#cfc3e3",
+   "enter": "right",
+   "ink": "#1e1838",
+   "words": [
+    {
+     "text": "Every December, the Sun passes right in front of it,",
+     "size": 86,
+     "y": 196,
+     "at": 0.3
+    },
+    {
+     "text": "where the Archer’s arrow meets the Scorpion’s tail.",
+     "size": 70,
+     "y": 540,
+     "at": 1.5,
+     "color": "#8f1f3a"
+    }
+   ],
+   "art": [
+    {
+     "what": "galaxy",
+     "x": 640,
+     "y": 1360,
+     "w": 300,
+     "at": 0.2,
+     "in": "pop",
+     "move": "spin",
+     "color": "#e8a93f",
+     "color2": "#6d5a94",
+     "z": 1
+    },
+    {
+     "what": "sagittarius",
+     "x": 290,
+     "y": 1190,
+     "w": 700,
+     "tilt": 12,
+     "at": 0.6,
+     "in": "slap-left",
+     "move": "sway"
+    },
+    {
+     "what": "scorpio",
+     "x": 830,
+     "y": 1160,
+     "w": 560,
+     "tilt": 6,
+     "at": 0.9,
+     "in": "slap-right",
+     "move": "scuttle"
+    },
+    {
+     "what": "sun",
+     "x": 640,
+     "y": 1360,
+     "w": 190,
+     "at": 2.1,
+     "in": "drop",
+     "move": "bob",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": "#e0782f",
+   "enter": "left",
+   "ink": "#1e1838",
+   "words": [
+    {
+     "text": "Vedic astrology calls that patch of sky",
+     "size": 84,
+     "y": 196,
+     "at": 0.3
+    },
+    {
+     "text": "Mula.",
+     "size": 250,
+     "y": 400,
+     "at": 0.9,
+     "color": "#f7efe0"
+    },
+    {
+     "text": "It means “the root.”",
+     "size": 96,
+     "y": 680,
+     "at": 1.6,
+     "style": "italic"
+    }
+   ],
+   "art": [
+    {
+     "what": "scorpio",
+     "x": 560,
+     "y": 1290,
+     "w": 620,
+     "tilt": -24,
+     "at": 0.4,
+     "in": "rise",
+     "move": "sway"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": "#f3e9d2",
+   "enter": "down",
+   "ink": "#1e1838",
+   "words": [
+    {
+     "text": "Astronomers found the galaxy’s center in the 1900s.",
+     "size": 88,
+     "y": 196,
+     "at": 0.3
+    },
+    {
+     "text": "The name “the root” is at least 1,500 years older.",
+     "size": 100,
+     "y": 1180,
+     "at": 1.7,
+     "style": "italic",
+     "color": "#7a2f6b"
+    }
+   ],
+   "art": [
+    {
+     "what": "sagittarius",
+     "x": 520,
+     "y": 790,
+     "w": 700,
+     "tilt": 3,
+     "at": 0.4,
+     "in": "pop",
+     "move": "sway"
+    },
+    {
+     "what": "galaxy",
+     "x": 900,
+     "y": 700,
+     "w": 220,
+     "at": 0.9,
+     "in": "pop",
+     "move": "spin",
+     "color": "#e8a93f",
+     "color2": "#6d5a94"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": "#4a2145",
+   "enter": "right",
+   "ink": "#f3e9d2",
+   "words": [
+    {
+     "text": "Tag the friend born Dec 16 to 28.",
+     "size": 108,
+     "y": 210,
+     "at": 0.3
+    },
+    {
+     "text": "Their Sun sits in Mula, the same patch of sky as the galaxy’s center.",
+     "size": 70,
+     "y": 520,
+     "at": 1.1,
+     "color": "#f2b65a"
+    },
+    {
+     "text": "vedacharts.com",
+     "size": 64,
+     "y": 1440,
+     "at": 1.6,
+     "style": "italic"
+    }
+   ],
+   "art": [
+    {
+     "what": "galaxy",
+     "x": 540,
+     "y": 1110,
+     "w": 560,
+     "at": 0.3,
+     "in": "spin",
+     "move": "spin",
+     "color": "#f2b65a",
+     "color2": "#cfc3e3"
+    },
+    {
+     "what": "sun",
+     "x": 540,
+     "y": 1110,
+     "w": 150,
+     "at": 1.4,
+     "in": "pop",
+     "move": "bob",
+     "z": 3
+    }
+   ]
+  }
+ ]
+}

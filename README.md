@@ -65,7 +65,7 @@ Pictures, for `what`: `aries` `taurus` `gemini` `cancer` `leo` `virgo` `libra` `
 - `dur` (seconds), `bg` (a colour), `enter` (`right` `left` `up` `down` `none`: how the new sheet of paper arrives), `ink` (text colour, if not automatic).
 - `words`: `text`, `size`, `y`, and optionally `x`, `w`, `align`, `color`, `style: "italic"`, `tilt`, `at` and `until` (seconds into the scene), `over: true` (allowed to sit on a picture).
 - `art`: `what`, `x` and `y` (its middle), `w`, and optionally `tilt`, `flip`, `z`, `at`, `in` (`pop` `slap-right` `slap-left` `drop` `rise` `spin` `none`), `move` (`still` `sway` `scuttle` `bob` `charge` `spin` `drift`), `out` (`knock-left` `knock-right` `fall`) with `outAt`.
-- Besides the creatures, `what` can be `sun`, `moon` (`phase`: 0 new, .25 first quarter, .5 full), `star`, `disc` (a planet: `color`, `bands: true`, `ring: "#colour"`), `label` (`text`, `size`, `color`) or `wheel` (`only`: the signs left in colour).
+- Besides the creatures, `what` can be `sun`, `moon` (`phase`: 0 new, .25 first quarter, .5 full), `star`, `disc` (a planet: `color`, `bands: true`, `ring: "#colour"`), `label` (`text`, `size`, `color`) or `wheel` (`only`: the signs left in colour). `galaxy` (added 2026-12-20) is a paper-cut spiral galaxy: `color` (main arms, default gold), `color2` (thin inner arms), `arms` (default 2); pair it with `move: "spin"`.
 - `strips`: the two-zodiacs strip, `{sign, y, at (degrees into the sign), shift, slideAt, top, bottom}`.
 
 Plain discs and wheels look generic. Give the creatures the main part.
