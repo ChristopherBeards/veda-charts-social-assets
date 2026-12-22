@@ -10,8 +10,10 @@ function synth(wav,len,ev,bed){const sr=48000,n=Math.round(sr*len),L=new Float64
   if(e.k==='pop'){const f=e.f||520;put(e.t,.11,x=>g*.34*Math.sin(2*Math.PI*(f*x+f*2.2*x*x))*Math.exp(-34*x)*Math.min(1,x/.003))}
   if(e.k==='tick'){let p=0;put(e.t,.02,x=>{const r=rnd(),h=r-p;p=r;return g*.05*h*Math.exp(-200*x)})}
   if(e.k==='swell'){const d=e.d||4;for(const [m,a]of[[1,.2],[1.5,.12],[2,.1],[3,.04]])put(e.t,d,x=>g*a*Math.sin(2*Math.PI*e.f*m*x*(1+.0006*Math.sin(5*x)))*Math.sin(Math.PI*Math.min(1,x/d))**1.2)}
+  if(e.k==='note'){put(e.t,3.2,x=>g*.2*(Math.sin(2*Math.PI*e.f*x)+.22*Math.sin(4*Math.PI*e.f*x)*Math.exp(-3*x))*Math.exp(-1.7*x)*Math.min(1,x/.03)*Math.min(1,(3.2-x)/.3),e.p||0)}
   if(e.k==='chime'){put(e.t,2.6,x=>g*.15*(Math.sin(2*Math.PI*e.f*x)+.35*Math.sin(2*Math.PI*e.f*2.76*x)*Math.exp(-4*x))*Math.exp(-2*x)*Math.min(1,x/.004),e.p||0)}}
  if(bed==='air'){let a=0,b=0;for(let i=0;i<n;i++){a+=.02*(rnd()-a);b+=.02*(rnd()-b);const g=1.1*(.6+.4*Math.sin(i/sr*.7));L[i]+=a*g;R[i]+=b*g}}
+ if(bed==='night'){let a=0,b=0,c=0,d=0;for(let i=0;i<n;i++){const x=rnd(),y=rnd();a+=.06*(x-a);b+=.012*(a-b);c+=.06*(y-c);d+=.012*(c-d);const g=.05*(.7+.3*Math.sin(i/sr*.6));L[i]+=(a-b)*g;R[i]+=(c-d)*g}}
  let pk=0;for(let i=0;i<n;i++){const t=i/sr,e=Math.min(1,(len-t)/.5);L[i]=Math.tanh(L[i]*1.3)*e;R[i]=Math.tanh(R[i]*1.3)*e;pk=Math.max(pk,Math.abs(L[i]),Math.abs(R[i]))}
  const b=Buffer.alloc(44+n*4);b.write('RIFF',0);b.writeUInt32LE(36+n*4,4);b.write('WAVEfmt ',8);b.writeUInt32LE(16,16);b.writeUInt16LE(1,20);b.writeUInt16LE(2,22);b.writeUInt32LE(sr,24);b.writeUInt32LE(sr*4,28);b.writeUInt16LE(4,32);b.writeUInt16LE(16,34);b.write('data',36);b.writeUInt32LE(n*4,40);
  for(let i=0;i<n;i++){b.writeInt16LE(Math.round(L[i]/pk*22000),44+i*4);b.writeInt16LE(Math.round(R[i]/pk*22000),46+i*4)}fs.writeFileSync(wav,b)}

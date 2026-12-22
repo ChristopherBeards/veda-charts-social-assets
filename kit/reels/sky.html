@@ -31,9 +31,12 @@ async function init(spec){SP=spec;E=spec.eph;LAT=(spec.lat??40)*R;spec.figures=s
  $('w').innerHTML=spec.words.map(w=>`<div class="t" style="top:${w.y??226}px;font-size:${w.size||78}px">${w.text}</div>`).join('');
  $('ls').innerHTML=spec.labels.map(l=>`<div class="l">${l.text}</div>`).join('');
  const g=$('g').getContext('2d');for(let i=0;i<4;i++){const d=g.createImageData(1080,1920);for(let j=0;j<d.data.length;j+=4){const v=rs()*255;d.data[j]=d.data[j+1]=d.data[j+2]=v;d.data[j+3]=255}grain.push(d)}await ready();
- const len=spec.len,ev=[],root=[110,98,123.5,130.8][(spec.seed||0)%4];spec.cam.slice(1).forEach((c,i)=>ev.push({k:'swell',f:root*[1,1.335,.89,1.5][i%4],t:spec.cam[i].t,d:Math.max(3,c.t-spec.cam[i].t+2)}));ev.push({k:'swell',f:root,t:Math.max(0,len-6),d:6});
- const sc=[4,5,6,8,9,12];spec.figures.forEach((f,i)=>{for(let q=0;q<5;q++)ev.push({k:'chime',t:f.at+q*.28,f:root*sc[(q*2+i)%6],g:.9,p:q%2?.4:-.4})});if(spec.split)ev.push({k:'chime',t:spec.split.from+.2,f:root*4},{k:'chime',t:spec.split.from+.9,f:root*6});
- return{len,ev,bed:'air'}}
+ // a few soft notes with quiet between them: one when the camera moves, two or three when something appears. No drone, no chimes.
+ const len=spec.len,ev=[],root=[220,196,247,261.6][(spec.seed||0)%4],sc=[1,1.125,1.25,1.5,1.667,2];const note=(t,d,g=1,p=0)=>ev.push({k:'note',t,f:root*sc[d%6],g,p});
+ spec.cam.slice(0,-1).forEach((c,i)=>note(c.t+.3,[0,3,2,4,1][i%5],.8,i%2?.25:-.25));
+ spec.figures.forEach((f,i)=>[0,2,3].forEach((d,q)=>note(f.at+.1+q*.45,d+i,.6,q%2?.3:-.3)));if(spec.split){note(spec.split.from+.2,2,.6,-.3);note(spec.split.from+.9,4,.6,.3)}
+ note(Math.max(0,len-3.4),0,.8);note(Math.max(0,len-3),3,.6);
+ return{len,ev,bed:'night',lufs:-26}}
 function glow(p,L){x.globalCompositeOperation='screen';for(const[r,c,a]of L){const q=x.createRadialGradient(...p,0,...p,r);for(let i=0;i<=8;i++)q.addColorStop(i/8,`rgba(${c},${a*Math.pow(1-i/8,2.6)})`);x.fillStyle=q;x.fillRect(0,0,1080,1920)}x.globalCompositeOperation='source-over'}
 function moonDisc(cx,cy,d,rot,ph,sunA,tint,half){x.save();x.translate(cx,cy);if(half){x.beginPath();x.rect(half<0?-d:0,-d,d,2*d);x.clip()}x.save();x.rotate(rot);x.drawImage(MOON,-d/2,-d/2,d,d);x.restore();if(tint>0){x.globalCompositeOperation='source-atop';x.globalCompositeOperation='multiply';x.fillStyle=`rgba(255,${Math.round(mix(255,170,tint))},${Math.round(mix(255,96,tint))},1)`;x.beginPath();x.arc(0,0,d/2-.5,0,7);x.fill();x.globalCompositeOperation='source-over'}
  if(ph!=null&&Math.abs(ph-.5)>.02){const f=(1-Math.cos(2*Math.PI*ph))/2,r=d/2+1;x.rotate(sunA);x.fillStyle='rgba(8,14,34,.93)';x.beginPath();x.arc(0,0,r,-Math.PI/2,Math.PI/2,true);x.ellipse(0,0,Math.abs(1-2*f)*r,r,0,Math.PI/2,-Math.PI/2,f<.5);x.fill()}x.restore()}

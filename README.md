@@ -52,6 +52,10 @@ Samples, in `kit/reels/samples/`. They show the fields and the standard. Never p
 | `chat-nye` | Twelve people in one chat |
 | `chat-leo-season` | Four people, a running joke, the chat's name changing |
 
+### Sound
+
+The sound sits under the picture and never asks for attention (since 2026-12-21, after the first full Moon film sounded too intense). `sky` films get faint night air and a few soft notes with silence between them, at -26 LUFS. Don't bring back the drone, long swells or bell runs; they made it sound like meditation music. A new sound for another quiet film sets `lufs` the same way. Run with `--sound` to put new sound on a finished .mp4 without rendering the picture again.
+
 ### Fields shared by all
 
 `look`, `file` (the output name). Text may use `<br>`. Keep words inside x 56 to 1024 and y 170 to 1530; pictures can go anywhere, including off the edge.
