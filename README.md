@@ -54,7 +54,19 @@ Samples, in `kit/reels/samples/`. They show the fields and the standard. Never p
 
 ### Sound
 
-The sound sits under the picture and never asks for attention (since 2026-12-21, after the first full Moon film sounded too intense). `sky` films get faint night air and a few soft notes with silence between them, at -26 LUFS. Don't bring back the drone, long swells or bell runs; they made it sound like meditation music. A new sound for another quiet film sets `lufs` the same way. Run with `--sound` to put new sound on a finished .mp4 without rendering the picture again.
+Choose the sound for each film, like its colours. Lively, funny and dramatic music are all fine. One thing went wrong once: the first full Moon film (2026-12-21) had a constant low drone with runs of bells, like meditation music, and it overpowered the film. So don't use that drone. This is not a reason to make other films quiet.
+
+`atlas` has its plucked tunes and `chat` its pops. `sky` starts from faint night air and a few soft notes, at -26 LUFS; when a `sky` film's idea wants something livelier, add a sound for it. `lufs` sets how loud a look plays. Run with `--sound` to put new sound on a finished .mp4 without rendering the picture again.
+
+### The Threads cut
+
+Threads gets the same films as 3:4 video (1080 by 1440), because tall video leaves empty space in its feed:
+
+```
+ffmpeg -i <file>.mp4 -vf crop=1080:1440:0:130 -c:v libx264 -crf 21 -pix_fmt yuv420p -c:a copy -movflags +faststart <file>-threads.mp4
+```
+
+This keeps y 130 to 1570, so all the words survive. Look at frames of the cut. If a closing picture is sliced, move it up in a copy of the spec, render that and cut it.
 
 ### Fields shared by all
 
@@ -92,7 +104,7 @@ Places, distances and phases come from the Swiss Ephemeris, so the picture is ri
 - `len`; `theme` (`bg`, and `me` for your own bubbles); `title`, `sub`; `title2` with `titleAt` when someone renames the chat; `seed` (the closing chord).
 - `people`: `name` and `face` (a sign, or an emoji and a colour: `"🐶|#c9d99a"`).
 - `messages`: `who` (`me` for you, `sys` for a notice), `text` (3 lines at most), `at` (below 0 means it's there from the start), `react`, `reactAt`, `typing` (seconds of dots), `quick: true` (no dots).
-- `end`: `at`, `bg`, `text`, `size`, `y`, `sub`, `subY`, `art`. It needs at least 2.6 seconds.
+- `end`: `at`, `bg`, `text`, `size`, `y`, `sub`, `subY`, `art` (creatures, or `emoji` in place of `what`). It needs at least 2.6 seconds.
 
 ### Credits
 
