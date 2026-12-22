@@ -1,0 +1,224 @@
+{
+ "look": "atlas",
+ "file": "2026-12-23-capricorn-season",
+ "tune": "c",
+ "beat": 0.24,
+ "scenes": [
+  {
+   "dur": 2.8,
+   "bg": "#2348a3",
+   "enter": "none",
+   "ink": "#f6ecd8",
+   "words": [
+    {
+     "text": "Capricorns,",
+     "size": 168,
+     "y": 214
+    },
+    {
+     "text": "your season hasn’t started yet.",
+     "size": 104,
+     "y": 400
+    }
+   ],
+   "art": [
+    {
+     "what": "capricorn",
+     "x": 560,
+     "y": 1090,
+     "w": 1090,
+     "tilt": -4,
+     "in": "none",
+     "move": "sway"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": "#f2b3b9",
+   "enter": "right",
+   "ink": "#1c2440",
+   "words": [
+    {
+     "text": "The Sun is still over here.",
+     "size": 138,
+     "y": 214,
+     "at": 0.3
+    }
+   ],
+   "art": [
+    {
+     "what": "sagittarius",
+     "x": 420,
+     "y": 1040,
+     "w": 860,
+     "at": 0.4,
+     "in": "slap-left",
+     "move": "sway"
+    },
+    {
+     "what": "sun",
+     "x": 905,
+     "y": 1035,
+     "w": 230,
+     "at": 1.0,
+     "in": "drop",
+     "move": "bob",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": "#1f6b4a",
+   "enter": "up",
+   "ink": "#f6ecd8",
+   "words": [
+    {
+     "text": "So you’re probably a",
+     "size": 100,
+     "y": 200,
+     "at": 0.3
+    },
+    {
+     "text": "Sagittarius.",
+     "size": 168,
+     "y": 320,
+     "at": 0.9,
+     "color": "#ffd3a8"
+    }
+   ],
+   "art": [
+    {
+     "what": "sagittarius",
+     "x": 600,
+     "y": 1180,
+     "w": 1240,
+     "at": 0.5,
+     "in": "slap-left",
+     "move": "charge"
+    }
+   ]
+  },
+  {
+   "dur": 5.8,
+   "bg": "#dfe7d6",
+   "enter": "left",
+   "ink": "#1c2440",
+   "words": [
+    {
+     "text": "Western charts put January 1 in Capricorn.",
+     "size": 88,
+     "y": 200,
+     "at": 0.3,
+     "until": 2.8
+    },
+    {
+     "text": "Vedic charts follow the stars. Still Sagittarius.",
+     "size": 88,
+     "y": 200,
+     "at": 2.8
+    }
+   ],
+   "strips": {
+    "sign": "capricorn",
+    "y": 590,
+    "at": 11,
+    "shift": 24,
+    "slideAt": 3.0
+   }
+  },
+  {
+   "dur": 4.0,
+   "bg": "#f08a5d",
+   "enter": "down",
+   "ink": "#1c2440",
+   "words": [
+    {
+     "text": "Born December 22 to January 12?",
+     "size": 108,
+     "y": 200,
+     "at": 0.3
+    },
+    {
+     "text": "You ride with<br>the archer.",
+     "size": 94,
+     "y": 1325,
+     "at": 1.4,
+     "color": "#fff4e0"
+    }
+   ],
+   "art": [
+    {
+     "what": "sagittarius",
+     "x": 600,
+     "y": 935,
+     "w": 840,
+     "at": 0.3,
+     "in": "rise",
+     "move": "sway"
+    },
+    {
+     "what": "capricorn",
+     "x": 300,
+     "y": 695,
+     "w": 540,
+     "at": 1.2,
+     "in": "drop",
+     "move": "sway",
+     "z": 4,
+     "tilt": -6
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": "#14213f",
+   "enter": "right",
+   "ink": "#f6ecd8",
+   "words": [
+    {
+     "text": "The Sun reaches<br>the sea-goat<br>January 14.",
+     "size": 108,
+     "y": 212,
+     "at": 0.3
+    },
+    {
+     "text": "Send this to a Capricorn. They’ll check the dates.",
+     "size": 76,
+     "y": 1285,
+     "at": 1.7,
+     "color": "#f2b3b9"
+    },
+    {
+     "text": "vedacharts.com",
+     "size": 60,
+     "y": 1455,
+     "at": 2.0,
+     "style": "italic"
+    }
+   ],
+   "art": [
+    {
+     "what": "capricorn",
+     "x": 540,
+     "y": 960,
+     "w": 900,
+     "at": 0.3,
+     "in": "slap-right",
+     "move": "sway"
+    },
+    {
+     "what": "sun",
+     "x": 890,
+     "y": 690,
+     "w": 200,
+     "at": 1.1,
+     "in": "slap-left",
+     "move": "bob",
+     "z": 3
+    }
+   ]
+  }
+ ]
+}
