@@ -1,0 +1,160 @@
+{
+ "look": "chat",
+ "file": "2026-12-22-planets-road-trip",
+ "len": 28,
+ "seed": 2,
+ "theme": {
+  "bg": "#1f5c4a",
+  "me": "#2238b8"
+ },
+ "title": "holiday drive 🚗",
+ "title2": "holiday drive (late) 🚗",
+ "titleAt": 23.3,
+ "sub": "9 planets",
+ "people": {
+  "sat": {
+   "name": "Saturn",
+   "face": "🪐|#2e2458"
+  },
+  "moon": {
+   "name": "Moon",
+   "face": "🌙|#26345c"
+  },
+  "mars": {
+   "name": "Mars",
+   "face": "🔥|#f3c9b5"
+  },
+  "sun": {
+   "name": "Sun",
+   "face": "☀️|#8fc4e0"
+  },
+  "ven": {
+   "name": "Venus",
+   "face": "🌹|#f6d3dc"
+  },
+  "mer": {
+   "name": "Mercury",
+   "face": "💬|#bfe0c4"
+  },
+  "jup": {
+   "name": "Jupiter",
+   "face": "📚|#f4dd8f"
+  },
+  "rahu": {
+   "name": "Rahu",
+   "face": "🐉|#c9b8e6"
+  }
+ },
+ "messages": [
+  {
+   "who": "sat",
+   "text": "we leave at 5 AM",
+   "at": -1
+  },
+  {
+   "who": "sat",
+   "text": "i said this in october",
+   "at": -1,
+   "react": "💀 5",
+   "reactAt": 1.1
+  },
+  {
+   "who": "moon",
+   "text": "i packed snacks. and backup snacks",
+   "at": 2.2,
+   "react": "🥹 3"
+  },
+  {
+   "who": "mars",
+   "text": "i’m driving",
+   "at": 4.4
+  },
+  {
+   "who": "mars",
+   "text": "i’m already in the car",
+   "at": 5.9,
+   "react": "😂 4"
+  },
+  {
+   "who": "sun",
+   "text": "front seat. not a discussion",
+   "at": 7.7,
+   "react": "👑"
+  },
+  {
+   "who": "ven",
+   "text": "my playlist or i’m not coming",
+   "at": 9.7
+  },
+  {
+   "who": "mer",
+   "text": "found 6 routes. sending all 6",
+   "at": 11.7
+  },
+  {
+   "who": "jup",
+   "text": "good news!! i invited two more people",
+   "at": 13.8
+  },
+  {
+   "who": "sat",
+   "text": "there is no room",
+   "at": 16.2,
+   "react": "😭 7"
+  },
+  {
+   "who": "rahu",
+   "text": "i know a shortcut",
+   "at": 18.4,
+   "react": "😬 8"
+  },
+  {
+   "who": "sys",
+   "text": "Ketu left the chat",
+   "at": 20.6
+  },
+  {
+   "who": "sat",
+   "text": "it’s 5:01",
+   "at": 22.3,
+   "typing": 1.1
+  }
+ ],
+ "end": {
+  "at": 24.4,
+  "bg": "#d8432e",
+  "text": "Every family has a Saturn.",
+  "size": 150,
+  "y": 250,
+  "sub": "These are the nine planets of Vedic astrology. Who’s yours?<br><b>vedacharts.com</b>",
+  "subY": 760,
+  "art": [
+   {
+    "emoji": "🚗",
+    "x": 540,
+    "y": 1440,
+    "w": 520
+   },
+   {
+    "emoji": "🪐",
+    "x": 200,
+    "y": 1250,
+    "w": 190,
+    "tilt": -10
+   },
+   {
+    "emoji": "☀️",
+    "x": 540,
+    "y": 1130,
+    "w": 190
+   },
+   {
+    "emoji": "🌙",
+    "x": 880,
+    "y": 1250,
+    "w": 170,
+    "tilt": 8
+   }
+  ]
+ }
+}
