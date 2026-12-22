@@ -58,6 +58,16 @@ Choose the sound for each film, like its colours. Lively, funny and dramatic mus
 
 `atlas` has its plucked tunes and `chat` its pops. `sky` starts from faint night air and a few soft notes, at -26 LUFS; when a `sky` film's idea wants something livelier, add a sound for it. `lufs` sets how loud a look plays. Run with `--sound` to put new sound on a finished .mp4 without rendering the picture again.
 
+### The Threads cut
+
+Threads gets the same films as 3:4 video (1080 by 1440), because tall video leaves empty space in its feed:
+
+```
+ffmpeg -i <file>.mp4 -vf crop=1080:1440:0:130 -c:v libx264 -crf 21 -pix_fmt yuv420p -c:a copy -movflags +faststart <file>-threads.mp4
+```
+
+This keeps y 130 to 1570, so all the words survive. Look at frames of the cut. If a closing picture is sliced, move it up in a copy of the spec, render that and cut it.
+
 ### Fields shared by all
 
 `look`, `file` (the output name). Text may use `<br>`. Keep words inside x 56 to 1024 and y 170 to 1530; pictures can go anywhere, including off the edge.
