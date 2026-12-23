@@ -1,0 +1,402 @@
+{
+ "look": "sky",
+ "file": "2026-12-24-birth-hour",
+ "seed": 3,
+ "len": 28.8,
+ "when": "2026-12-23T18:51:00Z",
+ "lat": 28.6,
+ "lon": 77.2,
+ "ground": "town",
+ "treeDeg": 4.2,
+ "home": 113,
+ "sunR": 74,
+ "trail": 11,
+ "noMoon": true,
+ "clearStars": true,
+ "lufs": -19,
+ "pluck": {
+  "beat": 0.3,
+  "notes": [
+   392,
+   0,
+   493.9,
+   0,
+   587.3,
+   493.9,
+   0,
+   440,
+   392,
+   0,
+   0,
+   329.6,
+   392,
+   0,
+   440,
+   0
+  ],
+  "bass": [
+   98,
+   130.8,
+   146.8,
+   98
+  ]
+ },
+ "sounds": [
+  {
+   "k": "cricket",
+   "t": 0,
+   "d": 7,
+   "p": -0.4
+  },
+  {
+   "k": "cricket",
+   "t": 0.3,
+   "d": 6.4,
+   "f": 3900,
+   "p": 0.5
+  },
+  {
+   "k": "bird",
+   "t": 8.1,
+   "f": 2700,
+   "p": -0.5,
+   "n": 3
+  },
+  {
+   "k": "bird",
+   "t": 9.2,
+   "f": 3100,
+   "p": 0.5,
+   "n": 2
+  },
+  {
+   "k": "bird",
+   "t": 10.3,
+   "f": 2500,
+   "p": -0.2,
+   "n": 4
+  },
+  {
+   "k": "bird",
+   "t": 11.8,
+   "f": 2900,
+   "p": 0.6,
+   "n": 3
+  }
+ ],
+ "day": [
+  [
+   0,
+   0
+  ],
+  [
+   6.8,
+   0
+  ],
+  [
+   8.6,
+   0.5
+  ],
+  [
+   11.3,
+   0.6
+  ],
+  [
+   13.2,
+   1
+  ],
+  [
+   16,
+   1
+  ],
+  [
+   17.8,
+   0.5
+  ],
+  [
+   20.8,
+   0.38
+  ]
+ ],
+ "colors": [
+  [
+   0,
+   [
+    "#0b1030",
+    "#121a44",
+    "#1c2657",
+    "#2a3269"
+   ]
+  ],
+  [
+   7,
+   [
+    "#0b1030",
+    "#121a44",
+    "#1c2657",
+    "#2a3269"
+   ]
+  ],
+  [
+   8.5,
+   [
+    "#e8637a",
+    "#f58a72",
+    "#ffb978",
+    "#ffe2a0"
+   ]
+  ],
+  [
+   11.3,
+   [
+    "#e8637a",
+    "#f58a72",
+    "#ffb978",
+    "#ffe2a0"
+   ]
+  ],
+  [
+   13.2,
+   [
+    "#0f6fc4",
+    "#1f8fdc",
+    "#62bdea",
+    "#c5ecf2"
+   ]
+  ],
+  [
+   16,
+   [
+    "#0f6fc4",
+    "#1f8fdc",
+    "#62bdea",
+    "#c5ecf2"
+   ]
+  ],
+  [
+   17.8,
+   [
+    "#5b2a86",
+    "#c03a7c",
+    "#f4633f",
+    "#ffb23e"
+   ]
+  ],
+  [
+   20.8,
+   [
+    "#5b2a86",
+    "#c03a7c",
+    "#f4633f",
+    "#ffb23e"
+   ]
+  ]
+ ],
+ "cam": [
+  {
+   "t": 0,
+   "az": 113,
+   "alt": -34,
+   "x": 540,
+   "y": 985,
+   "zoom": 7.2
+  },
+  {
+   "t": 6.7,
+   "az": 113,
+   "alt": -34,
+   "x": 540,
+   "y": 978,
+   "zoom": 7.35,
+   "when": "2026-12-23T18:58:00Z"
+  },
+  {
+   "t": 8.6,
+   "az": 118,
+   "alt": 0,
+   "x": 500,
+   "y": 1450,
+   "zoom": 30,
+   "when": "2026-12-24T02:14:00Z"
+  },
+  {
+   "t": 11.3,
+   "az": 120,
+   "alt": 0,
+   "x": 500,
+   "y": 1470,
+   "zoom": 29,
+   "when": "2026-12-24T02:40:00Z"
+  },
+  {
+   "t": 13.2,
+   "look": "Sun",
+   "x": 540,
+   "y": 860,
+   "zoom": 15.5,
+   "when": "2026-12-24T06:45:00Z"
+  },
+  {
+   "t": 16,
+   "look": "Sun",
+   "x": 540,
+   "y": 860,
+   "zoom": 15.5,
+   "when": "2026-12-24T07:00:00Z"
+  },
+  {
+   "t": 17.9,
+   "az": 240,
+   "alt": 0,
+   "x": 560,
+   "y": 1460,
+   "zoom": 29,
+   "when": "2026-12-24T11:08:00Z"
+  },
+  {
+   "t": 21.8,
+   "az": 241,
+   "alt": 0,
+   "x": 560,
+   "y": 1450,
+   "zoom": 30,
+   "when": "2026-12-24T11:32:00Z"
+  }
+ ],
+ "under": {
+  "from": -2,
+  "to": 8.1
+ },
+ "dial": {
+  "from": 21.2,
+  "y": 912,
+  "r": 460,
+  "turn": 5.2,
+  "bg": "#fbe9c6",
+  "slices": [
+   {
+    "h": "6 PM",
+    "n": "Partners",
+    "c": "#f4633f"
+   },
+   {
+    "h": "8 PM",
+    "n": "Routine",
+    "c": "#5b2a86"
+   },
+   {
+    "h": "10 PM",
+    "n": "Kids",
+    "c": "#2c2466"
+   },
+   {
+    "h": "Midnight",
+    "n": "Home",
+    "c": "#151a4a"
+   },
+   {
+    "h": "2 AM",
+    "n": "Courage",
+    "c": "#1d2a68"
+   },
+   {
+    "h": "4 AM",
+    "n": "Money",
+    "c": "#4a3d8f"
+   },
+   {
+    "h": "6 AM",
+    "n": "You",
+    "c": "#ef7a72"
+   },
+   {
+    "h": "8 AM",
+    "n": "Rest",
+    "c": "#ffc078"
+   },
+   {
+    "h": "10 AM",
+    "n": "Gains",
+    "c": "#8fd3ec"
+   },
+   {
+    "h": "Noon",
+    "n": "Career",
+    "c": "#2b97e0"
+   },
+   {
+    "h": "2 PM",
+    "n": "Luck",
+    "c": "#8fd3ec"
+   },
+   {
+    "h": "4 PM",
+    "n": "Endurance",
+    "c": "#ffb23e"
+   }
+  ]
+ },
+ "figures": [],
+ "labels": [],
+ "words": [
+  {
+   "from": 0,
+   "to": 3.3,
+   "text": "What time were<br>you born?<small>It decides where the Sun sits in your chart.</small>",
+   "size": 124,
+   "y": 196
+  },
+  {
+   "from": 3.5,
+   "to": 7.0,
+   "text": "Around midnight?<small>The Sun was under your feet. That’s the home part of your chart.</small>",
+   "size": 108,
+   "y": 206
+  },
+  {
+   "from": 8.3,
+   "to": 11.5,
+   "text": "Around sunrise?<small>It was just coming up. That’s the part about you.</small>",
+   "size": 112,
+   "y": 206
+  },
+  {
+   "from": 13.0,
+   "to": 16.2,
+   "text": "Around noon?<small>It was at its highest. That’s your work and your name.</small>",
+   "size": 112,
+   "y": 206
+  },
+  {
+   "from": 17.7,
+   "to": 21.0,
+   "text": "Around sunset?<small>It was going down. That’s the people you pair up with.</small>",
+   "size": 112,
+   "y": 206
+  },
+  {
+   "from": 21.6,
+   "to": 28.8,
+   "text": "In between?<br>Find your hour.",
+   "size": 108,
+   "y": 180,
+   "color": "#2a1b3d"
+  },
+  {
+   "from": 23.6,
+   "to": 28.8,
+   "text": "Where was your Sun?",
+   "size": 66,
+   "y": 1404,
+   "color": "#c2352b"
+  },
+  {
+   "from": 23.9,
+   "to": 28.8,
+   "text": "vedacharts.com",
+   "size": 40,
+   "y": 1482,
+   "color": "#2a1b3d"
+  }
+ ]
+}

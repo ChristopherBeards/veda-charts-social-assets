@@ -92,6 +92,14 @@ Plain discs and wheels look generic. Give the creatures the main part.
 - `cam`: steps of `t`, `look` (`"Sun"`, `"Moon"`, a planet, a sign, or `[RA, Dec]`) or `az` and `alt`, `x` and `y` (where on screen that lands; 540, 900), `zoom` (pixels per degree: 10 is wide, 26 normal, 60 or more is close), and `when` to run the clock forward.
 - `day`: steps of `[seconds, 0 to 1]`, night to day. Around .35 is dusk.
 - `ground`: `forest` `snow` `hills` `sea` `rooftops`; `treeDeg` (their height in degrees); `snowfall: true`.
+- Added 2026-12-24 (see `video/2026/12/2026-12-24-birth-hour.json`), all optional:
+  - `colors`: your own sky, `[[seconds, [top, upper, lower, horizon]], ...]` as hex colours. `day` still decides when the stars show.
+  - `ground: "town"`: a street of small houses, coloured by day and lit at night. `home`: the compass point where a bigger house with its lights on stands.
+  - `sunR`: draws the Sun as a disc with rays, this many pixels in radius. `trail`: hours of its path to draw behind it as dots.
+  - `under`: `{from, to}`, the ground cut open to show the Sun on the far side of the Earth. Aim the camera at `alt` -34 with `zoom` about 7.
+  - `dial`: the day as a wheel with twelve slices, `{from, y, r, turn (seconds for one trip round), bg, slices: [{h, n, c}]}`. The slices start at the right (6 PM) and go clockwise.
+  - `clearStars: true` keeps stars out from behind the words. A word can have a `color`.
+  - `pluck`: `{beat, notes, bass}`, a plucked tune in place of the soft notes. `sounds`: extra sounds such as `bird` and `cricket`. `lufs` sets the loudness.
 - `figures`: `name`, `at`, `to`, `strength`. `planets`: a list of names to draw. `noMoon`, `moonMin` (smallest size in pixels).
 - `labels`: `text`, `of` (anything `look` takes) or `x` and `y`, `dx`, `dy`, `at`, `to`.
 - `words`: `from`, `to`, `text`, `size`, `y`. `<small>` gives a smaller second line.
