@@ -1,0 +1,193 @@
+{
+ "look": "chat",
+ "file": "2026-12-25-who-owes-you",
+ "len": 31.9,
+ "seed": 2,
+ "theme": {
+  "bg": "#cdbaf3",
+  "me": "#4a1a5c",
+  "pay": "#12915a"
+ },
+ "title": "12 signs, 1 dinner 🍝",
+ "sub": "$0 of $384 back",
+ "tally": {
+  "goal": 384
+ },
+ "people": {
+  "ari": {
+   "name": "Aries",
+   "face": "aries"
+  },
+  "tau": {
+   "name": "Taurus",
+   "face": "taurus"
+  },
+  "gem": {
+   "name": "Gemini",
+   "face": "gemini"
+  },
+  "can": {
+   "name": "Cancer",
+   "face": "cancer"
+  },
+  "leo": {
+   "name": "Leo",
+   "face": "leo"
+  },
+  "vir": {
+   "name": "Virgo",
+   "face": "virgo"
+  },
+  "lib": {
+   "name": "Libra",
+   "face": "libra"
+  },
+  "sco": {
+   "name": "Scorpio",
+   "face": "scorpio"
+  },
+  "sag": {
+   "name": "Sagittarius",
+   "face": "sagittarius"
+  },
+  "cap": {
+   "name": "Capricorn",
+   "face": "capricorn"
+  },
+  "aqu": {
+   "name": "Aquarius",
+   "face": "aquarius"
+  },
+  "pis": {
+   "name": "Pisces",
+   "face": "pisces"
+  }
+ },
+ "messages": [
+  {
+   "who": "me",
+   "text": "dinner was $416 so that’s $32 each",
+   "at": -1
+  },
+  {
+   "who": "me",
+   "text": "no rush!!",
+   "at": -1
+  },
+  {
+   "who": "ari",
+   "text": "first",
+   "at": -1,
+   "pay": 32
+  },
+  {
+   "who": "vir",
+   "text": "i only had soup",
+   "at": 1.8
+  },
+  {
+   "who": "vir",
+   "text": "my share, itemized",
+   "at": 3.4,
+   "pay": 14.25,
+   "react": "🥣 6"
+  },
+  {
+   "who": "cap",
+   "text": "expensing this",
+   "at": 5.5,
+   "pay": 32
+  },
+  {
+   "who": "leo",
+   "text": "i’d like to get this one for everyone",
+   "at": 7.2,
+   "react": "👏 8"
+  },
+  {
+   "who": "leo",
+   "text": "wait how much",
+   "at": 9.5,
+   "react": "😂 9"
+  },
+  {
+   "who": "gem",
+   "text": "sent it!! who’s dave",
+   "at": 11.4
+  },
+  {
+   "who": "can",
+   "text": "me + pisces. don’t tell pisces",
+   "at": 13.2,
+   "pay": 64
+  },
+  {
+   "who": "pis",
+   "text": "aw it says i already paid",
+   "at": 15.2,
+   "react": "💛"
+  },
+  {
+   "who": "lib",
+   "text": "should i send it now or is that needy",
+   "at": 17.2
+  },
+  {
+   "who": "sag",
+   "text": "i’ll get the next one. i’m in peru",
+   "at": 19.4,
+   "react": "🙃 5"
+  },
+  {
+   "who": "aqu",
+   "text": "do we still believe in money",
+   "at": 21.5
+  },
+  {
+   "who": "tau",
+   "text": "still thinking about that bread",
+   "at": 23.3,
+   "pay": 32
+  },
+  {
+   "who": "sco",
+   "text": "someone had two desserts. i saw",
+   "at": 25
+  },
+  {
+   "who": "sys",
+   "text": "9 days later",
+   "at": 26.8
+  },
+  {
+   "who": "me",
+   "text": "ok. a little rush",
+   "at": 27.6
+  }
+ ],
+ "end": {
+  "at": 29,
+  "bg": "#d9f060",
+  "text": "Who still owes you?",
+  "size": 160,
+  "y": 250,
+  "sub": "Send it to them. No rush.<br><b>vedacharts.com</b>",
+  "subY": 620,
+  "art": [
+   {
+    "what": "leo",
+    "x": 510,
+    "y": 1180,
+    "w": 860,
+    "tilt": -4
+   },
+   {
+    "emoji": "💸",
+    "x": 250,
+    "y": 880,
+    "w": 220,
+    "tilt": 12
+   }
+  ]
+ }
+}

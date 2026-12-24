@@ -84,6 +84,12 @@ Pictures, for `what`: `aries` `taurus` `gemini` `cancer` `leo` `virgo` `libra` `
 - Besides the creatures, `what` can be `sun`, `moon` (`phase`: 0 new, .25 first quarter, .5 full), `star`, `disc` (a planet: `color`, `bands: true`, `ring: "#colour"`), `label` (`text`, `size`, `color`) or `wheel` (`only`: the signs left in colour). `galaxy` (added 2026-12-20) is a paper-cut spiral galaxy: `color` (main arms, default gold), `color2` (thin inner arms), `arms` (default 2); pair it with `move: "spin"`.
 - `strips`: the two-zodiacs strip, `{sign, y, at (degrees into the sign), shift, slideAt, top, bottom}`.
 
+- Added 2026-12-25 (see `video/2026/12/2026-12-25-aquarius-turn-off-the-water.json`), all optional:
+  - `water` (on a scene): a sea of paper waves, `{colors (up to 5, back to front), from, to, at, over}`. `from` and `to` are heights in pixels, so the water can rise or fall. The first layer is behind art with `z` 2 to 4 and the rest are in front, which hides whatever is below the surface.
+  - Art `stream` (poured water, with `h`) and `podium` (1, 2, 3; `color`, `color2`).
+  - `path` on any art: `[[seconds, x, y], ...]`, to move it from place to place. `until` hides it again. An art with `in: "none"` and its own `at` now waits for that time.
+  - `sounds` on a scene: extra sounds such as `pour` and `splash`, timed from the start of the scene.
+
 Plain discs and wheels look generic. Give the creatures the main part.
 
 ### sky
@@ -112,6 +118,7 @@ Places, distances and phases come from the Swiss Ephemeris, so the picture is ri
 - `len`; `theme` (`bg`, and `me` for your own bubbles); `title`, `sub`; `title2` with `titleAt` when someone renames the chat; `seed` (the closing chord).
 - `people`: `name` and `face` (a sign, or an emoji and a colour: `"🐶|#c9d99a"`).
 - `messages`: `who` (`me` for you, `sys` for a notice), `text` (3 lines at most), `at` (below 0 means it's there from the start), `react`, `reactAt`, `typing` (seconds of dots), `quick: true` (no dots).
+- Added 2026-12-25 (see `video/2026/12/2026-12-25-who-owes-you.json`): `pay` on a message turns it into a payment of that many dollars, with `text` as the note. `tally: {goal}` adds the payments up in a bar under the title. `theme.pay` is their colour.
 - `end`: `at`, `bg`, `text`, `size`, `y`, `sub`, `subY`, `art` (creatures, or `emoji` in place of `what`). It needs at least 2.6 seconds.
 
 ### Credits

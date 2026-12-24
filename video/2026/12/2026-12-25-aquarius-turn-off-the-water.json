@@ -1,0 +1,567 @@
+{
+ "look": "atlas",
+ "file": "2026-12-25-aquarius-turn-off-the-water",
+ "tune": "b",
+ "beat": 0.21,
+ "scenes": [
+  {
+   "dur": 2.6,
+   "bg": "#fbe26b",
+   "enter": "none",
+   "ink": "#11323c",
+   "words": [
+    {
+     "text": "Aquarius,",
+     "size": 196,
+     "y": 222,
+     "at": 0
+    },
+    {
+     "text": "turn off the water.",
+     "size": 107,
+     "y": 440,
+     "at": 0
+    }
+   ],
+   "art": [
+    {
+     "what": "aquarius",
+     "x": 600,
+     "y": 1010,
+     "w": 900,
+     "in": "none",
+     "move": "sway",
+     "z": 2
+    },
+    {
+     "what": "stream",
+     "x": 150,
+     "y": 1290,
+     "w": 150,
+     "h": 760,
+     "in": "none",
+     "z": 3
+    }
+   ],
+   "water": {
+    "colors": [
+     "#0b6e80",
+     "#17a3a3",
+     "#0f8791",
+     "#0d7583",
+     "#0a6272"
+    ],
+    "from": 1560,
+    "to": 1400,
+    "over": 2.4
+   },
+   "sounds": [
+    {
+     "k": "pour",
+     "t": 0,
+     "d": 2.6
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": "#fbe26b",
+   "enter": "none",
+   "ink": "#11323c",
+   "words": [
+    {
+     "text": "Something’s<br>in the water.",
+     "size": 146,
+     "y": 212,
+     "at": 0.35
+    }
+   ],
+   "art": [
+    {
+     "what": "aquarius",
+     "x": 790,
+     "y": 1010,
+     "w": 640,
+     "in": "none",
+     "move": "bob",
+     "z": 2
+    },
+    {
+     "what": "capricorn",
+     "x": 500,
+     "y": 1235,
+     "w": 900,
+     "tilt": 38,
+     "at": 0.7,
+     "in": "rise",
+     "move": "scuttle",
+     "z": 3
+    }
+   ],
+   "water": {
+    "colors": [
+     "#0b6e80",
+     "#17a3a3",
+     "#0f8791",
+     "#0d7583",
+     "#0a6272"
+    ],
+    "from": 1400,
+    "to": 1010,
+    "over": 1.2
+   },
+   "sounds": [
+    {
+     "k": "pour",
+     "t": 0,
+     "d": 1.6
+    },
+    {
+     "k": "splash",
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": "#bfeee4",
+   "enter": "right",
+   "ink": "#11323c",
+   "words": [
+    {
+     "text": "You’re probably a",
+     "size": 112,
+     "y": 205,
+     "at": 0.3
+    },
+    {
+     "text": "Capricorn.",
+     "size": 190,
+     "y": 325,
+     "at": 0.85,
+     "color": "#d6362b"
+    }
+   ],
+   "art": [
+    {
+     "what": "capricorn",
+     "x": 560,
+     "y": 1010,
+     "w": 1040,
+     "at": 0.55,
+     "tilt": -10,
+     "in": "rise",
+     "move": "charge",
+     "z": 3
+    }
+   ],
+   "water": {
+    "colors": [
+     "#0b6e80",
+     "#17a3a3",
+     "#0f8791",
+     "#0d7583",
+     "#0a6272"
+    ],
+    "from": 1270
+   },
+   "sounds": [
+    {
+     "k": "splash",
+     "t": 0.65,
+     "g": 1.4
+    }
+   ]
+  },
+  {
+   "dur": 6.4,
+   "bg": "#fdf0d2",
+   "enter": "left",
+   "ink": "#11323c",
+   "words": [
+    {
+     "text": "Vedic charts follow the stars, and the Sun is still with the goat.",
+     "size": 80,
+     "y": 202,
+     "at": 0.3,
+     "until": 3.1
+    },
+    {
+     "text": "The Sun won’t reach the water bearer until February 13.",
+     "size": 80,
+     "y": 202,
+     "at": 3.5
+    }
+   ],
+   "art": [
+    {
+     "what": "aquarius",
+     "x": 285,
+     "y": 1130,
+     "w": 500,
+     "at": 0.3,
+     "in": "drop",
+     "move": "sway",
+     "z": 2
+    },
+    {
+     "what": "capricorn",
+     "x": 790,
+     "y": 1130,
+     "w": 540,
+     "at": 0.45,
+     "in": "drop",
+     "move": "sway",
+     "z": 2
+    },
+    {
+     "what": "sun",
+     "x": 800,
+     "y": 650,
+     "w": 230,
+     "at": 0.8,
+     "in": "drop",
+     "z": 4,
+     "path": [
+      [
+       0,
+       800,
+       650
+      ],
+      [
+       2.9,
+       800,
+       650
+      ],
+      [
+       3.5,
+       640,
+       650
+      ],
+      [
+       4.0,
+       300,
+       650
+      ]
+     ]
+    },
+    {
+     "what": "label",
+     "x": 800,
+     "y": 815,
+     "w": 300,
+     "text": "January 20",
+     "size": 56,
+     "color": "#d6362b",
+     "at": 0.9,
+     "until": 1.7,
+     "in": "none",
+     "z": 5,
+     "path": [
+      [
+       0,
+       800,
+       815
+      ],
+      [
+       2.9,
+       800,
+       815
+      ],
+      [
+       3.5,
+       640,
+       815
+      ],
+      [
+       4.0,
+       300,
+       815
+      ]
+     ]
+    },
+    {
+     "what": "label",
+     "x": 800,
+     "y": 815,
+     "w": 300,
+     "text": "February 1",
+     "size": 56,
+     "color": "#d6362b",
+     "at": 1.7,
+     "until": 2.5,
+     "in": "none",
+     "z": 5,
+     "path": [
+      [
+       0,
+       800,
+       815
+      ],
+      [
+       2.9,
+       800,
+       815
+      ],
+      [
+       3.5,
+       640,
+       815
+      ],
+      [
+       4.0,
+       300,
+       815
+      ]
+     ]
+    },
+    {
+     "what": "label",
+     "x": 800,
+     "y": 815,
+     "w": 300,
+     "text": "February 10",
+     "size": 56,
+     "color": "#d6362b",
+     "at": 2.5,
+     "until": 3.4,
+     "in": "none",
+     "z": 5,
+     "path": [
+      [
+       0,
+       800,
+       815
+      ],
+      [
+       2.9,
+       800,
+       815
+      ],
+      [
+       3.5,
+       640,
+       815
+      ],
+      [
+       4.0,
+       300,
+       815
+      ]
+     ]
+    },
+    {
+     "what": "label",
+     "x": 800,
+     "y": 815,
+     "w": 300,
+     "text": "February 13",
+     "size": 56,
+     "color": "#d6362b",
+     "at": 3.4,
+     "until": 99,
+     "in": "none",
+     "z": 5,
+     "path": [
+      [
+       0,
+       800,
+       815
+      ],
+      [
+       2.9,
+       800,
+       815
+      ],
+      [
+       3.5,
+       640,
+       815
+      ],
+      [
+       4.0,
+       300,
+       815
+      ]
+     ]
+    }
+   ],
+   "water": {
+    "colors": [
+     "#0b6e80",
+     "#17a3a3",
+     "#0f8791",
+     "#0d7583",
+     "#0a6272"
+    ],
+    "from": 1330
+   },
+   "sounds": [
+    {
+     "k": "slide",
+     "t": 3,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": "#ee5b47",
+   "enter": "up",
+   "ink": "#11323c",
+   "words": [
+    {
+     "text": "Born January 20 to February 10?",
+     "size": 100,
+     "y": 202,
+     "at": 0.3
+    },
+    {
+     "text": "You’re the GOAT.",
+     "size": 122,
+     "y": 422,
+     "at": 1.5,
+     "color": "#fff6df"
+    }
+   ],
+   "art": [
+    {
+     "what": "podium",
+     "x": 540,
+     "y": 1330,
+     "w": 900,
+     "at": 0.3,
+     "in": "rise",
+     "z": 1,
+     "color2": "#12909a",
+     "color": "#e0a02a"
+    },
+    {
+     "what": "capricorn",
+     "x": 545,
+     "y": 935,
+     "w": 600,
+     "at": 1.1,
+     "in": "drop",
+     "move": "bob",
+     "z": 3
+    },
+    {
+     "what": "aries",
+     "x": 185,
+     "y": 1160,
+     "w": 330,
+     "at": 0.6,
+     "in": "drop",
+     "z": 2
+    },
+    {
+     "what": "taurus",
+     "x": 895,
+     "y": 1215,
+     "w": 320,
+     "at": 0.75,
+     "in": "drop",
+     "z": 2,
+     "flip": true
+    }
+   ],
+   "water": {
+    "colors": [
+     "#0b6e80",
+     "#17a3a3",
+     "#0f8791",
+     "#0d7583",
+     "#0a6272"
+    ],
+    "from": 1580
+   },
+   "sounds": [
+    {
+     "k": "splash",
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "bg": "#fbe26b",
+   "enter": "down",
+   "ink": "#11323c",
+   "words": [
+    {
+     "text": "Got an Aquarius? Tell them to check the tub.",
+     "size": 104,
+     "y": 212,
+     "at": 0.3
+    },
+    {
+     "text": "vedacharts.com",
+     "size": 64,
+     "y": 1450,
+     "at": 1.2,
+     "style": "italic",
+     "color": "#fff6df",
+     "over": true
+    }
+   ],
+   "art": [
+    {
+     "what": "aquarius",
+     "x": 480,
+     "y": 980,
+     "w": 720,
+     "at": 0.3,
+     "in": "drop",
+     "move": "bob",
+     "z": 2
+    },
+    {
+     "what": "stream",
+     "x": 124,
+     "y": 1160,
+     "w": 118,
+     "h": 520,
+     "at": 0.5,
+     "in": "none",
+     "z": 3
+    },
+    {
+     "what": "capricorn",
+     "x": 1010,
+     "y": 1290,
+     "w": 760,
+     "tilt": 38,
+     "at": 0.9,
+     "in": "rise",
+     "move": "scuttle",
+     "z": 3
+    }
+   ],
+   "water": {
+    "colors": [
+     "#0b6e80",
+     "#17a3a3",
+     "#0f8791",
+     "#0d7583",
+     "#0a6272"
+    ],
+    "from": 1400,
+    "to": 1080,
+    "at": 0.4,
+    "over": 3.4
+   },
+   "sounds": [
+    {
+     "k": "pour",
+     "t": 0.4,
+     "d": 3.6
+    },
+    {
+     "k": "splash",
+     "t": 1
+    }
+   ]
+  }
+ ]
+}
