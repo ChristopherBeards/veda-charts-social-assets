@@ -13,7 +13,7 @@ const level=(wav,lufs)=>{if(lufs==null)return[];const m=[...spawnSync(ffmpeg,['-
  for(const spec of specs){if(!['atlas','sky','chat'].includes(spec.look))throw Error(`${spec.file}: "look" must be atlas, sky or chat`);
   if(spec.look==='sky')spec.eph=JSON.parse(execFileSync(process.env.PYTHON||'python3',[path.join(__dirname,'positions.py'),JSON.stringify({lat:spec.lat??40,lon:spec.lon??-95,when:[...new Set(spec.cam.map(c=>c.when||spec.when))]})]));
   const page=await browser.newPage({viewport:{width:1080,height:1920}});const errs=[];page.on('pageerror',e=>errs.push(e.message));
-  await page.goto('file://'+path.join(__dirname,spec.look+'.html'));const info=await page.evaluate(s=>init(s),spec);
+  await page.goto('file://'+path.join(__dirname,(spec.look==='chat'&&spec.call?'call':spec.look)+'.html'));const info=await page.evaluate(s=>init(s),spec);
   if(soundOnly){if(errs.length)throw Error(errs[0]);const b=path.join(outDir,spec.file);synth(b+'.wav',info.len,info.ev,info.bed);execFileSync(ffmpeg,['-v','error','-y','-i',b+'.mp4','-i',b+'.wav','-map','0:v','-map','1:a','-c:v','copy',...level(b+'.wav',info.lufs),'-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',b+'.new.mp4']);fs.renameSync(b+'.new.mp4',b+'.mp4');fs.unlinkSync(b+'.wav');console.log(`${spec.file}: new sound`);await page.close();continue}
   const problems=[...errs,...await page.evaluate(()=>audit())];if(info.len<10||info.len>32)problems.push(`${info.len.toFixed(1)} seconds long: keep it between 10 and 32`);
   const base=path.join(outDir,spec.file),times=await page.evaluate(()=>stills());

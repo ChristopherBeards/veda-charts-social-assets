@@ -121,6 +121,16 @@ Places, distances and phases come from the Swiss Ephemeris, so the picture is ri
 - Added 2026-12-25 (see `video/2026/12/2026-12-25-who-owes-you.json`): `pay` on a message turns it into a payment of that many dollars, with `text` as the note. `tally: {goal}` adds the payments up in a bar under the title. `theme.pay` is their colour.
 - `end`: `at`, `bg`, `text`, `size`, `y`, `sub`, `subY`, `art` (creatures, or `emoji` in place of `what`). It needs at least 2.6 seconds.
 
+### chat, as a video call (added 2026-12-26)
+
+`"look": "chat"` with `"call": true` draws a video call in place of a text chat (`call.html`; example: `video/2026/12/2026-12-26-pisces-your-fish-called.json`). The callers are creatures cut out of the star atlas: `fish1` and `fish2` (the two halves of Pisces, tied together by a cord that goes tight at each time in `tugs`) and `aquarius`. To add a caller, give it an outline in `PIECES` and a seat in each layout in `LAY`.
+
+- `len`, `lufs`, `clock` (where the call timer starts), `colors`, `names`, `you`: `{bg, faces: [{at, face}]}` (your own small window, an emoji that changes).
+- `layouts`: `[{at, is}]`, where `is` is `duo` (two tiles), `trio` (three) or `share` (a shared screen of the sky, with the callers in a row below). `note`: a notice such as "Aquarius joined the call".
+- `lines`: `who`, `at`, `text`, and optionally `size`, `until`, `hot` (a colour, for the line that matters), `tag` (the speaker's name in the bubble) and `solo` (clears every other bubble).
+- `share.path`: `[[seconds, days after February 19], ...]`. The Sun moves one degree a day across the end of Aquarius and the start of Pisces, and the date follows it.
+- `music`: `{beat, notes, bass}`. `sounds`: extra sounds. `end`: `at`, `bg`, `ink`, `text`, `size`, `y`, `sub`, `subY`, `fish: [x1, y1, x2, y2, size]`.
+
 ### Credits
 
 - Creatures: *Urania's Mirror* (1824), engraved by Sidney Hall, public domain.

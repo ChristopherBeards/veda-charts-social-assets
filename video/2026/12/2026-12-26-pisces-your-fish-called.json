@@ -1,0 +1,241 @@
+{
+ "look": "chat",
+ "call": true,
+ "file": "2026-12-26-pisces-your-fish-called",
+ "len": 28.299999999999997,
+ "lufs": -18,
+ "clock": 1,
+ "colors": {
+  "fish1": "#ff8fc0",
+  "fish2": "#ff7a33",
+  "aquarius": "#8fe3c0"
+ },
+ "names": {
+  "fish1": "Fish 1",
+  "fish2": "Fish 2",
+  "aquarius": "Aquarius"
+ },
+ "you": {
+  "bg": "#5b2be0",
+  "faces": [
+   {
+    "at": 0,
+    "face": "🙂"
+   },
+   {
+    "at": 6.3,
+    "face": "😳"
+   },
+   {
+    "at": 10.6,
+    "face": "🤨"
+   },
+   {
+    "at": 21.7,
+    "face": "🫠"
+   }
+  ]
+ },
+ "layouts": [
+  {
+   "at": 0,
+   "is": "duo"
+  },
+  {
+   "at": 9.7,
+   "is": "trio"
+  },
+  {
+   "at": 13.8,
+   "is": "share"
+  },
+  {
+   "at": 21.7,
+   "is": "duo"
+  }
+ ],
+ "tugs": [
+  4.75,
+  8.0,
+  23.3
+ ],
+ "note": {
+  "at": 9.75,
+  "until": 10.7,
+  "y": 780,
+  "text": "Aquarius joined the call"
+ },
+ "lines": [
+  {
+   "who": "fish1",
+   "at": 0,
+   "text": "Pisces, it’s<br>your fish.",
+   "until": 3.5,
+   "size": 118
+  },
+  {
+   "who": "fish2",
+   "at": 1.8,
+   "text": "We have to<br>tell you something."
+  },
+  {
+   "who": "fish1",
+   "at": 3.6,
+   "text": "You tell them."
+  },
+  {
+   "who": "fish2",
+   "at": 4.7,
+   "text": "No, YOU tell them."
+  },
+  {
+   "who": "fish1",
+   "at": 5.9,
+   "text": "You’re probably an Aquarius.",
+   "hot": "#5b2be0",
+   "size": 92
+  },
+  {
+   "who": "fish2",
+   "at": 7.9,
+   "text": "I had a whole speech."
+  },
+  {
+   "who": "aquarius",
+   "at": 10.7,
+   "text": "Hi. I brought water."
+  },
+  {
+   "who": "fish1",
+   "at": 12.0,
+   "text": "Finally."
+  },
+  {
+   "who": "fish2",
+   "at": 12.7,
+   "text": "OK, I like him."
+  },
+  {
+   "who": "aquarius",
+   "at": 14.2,
+   "tag": "Aquarius",
+   "solo": true,
+   "text": "Vedic charts<br>follow the stars."
+  },
+  {
+   "who": "aquarius",
+   "at": 15.8,
+   "tag": "Aquarius",
+   "solo": true,
+   "text": "Born February 19 to March 12?<br>The Sun was with me,<br>so you’re mine.",
+   "size": 60
+  },
+  {
+   "who": "fish2",
+   "at": 19.0,
+   "tag": "Fish 2",
+   "solo": true,
+   "text": "It gets to us March 14.<br>Born after that?<br>You’re all ours."
+  },
+  {
+   "who": "fish1",
+   "at": 22.0,
+   "text": "OK.<br>You hang up.",
+   "size": 96
+  },
+  {
+   "who": "fish2",
+   "at": 23.2,
+   "text": "No, you hang up."
+  }
+ ],
+ "share": {
+  "path": [
+   [
+    14.2,
+    0
+   ],
+   [
+    15.8,
+    0
+   ],
+   [
+    18.6,
+    21.4
+   ],
+   [
+    19.0,
+    21.4
+   ],
+   [
+    19.7,
+    23.9
+   ],
+   [
+    21.7,
+    23.9
+   ]
+  ]
+ },
+ "music": {
+  "beat": 0.2,
+  "notes": [
+   523.3,
+   0,
+   659.3,
+   0,
+   784,
+   659.3,
+   0,
+   587.3,
+   0,
+   523.3,
+   0,
+   440,
+   523.3,
+   0,
+   587.3,
+   0
+  ],
+  "bass": [
+   130.8,
+   98,
+   110,
+   87.3
+  ]
+ },
+ "sounds": [
+  {
+   "k": "splash",
+   "t": 9.8,
+   "g": 1.2
+  },
+  {
+   "k": "pour",
+   "t": 10.7,
+   "d": 1.3
+  },
+  {
+   "k": "splash",
+   "t": 19.4,
+   "g": 0.8
+  }
+ ],
+ "end": {
+  "at": 24.799999999999997,
+  "bg": "#0f4a3a",
+  "ink": "#ffc2dc",
+  "y": 206,
+  "size": 116,
+  "text": "It’s for a Pisces.<br>Can they come<br>to the phone?",
+  "sub": "vedacharts.com",
+  "subY": 575,
+  "fish": [
+   380,
+   860,
+   690,
+   1250,
+   1.12
+  ]
+ }
+}
