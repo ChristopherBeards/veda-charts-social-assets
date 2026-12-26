@@ -13,6 +13,8 @@ function synth(wav,len,ev,bed){const sr=48000,n=Math.round(sr*len),L=new Float64
   if(e.k==='cricket'){const f=e.f||4300;put(e.t,e.d||3,x=>{const c=x%.62;return c<.24?g*.035*Math.sin(2*Math.PI*f*x)*Math.max(0,Math.sin(2*Math.PI*c/.06))*Math.min(1,x/.3)*Math.min(1,((e.d||3)-x)/.3):0},e.p||0)}
   if(e.k==='splash'){let lp=0,hp=0;put(e.t,.7,x=>{lp+=.3*(rnd()-lp);hp+=.03*(lp-hp);return g*.7*(lp-hp)*Math.exp(-6*x)*Math.min(1,x/.01)})}
   if(e.k==='pour'){const d=e.d||2;let lp=0,hp=0;put(e.t,d,x=>{lp+=.22*(rnd()-lp);hp+=.05*(lp-hp);return g*.16*(lp-hp)*(.7+.3*Math.sin(x*23)*Math.sin(x*7))*Math.min(1,x/.15)*Math.min(1,(d-x)/.25)});for(let q=0;q<d*7;q++){const f=380+400*Math.abs(rnd());put(e.t+q/7+.05*rnd(),.07,x=>g*.045*Math.sin(2*Math.PI*(f*x+f*4*x*x))*Math.exp(-40*x))}}
+  if(e.k==='honk'){const d=e.d||.32;put(e.t,d,x=>{let v=0;for(const f of[392,494])for(const h of[1,2,3,4])v+=Math.sin(2*Math.PI*f*h*x)/h;return g*.11*Math.tanh(v)*Math.min(1,x/.012)*Math.min(1,(d-x)/.03)})}
+  if(e.k==='ring'){const d=e.d||.9;put(e.t,d,x=>g*.1*(Math.sin(2*Math.PI*1180*x)+Math.sin(2*Math.PI*1480*x))*(.5+.5*Math.sign(Math.sin(2*Math.PI*22*x)))*Math.min(1,x/.01)*Math.min(1,(d-x)/.1))}
   if(e.k==='swell'){const d=e.d||4;for(const [m,a]of[[1,.2],[1.5,.12],[2,.1],[3,.04]])put(e.t,d,x=>g*a*Math.sin(2*Math.PI*e.f*m*x*(1+.0006*Math.sin(5*x)))*Math.sin(Math.PI*Math.min(1,x/d))**1.2)}
   if(e.k==='note'){put(e.t,3.2,x=>g*.2*(Math.sin(2*Math.PI*e.f*x)+.22*Math.sin(4*Math.PI*e.f*x)*Math.exp(-3*x))*Math.exp(-1.7*x)*Math.min(1,x/.03)*Math.min(1,(3.2-x)/.3),e.p||0)}
   if(e.k==='chime'){put(e.t,2.6,x=>g*.15*(Math.sin(2*Math.PI*e.f*x)+.35*Math.sin(2*Math.PI*e.f*2.76*x)*Math.exp(-4*x))*Math.exp(-2*x)*Math.min(1,x/.004),e.p||0)}}

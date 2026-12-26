@@ -1,0 +1,538 @@
+{
+ "look": "atlas",
+ "file": "2026-12-27-chart-for-your-car",
+ "tune": "d",
+ "beat": 0.2,
+ "scenes": [
+  {
+   "dur": 2.9,
+   "bg": "#a9d6e5",
+   "enter": "none",
+   "ink": "#2a1710",
+   "words": [
+    {
+     "text": "There’s a chart for your car.",
+     "size": 172,
+     "y": 228
+    }
+   ],
+   "art": [
+    {
+     "what": "emoji",
+     "e": "🚗",
+     "x": 540,
+     "y": 1190,
+     "w": 860,
+     "in": "none",
+     "move": "charge",
+     "z": 3
+    }
+   ],
+   "sounds": [
+    {
+     "k": "honk",
+     "t": 0.25,
+     "d": 0.16
+    },
+    {
+     "k": "honk",
+     "t": 0.5,
+     "d": 0.4
+    }
+   ]
+  },
+  {
+   "dur": 3.5,
+   "bg": "#ffe08a",
+   "enter": "up",
+   "ink": "#2a1710",
+   "words": [
+    {
+     "text": "Your birth chart has smaller charts inside it.",
+     "size": 104,
+     "y": 212,
+     "at": 0.2
+    }
+   ],
+   "art": [
+    {
+     "what": "cabinet",
+     "drawers": [
+      [
+       "Marriage",
+       "💍"
+      ],
+      [
+       "Money",
+       "💰"
+      ],
+      [
+       "Work",
+       "💼"
+      ],
+      [
+       "Siblings",
+       "🍕"
+      ],
+      [
+       "Parents",
+       "☎️"
+      ],
+      [
+       "Kids",
+       "🧸"
+      ],
+      [
+       "School",
+       "📚"
+      ],
+      [
+       "Worship",
+       "🪔"
+      ],
+      [
+       "Cars",
+       "🚗"
+      ]
+     ],
+     "x": 540,
+     "y": 1050,
+     "w": 880,
+     "at": 0.2,
+     "in": "rise",
+     "from": 0.9,
+     "step": 0.27
+    }
+   ],
+   "sounds": [
+    {
+     "k": "tick",
+     "t": 0.9,
+     "g": 3
+    },
+    {
+     "k": "tick",
+     "t": 1.17,
+     "g": 3
+    },
+    {
+     "k": "tick",
+     "t": 1.44,
+     "g": 3
+    },
+    {
+     "k": "tick",
+     "t": 1.71,
+     "g": 3
+    },
+    {
+     "k": "tick",
+     "t": 1.98,
+     "g": 3
+    },
+    {
+     "k": "tick",
+     "t": 2.25,
+     "g": 3
+    },
+    {
+     "k": "tick",
+     "t": 2.52,
+     "g": 3
+    },
+    {
+     "k": "tick",
+     "t": 2.79,
+     "g": 3
+    },
+    {
+     "k": "tick",
+     "t": 3.06,
+     "g": 3
+    }
+   ]
+  },
+  {
+   "dur": 1.55,
+   "bg": "#e7a0a0",
+   "enter": "right",
+   "ink": "#2a1710",
+   "words": [
+    {
+     "text": "One for marriage.",
+     "size": 128,
+     "y": 205,
+     "at": 0.1
+    }
+   ],
+   "art": [
+    {
+     "what": "drawer-back",
+     "x": 540,
+     "y": 1090,
+     "w": 960,
+     "in": "none",
+     "z": 1
+    },
+    {
+     "what": "emoji",
+     "e": "💍",
+     "x": 540,
+     "y": 820,
+     "w": 520,
+     "at": 0.2,
+     "in": "rise",
+     "move": "sway",
+     "z": 3
+    },
+    {
+     "what": "drawer",
+     "text": "Marriage",
+     "x": 540,
+     "y": 1370,
+     "w": 980,
+     "in": "none",
+     "z": 5
+    }
+   ],
+   "sounds": []
+  },
+  {
+   "dur": 1.55,
+   "bg": "#2f8f5b",
+   "enter": "left",
+   "ink": "#fff1d6",
+   "words": [
+    {
+     "text": "One for money.",
+     "size": 128,
+     "y": 205,
+     "at": 0.1
+    }
+   ],
+   "art": [
+    {
+     "what": "drawer-back",
+     "x": 540,
+     "y": 1090,
+     "w": 960,
+     "in": "none",
+     "z": 1
+    },
+    {
+     "what": "emoji",
+     "e": "💰",
+     "x": 330,
+     "y": 860,
+     "w": 430,
+     "at": 0.15,
+     "in": "rise",
+     "move": "bob",
+     "z": 3
+    },
+    {
+     "what": "emoji",
+     "e": "💸",
+     "x": 780,
+     "y": 800,
+     "w": 400,
+     "at": 0.35,
+     "in": "rise",
+     "move": "sway",
+     "z": 2
+    },
+    {
+     "what": "drawer",
+     "text": "Money",
+     "x": 540,
+     "y": 1370,
+     "w": 980,
+     "in": "none",
+     "z": 5
+    }
+   ],
+   "sounds": []
+  },
+  {
+   "dur": 1.75,
+   "bg": "#ffe08a",
+   "enter": "right",
+   "ink": "#2a1710",
+   "words": [
+    {
+     "text": "One for siblings.",
+     "size": 128,
+     "y": 205,
+     "at": 0.1
+    }
+   ],
+   "art": [
+    {
+     "what": "drawer-back",
+     "x": 540,
+     "y": 1090,
+     "w": 960,
+     "in": "none",
+     "z": 1
+    },
+    {
+     "what": "gemini",
+     "x": 470,
+     "y": 850,
+     "w": 640,
+     "at": 0.15,
+     "in": "rise",
+     "move": "sway",
+     "z": 3
+    },
+    {
+     "what": "emoji",
+     "e": "🍕",
+     "x": 880,
+     "y": 690,
+     "w": 240,
+     "at": 0.45,
+     "in": "pop",
+     "move": "bob",
+     "z": 4
+    },
+    {
+     "what": "drawer",
+     "text": "Siblings",
+     "x": 540,
+     "y": 1370,
+     "w": 980,
+     "in": "none",
+     "z": 5
+    }
+   ],
+   "sounds": []
+  },
+  {
+   "dur": 1.75,
+   "bg": "#a9d6e5",
+   "enter": "left",
+   "ink": "#2a1710",
+   "words": [
+    {
+     "text": "One for your parents.",
+     "size": 128,
+     "y": 205,
+     "at": 0.1
+    }
+   ],
+   "art": [
+    {
+     "what": "drawer-back",
+     "x": 540,
+     "y": 1090,
+     "w": 960,
+     "in": "none",
+     "z": 1
+    },
+    {
+     "what": "emoji",
+     "e": "☎️",
+     "x": 540,
+     "y": 850,
+     "w": 560,
+     "at": 0.15,
+     "in": "rise",
+     "move": "scuttle",
+     "z": 3
+    },
+    {
+     "what": "drawer",
+     "text": "Parents",
+     "x": 540,
+     "y": 1370,
+     "w": 980,
+     "in": "none",
+     "z": 5
+    }
+   ],
+   "sounds": [
+    {
+     "k": "ring",
+     "t": 0.35,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": "#f2a03d",
+   "enter": "right",
+   "ink": "#2a1710",
+   "words": [
+    {
+     "text": "And one for cars.",
+     "size": 108,
+     "y": 205,
+     "at": 0.1
+    },
+    {
+     "text": "For good luck and flat tires.",
+     "size": 78,
+     "y": 365,
+     "at": 1.1,
+     "style": "italic"
+    }
+   ],
+   "art": [
+    {
+     "what": "drawer-back",
+     "x": 540,
+     "y": 1090,
+     "w": 960,
+     "in": "none",
+     "z": 1
+    },
+    {
+     "what": "emoji",
+     "e": "🚗",
+     "x": 540,
+     "y": 900,
+     "w": 740,
+     "at": 0.3,
+     "in": "rise",
+     "move": "charge",
+     "z": 3
+    },
+    {
+     "what": "drawer",
+     "text": "Cars",
+     "x": 540,
+     "y": 1370,
+     "w": 980,
+     "in": "none",
+     "z": 5
+    }
+   ],
+   "sounds": [
+    {
+     "k": "honk",
+     "t": 0.7,
+     "d": 0.16
+    },
+    {
+     "k": "honk",
+     "t": 0.95,
+     "d": 0.4
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": "#f3e2bd",
+   "enter": "left",
+   "ink": "#2a1710",
+   "words": [
+    {
+     "text": "The old books call it the chart of vehicles.",
+     "size": 108,
+     "y": 200,
+     "at": 0.2
+    },
+    {
+     "text": "This was a vehicle.",
+     "size": 104,
+     "y": 1390,
+     "at": 1.7,
+     "color": "#c93a2b"
+    }
+   ],
+   "art": [
+    {
+     "what": "taurus",
+     "x": 540,
+     "y": 960,
+     "w": 960,
+     "at": 1.3,
+     "in": "slap-right",
+     "move": "charge",
+     "z": 3
+    }
+   ],
+   "sounds": [
+    {
+     "k": "honk",
+     "t": 2.5,
+     "d": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": "#1f4d5c",
+   "enter": "down",
+   "ink": "#fff1d6",
+   "words": [
+    {
+     "text": "Which drawer would you open first?",
+     "size": 106,
+     "y": 212,
+     "at": 0.2
+    },
+    {
+     "text": "vedacharts.com",
+     "size": 54,
+     "y": 1445,
+     "at": 0.8,
+     "style": "italic"
+    }
+   ],
+   "art": [
+    {
+     "what": "cabinet",
+     "drawers": [
+      [
+       "Marriage",
+       "💍"
+      ],
+      [
+       "Money",
+       "💰"
+      ],
+      [
+       "Work",
+       "💼"
+      ],
+      [
+       "Siblings",
+       "🍕"
+      ],
+      [
+       "Parents",
+       "☎️"
+      ],
+      [
+       "Kids",
+       "🧸"
+      ],
+      [
+       "School",
+       "📚"
+      ],
+      [
+       "Worship",
+       "🪔"
+      ],
+      [
+       "Cars",
+       "🚗"
+      ]
+     ],
+     "x": 540,
+     "y": 1000,
+     "w": 770,
+     "at": 0.2,
+     "in": "drop",
+     "from": 1.2,
+     "step": 0.36
+    }
+   ]
+  }
+ ]
+}

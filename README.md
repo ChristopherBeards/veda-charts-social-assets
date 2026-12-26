@@ -89,6 +89,11 @@ Pictures, for `what`: `aries` `taurus` `gemini` `cancer` `leo` `virgo` `libra` `
   - Art `stream` (poured water, with `h`) and `podium` (1, 2, 3; `color`, `color2`).
   - `path` on any art: `[[seconds, x, y], ...]`, to move it from place to place. `until` hides it again. An art with `in: "none"` and its own `at` now waits for that time.
   - `sounds` on a scene: extra sounds such as `pour` and `splash`, timed from the start of the scene.
+- Added 2026-12-27 (see `video/2026/12/2026-12-27-chart-for-your-car.json`), all optional:
+  - Art `emoji` (`e`): any emoji as a paper cut-out with a cream edge.
+  - Art `cabinet`: a card catalogue, three drawers to a row, `drawers: [[label, emoji], ...]`. From `from` seconds, one drawer opens every `step` seconds; `loop: true` starts again. `color` and `color2` are the wood.
+  - Art `drawer` (`text`, `color`) and `drawer-back`: one big open drawer in two pieces. Give the back a low `z`, the front a high one, and put the contents between them.
+  - Sounds `honk` and `ring`, with `d` for how many seconds they last.
 
 Plain discs and wheels look generic. Give the creatures the main part.
 
@@ -106,6 +111,10 @@ Plain discs and wheels look generic. Give the creatures the main part.
   - `dial`: the day as a wheel with twelve slices, `{from, y, r, turn (seconds for one trip round), bg, slices: [{h, n, c}]}`. The slices start at the right (6 PM) and go clockwise.
   - `clearStars: true` keeps stars out from behind the words. A word can have a `color`.
   - `pluck`: `{beat, notes, bass}`, a plucked tune in place of the soft notes. `sounds`: extra sounds such as `bird` and `cricket`. `lufs` sets the loudness.
+- Added 2026-12-27 (see `video/2026/12/2026-12-27-starlight-from-1947.json`), all optional:
+  - `hero`: one star made the subject, `{at: [RA, Dec], size: [[seconds, pixels], ...], color}`.
+  - `beam`: light travelling from the `hero` star to the `home` house, `{from, land, to, years: [first, last], size, bow, color}`. The year counts up beside it.
+  - `homeAt`: the house's windows stay dark until this second. `moonFrom` and `planetsFrom` hide the Moon and the planets until then.
 - `figures`: `name`, `at`, `to`, `strength`. `planets`: a list of names to draw. `noMoon`, `moonMin` (smallest size in pixels).
 - `labels`: `text`, `of` (anything `look` takes) or `x` and `y`, `dx`, `dy`, `at`, `to`.
 - `words`: `from`, `to`, `text`, `size`, `y`. `<small>` gives a smaller second line.
