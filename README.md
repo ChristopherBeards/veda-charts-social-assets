@@ -95,6 +95,12 @@ Pictures, for `what`: `aries` `taurus` `gemini` `cancer` `leo` `virgo` `libra` `
   - Art `drawer` (`text`, `color`) and `drawer-back`: one big open drawer in two pieces. Give the back a low `z`, the front a high one, and put the contents between them.
   - Sounds `honk` and `ring`, with `d` for how many seconds they last.
 
+- Added 2026-12-28 (see `video/2026/12/2026-12-28-aries-you-came-in-last.json`), all optional:
+  - Art `bib` (`text`, `name`, `color`): a runner's number. Give it the same `move` as the creature under it, and `out: "fall"` to take it off.
+  - Art `track` (`color`, `color2`, `run`: pixels a second that the lanes slide by, `finish`: where a chequered line crosses, in its 1300 units). Place it with `in: "none"`.
+  - Art `lap`: the zodiac as a twelve-part running track seen from above, with the finish line between 12 and 1. Move a `sun` round it with `path`.
+  - Art `baton`, move `gallop`, and the sounds `whistle` and `crowd` (`d`: seconds).
+
 Plain discs and wheels look generic. Give the creatures the main part.
 
 ### sky
@@ -115,6 +121,11 @@ Plain discs and wheels look generic. Give the creatures the main part.
   - `hero`: one star made the subject, `{at: [RA, Dec], size: [[seconds, pixels], ...], color}`.
   - `beam`: light travelling from the `hero` star to the `home` house, `{from, land, to, years: [first, last], size, bow, color}`. The year counts up beside it.
   - `homeAt`: the house's windows stay dark until this second. `moonFrom` and `planetsFrom` hide the Moon and the planets until then.
+- Added 2026-12-28 (see `video/2026/12/2026-12-28-plane-isnt-moving.json`), all optional:
+  - `ground: "airfield"`: a runway with lights, a terminal and a control tower. `tower`: the compass point where it stands, or a list of them. `power`: `[[seconds, 0 to 1], ...]` turns the lights off and on.
+  - `flights`: planes crossing the sky, `[{from, to, a: [x, y], b: [x, y], w, climb}]`, in screen places.
+  - `hero.at` also takes a planet's name, so the subject can be a planet that moves from month to month when the `cam` steps change `when`.
+  - `noSun: true` hides the Sun while the clock runs from one date to another.
 - `figures`: `name`, `at`, `to`, `strength`. `planets`: a list of names to draw. `noMoon`, `moonMin` (smallest size in pixels).
 - `labels`: `text`, `of` (anything `look` takes) or `x` and `y`, `dx`, `dy`, `at`, `to`.
 - `words`: `from`, `to`, `text`, `size`, `y`. `<small>` gives a smaller second line.

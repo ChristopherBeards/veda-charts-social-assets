@@ -1,0 +1,531 @@
+{
+ "look": "atlas",
+ "file": "2026-12-28-aries-you-came-in-last",
+ "tune": "a",
+ "beat": 0.17,
+ "scenes": [
+  {
+   "dur": 2.9,
+   "bg": "#bfe3f0",
+   "enter": "none",
+   "ink": "#16224a",
+   "words": [
+    {
+     "text": "Aries,",
+     "size": 210,
+     "y": 216,
+     "at": 0
+    },
+    {
+     "text": "you came in last.",
+     "size": 122,
+     "y": 440,
+     "at": 0
+    }
+   ],
+   "art": [
+    {
+     "what": "track",
+     "x": 540,
+     "y": 1590,
+     "w": 1300,
+     "at": 0,
+     "z": 0,
+     "in": "none",
+     "run": 900
+    },
+    {
+     "what": "aries",
+     "x": 520,
+     "y": 1090,
+     "w": 1000,
+     "z": 3,
+     "move": "gallop",
+     "tilt": -8,
+     "in": "none"
+    },
+    {
+     "what": "bib",
+     "text": "1",
+     "name": "ARIES",
+     "x": 392,
+     "y": 1062,
+     "w": 255,
+     "z": 4,
+     "move": "gallop",
+     "tilt": -10,
+     "in": "none"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "crowd",
+     "t": 0,
+     "d": 2.8
+    },
+    {
+     "k": "whistle",
+     "t": 0.05,
+     "d": 0.35
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": "#bfe3f0",
+   "enter": "none",
+   "ink": "#16224a",
+   "words": [
+    {
+     "text": "You’re wearing the wrong number.",
+     "size": 118,
+     "y": 216,
+     "at": 0.1
+    }
+   ],
+   "art": [
+    {
+     "what": "track",
+     "x": 540,
+     "y": 1590,
+     "w": 1300,
+     "at": 0,
+     "z": 0,
+     "in": "none"
+    },
+    {
+     "what": "aries",
+     "x": 520,
+     "y": 1090,
+     "w": 1000,
+     "z": 3,
+     "move": "bob",
+     "tilt": -4,
+     "in": "none"
+    },
+    {
+     "what": "bib",
+     "text": "1",
+     "name": "ARIES",
+     "x": 392,
+     "y": 1062,
+     "w": 255,
+     "z": 5,
+     "move": "bob",
+     "tilt": -6,
+     "out": "fall",
+     "outAt": 1.05,
+     "in": "none"
+    },
+    {
+     "what": "bib",
+     "text": "12",
+     "name": "PISCES",
+     "color": "#7a2f8f",
+     "x": 392,
+     "y": 1062,
+     "w": 265,
+     "z": 4,
+     "move": "bob",
+     "tilt": 4,
+     "at": 1.45,
+     "in": "pop"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "whistle",
+     "t": 1.0,
+     "d": 0.25
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": "#16224a",
+   "enter": "right",
+   "ink": "#fffaf0",
+   "words": [
+    {
+     "text": "You’re probably a",
+     "size": 112,
+     "y": 216,
+     "at": 0.2
+    },
+    {
+     "text": "Pisces.",
+     "size": 250,
+     "y": 325,
+     "at": 0.7,
+     "color": "#ffd24d"
+    }
+   ],
+   "art": [
+    {
+     "what": "track",
+     "x": 540,
+     "y": 1590,
+     "w": 1300,
+     "at": 0,
+     "z": 0,
+     "in": "none",
+     "color": "#35549c",
+     "color2": "#7a2f8f",
+     "run": 500
+    },
+    {
+     "what": "pisces",
+     "x": 560,
+     "y": 1120,
+     "w": 1010,
+     "z": 3,
+     "at": 0.4,
+     "move": "gallop",
+     "in": "slap-left"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "crowd",
+     "t": 0.6,
+     "d": 2,
+     "g": 1.3
+    }
+   ]
+  },
+  {
+   "dur": 7,
+   "bg": "#f3e6c8",
+   "enter": "up",
+   "ink": "#16224a",
+   "words": [
+    {
+     "text": "Vedic charts follow the stars. The zodiac is one long lap.",
+     "size": 84,
+     "y": 206,
+     "at": 0.2,
+     "until": 2.7
+    },
+    {
+     "text": "On March 21, the Sun is still running the last leg, with the fish.",
+     "size": 84,
+     "y": 206,
+     "at": 2.9,
+     "until": 5.2
+    },
+    {
+     "text": "The Sun reaches the ram April 14.",
+     "size": 100,
+     "y": 206,
+     "at": 5.4
+    }
+   ],
+   "art": [
+    {
+     "what": "lap",
+     "x": 540,
+     "y": 1090,
+     "w": 900,
+     "at": 0.2,
+     "z": 1,
+     "in": "pop"
+    },
+    {
+     "what": "sun",
+     "x": 394.8,
+     "y": 786.7,
+     "w": 170,
+     "at": 0.6,
+     "z": 6,
+     "path": [
+      [
+       0,
+       394.8,
+       786.7
+      ],
+      [
+       2.6,
+       394.8,
+       786.7
+      ],
+      [
+       3.2,
+       429.7,
+       774.2
+      ],
+      [
+       3.8,
+       465.8,
+       765.3
+      ],
+      [
+       4.4,
+       502.7,
+       759.8
+      ],
+      [
+       4.9,
+       527.5,
+       758.2
+      ],
+      [
+       5.4,
+       549.3,
+       758.1
+      ],
+      [
+       5.8,
+       589.7,
+       761.2
+      ]
+     ],
+     "in": "pop"
+    },
+    {
+     "what": "aries",
+     "x": 885,
+     "y": 700,
+     "w": 280,
+     "at": 0.9,
+     "z": 4,
+     "move": "bob",
+     "in": "pop"
+    },
+    {
+     "what": "pisces",
+     "x": 190,
+     "y": 690,
+     "w": 260,
+     "at": 0.75,
+     "z": 4,
+     "move": "bob",
+     "in": "pop"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1090,
+     "w": 300,
+     "text": "March 21",
+     "size": 84,
+     "color": "#2f8f57",
+     "at": 1.1,
+     "until": 3.3,
+     "z": 5,
+     "in": "none"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1090,
+     "w": 300,
+     "text": "April 1",
+     "size": 84,
+     "color": "#2f8f57",
+     "at": 3.3,
+     "until": 4.2,
+     "z": 5,
+     "in": "none"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1090,
+     "w": 300,
+     "text": "April 10",
+     "size": 84,
+     "color": "#2f8f57",
+     "at": 4.2,
+     "until": 5.2,
+     "z": 5,
+     "in": "none"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1090,
+     "w": 300,
+     "text": "April 14",
+     "size": 84,
+     "color": "#2f8f57",
+     "at": 5.2,
+     "until": 99,
+     "z": 5,
+     "in": "none"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "crowd",
+     "t": 5.2,
+     "d": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": "#ffd24d",
+   "enter": "left",
+   "ink": "#16224a",
+   "words": [
+    {
+     "text": "Born March 21<br>to April 11?",
+     "size": 128,
+     "y": 214,
+     "at": 0.2
+    },
+    {
+     "text": "You run the last leg. Teams save it for the fastest.",
+     "size": 72,
+     "y": 492,
+     "at": 1.4,
+     "color": "#d2352b"
+    }
+   ],
+   "art": [
+    {
+     "what": "track",
+     "x": 540,
+     "y": 1590,
+     "w": 1300,
+     "at": 0,
+     "z": 0,
+     "in": "none",
+     "run": 1000
+    },
+    {
+     "what": "aquarius",
+     "x": 290,
+     "y": 1130,
+     "w": 540,
+     "at": 0.3,
+     "z": 2,
+     "move": "sway",
+     "flip": false,
+     "in": "slap-left"
+    },
+    {
+     "what": "pisces",
+     "x": 775,
+     "y": 1160,
+     "w": 520,
+     "at": 0.5,
+     "z": 3,
+     "move": "gallop",
+     "in": "slap-right"
+    },
+    {
+     "what": "baton",
+     "x": 500,
+     "y": 1130,
+     "w": 210,
+     "at": 1.2,
+     "z": 6,
+     "tilt": -14,
+     "path": [
+      [
+       0,
+       500,
+       1130
+      ],
+      [
+       1.9,
+       500,
+       1130
+      ],
+      [
+       2.5,
+       950,
+       1310
+      ],
+      [
+       9,
+       950,
+       1310
+      ]
+     ],
+     "move": "gallop",
+     "in": "pop"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "crowd",
+     "t": 1.8,
+     "d": 2.6
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": "#2f8f57",
+   "enter": "down",
+   "ink": "#fffaf0",
+   "words": [
+    {
+     "text": "First one to tag<br>an Aries wins.",
+     "size": 128,
+     "y": 216,
+     "at": 0.2
+    },
+    {
+     "text": "vedacharts.com",
+     "size": 62,
+     "y": 1452,
+     "at": 1.1,
+     "style": "italic",
+     "over": true
+    }
+   ],
+   "art": [
+    {
+     "what": "track",
+     "x": 540,
+     "y": 1590,
+     "w": 1300,
+     "at": 0,
+     "z": 0,
+     "in": "none",
+     "finish": 930
+    },
+    {
+     "what": "aries",
+     "x": 500,
+     "y": 1070,
+     "w": 920,
+     "at": 0.3,
+     "z": 3,
+     "tilt": -8,
+     "move": "gallop",
+     "in": "slap-left"
+    },
+    {
+     "what": "bib",
+     "text": "12",
+     "name": "PISCES",
+     "color": "#7a2f8f",
+     "x": 385,
+     "y": 1046,
+     "w": 240,
+     "at": 0.3,
+     "z": 4,
+     "tilt": -6,
+     "move": "gallop",
+     "in": "slap-left"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "crowd",
+     "t": 0.3,
+     "d": 3.4
+    },
+    {
+     "k": "whistle",
+     "t": 0.1,
+     "d": 0.3
+    }
+   ]
+  }
+ ]
+}
