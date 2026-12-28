@@ -1,0 +1,458 @@
+{
+ "look": "chat",
+ "street": true,
+ "file": "2026-12-29-dog-on-the-roof",
+ "len": 26,
+ "lufs": -18,
+ "seed": 5,
+ "colors": {
+  "sky": [
+   "#ff6a3d",
+   "#ffc777"
+  ],
+  "storm": [
+   "#3d3f6b",
+   "#8d93b8"
+  ],
+  "cloud": "#a9abc9",
+  "cloud2": "#7f83ad",
+  "far": "#e8955a",
+  "hill": "#a9bf4e",
+  "earth": "#cf6a43",
+  "earth2": "#e28a5f",
+  "earth3": "#a94d2f",
+  "wall": "#fff1df",
+  "wall2": "#f3a9b8",
+  "door": "#1f7f86",
+  "roof": "#c43d3a",
+  "roof2": "#8f2430",
+  "water": "#3fa7b5"
+ },
+ "dark": [
+  [
+   0,
+   0
+  ],
+  [
+   4.8,
+   0
+  ],
+  [
+   9,
+   0.18
+  ],
+  [
+   13,
+   0.45
+  ],
+  [
+   17,
+   0.85
+  ],
+  [
+   19.6,
+   1
+  ],
+  [
+   26,
+   1
+  ]
+ ],
+ "rain": 20.35,
+ "flash": [
+  19.75,
+  20.05
+ ],
+ "cam": [
+  [
+   0,
+   330,
+   1050,
+   1.36
+  ],
+  [
+   2.9,
+   320,
+   1045,
+   1.42
+  ],
+  [
+   3.3,
+   230,
+   1010,
+   2.1
+  ],
+  [
+   5,
+   230,
+   1010,
+   2.15
+  ],
+  [
+   5,
+   500,
+   1580,
+   3.0
+  ],
+  [
+   7,
+   560,
+   1580,
+   3.0
+  ],
+  [
+   7,
+   690,
+   1130,
+   2.5
+  ],
+  [
+   8.9,
+   700,
+   1120,
+   2.6
+  ],
+  [
+   8.9,
+   880,
+   1010,
+   1.35
+  ],
+  [
+   10.2,
+   890,
+   850,
+   1.75
+  ],
+  [
+   11.9,
+   890,
+   840,
+   1.75
+  ],
+  [
+   12.1,
+   540,
+   1060,
+   1
+  ],
+  [
+   13.6,
+   540,
+   1060,
+   1
+  ],
+  [
+   13.6,
+   320,
+   1430,
+   2.2
+  ],
+  [
+   15.1,
+   320,
+   1430,
+   2.25
+  ],
+  [
+   15.1,
+   800,
+   1450,
+   1.75
+  ],
+  [
+   16.9,
+   790,
+   1450,
+   1.8
+  ],
+  [
+   16.9,
+   540,
+   1060,
+   1
+  ],
+  [
+   21.4,
+   540,
+   1060,
+   1.04
+  ],
+  [
+   22.9,
+   540,
+   1060,
+   1.04
+  ],
+  [
+   23.2,
+   250,
+   925,
+   1.6
+  ],
+  [
+   26,
+   250,
+   915,
+   1.68
+  ]
+ ],
+ "act": {
+  "dog": 3.5,
+  "ants": 5,
+  "snake": 8.4,
+  "scoot": 10.9,
+  "cat": 13.3,
+  "frogs": 15.1,
+  "fish": 15.7,
+  "brolly": 22.9
+ },
+ "app": [
+  {
+   "at": 2.95,
+   "text": "0% chance of rain",
+   "icon": "☀️"
+  },
+  {
+   "at": 12.1,
+   "text": "Great day for a picnic!",
+   "size": 78,
+   "ding": true,
+   "icon": "☀️"
+  },
+  {
+   "at": 13.6,
+   "text": "0% chance of rain",
+   "icon": "☀️"
+  },
+  {
+   "at": 21.2,
+   "text": "Rain started<br>4 minutes ago",
+   "size": 88,
+   "ding": true,
+   "icon": "🌧️"
+  }
+ ],
+ "appEnd": 23,
+ "lines": [
+  {
+   "word": true,
+   "at": 0,
+   "until": 2.95,
+   "y": 190,
+   "size": 176,
+   "text": "0% chance<br>of rain."
+  },
+  {
+   "word": true,
+   "at": -1,
+   "until": 2.95,
+   "y": 580,
+   "size": 84,
+   "text": "So why is the dog<br>on the roof?"
+  },
+  {
+   "at": 3.6,
+   "until": 5,
+   "x": 420,
+   "tail": 560,
+   "size": 104,
+   "f": 420,
+   "text": "just checking<br>something",
+   "y": 400
+  },
+  {
+   "at": 5.2,
+   "until": 7,
+   "x": 540,
+   "tail": 600,
+   "size": 96,
+   "f": 760,
+   "text": "moving the eggs.<br>nobody panic",
+   "y": 560
+  },
+  {
+   "at": 7.2,
+   "until": 8.9,
+   "x": 540,
+   "tail": 470,
+   "size": 96,
+   "f": 300,
+   "text": "why are we all<br>looking up",
+   "y": 600
+  },
+  {
+   "at": 9.6,
+   "until": 10.8,
+   "x": 540,
+   "tail": 560,
+   "size": 100,
+   "f": 640,
+   "text": "this tree is taken"
+  },
+  {
+   "at": 10.9,
+   "until": 11.95,
+   "x": 330,
+   "tail": 430,
+   "size": 120,
+   "f": 360,
+   "text": "scoot",
+   "y": 600
+  },
+  {
+   "at": 13.7,
+   "until": 15.1,
+   "x": 560,
+   "tail": 640,
+   "size": 104,
+   "f": 560,
+   "text": "no idea why<br>I’m digging",
+   "y": 460
+  },
+  {
+   "at": 15.2,
+   "until": 16.9,
+   "x": 540,
+   "tail": 560,
+   "size": 112,
+   "f": 250,
+   "shake": true,
+   "text": "rain rain rain<br>rain rain rain",
+   "y": 340
+  },
+  {
+   "word": true,
+   "at": 16.95,
+   "until": 21.2,
+   "y": 340,
+   "size": 84,
+   "color": "#ffffff",
+   "text": "An astrologer in India<br>wrote all this down about<br>1,500 years ago.<small>In his book, each one<br>is a sign of rain.</small>"
+  },
+  {
+   "word": true,
+   "at": 23.2,
+   "until": 26.1,
+   "y": 210,
+   "size": 104,
+   "color": "#ffffff",
+   "text": "Check the app.<br>Then check the dog.<small>vedacharts.com</small>"
+  }
+ ],
+ "music": {
+  "beat": 0.19,
+  "until": 19.5,
+  "notes": [
+   392,
+   0,
+   493.9,
+   392,
+   0,
+   587.3,
+   0,
+   493.9,
+   440,
+   0,
+   523.3,
+   440,
+   0,
+   392,
+   0,
+   329.6
+  ],
+  "bass": [
+   98,
+   146.8,
+   110,
+   146.8
+  ]
+ },
+ "sounds": [
+  {
+   "k": "slide",
+   "t": 3.0,
+   "d": 0.35
+  },
+  {
+   "k": "scratch",
+   "t": 13.6,
+   "d": 1.5,
+   "g": 1.2
+  },
+  {
+   "k": "croak",
+   "t": 15.15
+  },
+  {
+   "k": "croak",
+   "t": 15.42,
+   "f": 190,
+   "p": 0.4
+  },
+  {
+   "k": "croak",
+   "t": 15.7,
+   "f": 120,
+   "p": -0.4
+  },
+  {
+   "k": "croak",
+   "t": 16.0
+  },
+  {
+   "k": "croak",
+   "t": 16.28,
+   "f": 190,
+   "p": 0.4
+  },
+  {
+   "k": "croak",
+   "t": 16.55,
+   "f": 120,
+   "p": -0.4
+  },
+  {
+   "k": "splash",
+   "t": 15.7,
+   "g": 0.7
+  },
+  {
+   "k": "slide",
+   "t": 10.9,
+   "d": 0.3
+  },
+  {
+   "k": "thunder",
+   "t": 19.8,
+   "d": 3,
+   "g": 1.2
+  },
+  {
+   "k": "rain",
+   "t": 20.35,
+   "d": 5.65,
+   "g": 1.1
+  },
+  {
+   "k": "note",
+   "t": 23.2,
+   "f": 392
+  },
+  {
+   "k": "note",
+   "t": 23.45,
+   "f": 493.9
+  },
+  {
+   "k": "note",
+   "t": 23.7,
+   "f": 587.3
+  },
+  {
+   "k": "croak",
+   "t": 24.8,
+   "g": 0.7
+  }
+ ]
+}

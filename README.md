@@ -151,6 +151,17 @@ Places, distances and phases come from the Swiss Ephemeris, so the picture is ri
 - `share.path`: `[[seconds, days after February 19], ...]`. The Sun moves one degree a day across the end of Aquarius and the start of Pisces, and the date follows it.
 - `music`: `{beat, notes, bass}`. `sounds`: extra sounds. `end`: `at`, `bg`, `ink`, `text`, `size`, `y`, `sub`, `subY`, `fish: [x1, y1, x2, y2, size]`.
 
+### chat, on the street (added 2026-12-29)
+
+`"look": "chat"` with `"street": true` draws a village street where the animals talk in speech bubbles and a weather app sits on top (`street.html`; example: `video/2026/12/2026-12-29-dog-on-the-roof.json`). A dog is on the roof, ants carry eggs, cows look up, a snake climbs the tree a lizard is sitting in, a cat digs, frogs call and a fish jumps out of the pond. The sky goes from hot to stormy and then it rains.
+
+- `len`, `lufs`, `seed`, `colors`. `dark`: `[[seconds, 0 to 1], ...]`, clear sky to storm. `rain`: when it starts. `flash`: lightning, a list of seconds.
+- `cam`: `[[seconds, x, y, zoom], ...]`, the point of the street that sits in the middle of the screen. Two steps at the same second make a cut.
+- `act`: when each animal starts (`dog`, `ants`, `snake`, `scoot`, `cat`, `frogs`, `fish`, `brolly` for the dog's umbrella).
+- `app`: `[{at, icon, text, size, ding}]`, what the weather app says. `appEnd` takes it away.
+- `lines`: speech bubbles with `text`, `at`, `until`, `x` (middle), `y`, `size`, `tail` (where it points), `f` (pitch of its pop), `shake`; or big words with `word: true` and a `color`. `<small>` gives a smaller second line.
+- `music`: `{beat, until, notes, bass}`. New sounds: `croak`, `scratch`, `thunder` and `rain` (`d`: seconds).
+
 ### Credits
 
 - Creatures: *Urania's Mirror* (1824), engraved by Sidney Hall, public domain.
