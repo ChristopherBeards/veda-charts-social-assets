@@ -101,6 +101,13 @@ Pictures, for `what`: `aries` `taurus` `gemini` `cancer` `leo` `virgo` `libra` `
   - Art `lap`: the zodiac as a twelve-part running track seen from above, with the finish line between 12 and 1. Move a `sun` round it with `path`.
   - Art `baton`, move `gallop`, and the sounds `whistle` and `crowd` (`d`: seconds).
 
+- Added 2026-12-30 (see `video/2026/12/2026-12-30-taurus-wheres-your-back-half.json`), all optional:
+  - Art `sofa-back` and `sofa` (`color`, `color2`): a sofa in two pieces. Give the back a low `z`, the seat a high one, and put whoever is sitting between them.
+  - Art `tape`: a strip of sticky tape, to hold two cut-outs together. Art `starfield` (`n`, `seed`): loose stars for a night sheet, a pattern and not a real sky.
+  - Move `tug`: a sharp pull to the right and a slow slide back. Give it to everything that is joined together.
+  - Sounds `moo` and `bleat` (`d`: seconds, `f`: pitch).
+  - To keep a picture on screen while the words change, use one scene with `until` on the words. A new scene, even in the same colour, blinks.
+
 Plain discs and wheels look generic. Give the creatures the main part.
 
 ### sky

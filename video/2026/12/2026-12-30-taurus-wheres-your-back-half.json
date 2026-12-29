@@ -1,0 +1,517 @@
+{
+ "look": "atlas",
+ "file": "2026-12-30-taurus-wheres-your-back-half",
+ "tune": "c",
+ "beat": 0.19,
+ "scenes": [
+  {
+   "dur": 7.4,
+   "bg": "#c8102e",
+   "enter": "none",
+   "ink": "#fff6e4",
+   "words": [
+    {
+     "text": "Taurus,",
+     "size": 205,
+     "y": 222,
+     "until": 2.9
+    },
+    {
+     "text": "where’s your back half?",
+     "size": 116,
+     "y": 438,
+     "until": 2.9
+    },
+    {
+     "text": "Old star maps only draw your front.",
+     "size": 112,
+     "y": 216,
+     "at": 2.9,
+     "until": 5.0
+    },
+    {
+     "text": "Right behind you,<br>there’s a ram.",
+     "size": 108,
+     "y": 216,
+     "at": 5.1
+    }
+   ],
+   "art": [
+    {
+     "what": "taurus",
+     "x": 470,
+     "y": 1130,
+     "w": 960,
+     "z": 4,
+     "move": "bob",
+     "path": [
+      [
+       0,
+       470,
+       1130
+      ],
+      [
+       4.7,
+       470,
+       1130
+      ],
+      [
+       5.8,
+       40,
+       1130
+      ]
+     ],
+     "in": "none"
+    },
+    {
+     "what": "aries",
+     "x": 1700,
+     "y": 1190,
+     "w": 852,
+     "z": 3,
+     "tilt": -9.6,
+     "move": "bob",
+     "path": [
+      [
+       0,
+       1700,
+       1190
+      ],
+      [
+       4.7,
+       1090,
+       1190
+      ],
+      [
+       5.8,
+       660,
+       1190
+      ]
+     ],
+     "at": 4.7,
+     "in": "none"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "moo",
+     "t": 0.25,
+     "d": 1.5
+    },
+    {
+     "k": "slide",
+     "t": 4.8,
+     "d": 0.9,
+     "g": 1.4
+    },
+    {
+     "k": "bleat",
+     "t": 5.9,
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": "#f7bcc6",
+   "enter": "right",
+   "ink": "#2a0f18",
+   "words": [
+    {
+     "text": "You’re probably an",
+     "size": 108,
+     "y": 216,
+     "at": 0.2
+    },
+    {
+     "text": "Aries.",
+     "size": 270,
+     "y": 325,
+     "at": 0.7,
+     "color": "#c8102e"
+    }
+   ],
+   "art": [
+    {
+     "what": "aries",
+     "x": 520,
+     "y": 1160,
+     "w": 960,
+     "z": 3,
+     "at": 0.4,
+     "tilt": -4,
+     "move": "charge",
+     "in": "slap-left"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "bleat",
+     "t": 1.0,
+     "d": 0.6,
+     "f": 430
+    }
+   ]
+  },
+  {
+   "dur": 7.4,
+   "bg": "#35123a",
+   "enter": "up",
+   "ink": "#fff6e4",
+   "words": [
+    {
+     "text": "Vedic charts follow the stars.",
+     "size": 96,
+     "y": 206,
+     "at": 0.2,
+     "until": 2.2
+    },
+    {
+     "text": "On April 20, the Sun is still up at the ram’s end.",
+     "size": 96,
+     "y": 206,
+     "at": 2.4,
+     "until": 5.2
+    },
+    {
+     "text": "The Sun gets to the bull around May 15.",
+     "size": 100,
+     "y": 206,
+     "at": 5.5
+    }
+   ],
+   "art": [
+    {
+     "what": "starfield",
+     "x": 540,
+     "y": 1100,
+     "w": 1080,
+     "z": 0,
+     "at": 0,
+     "n": 150,
+     "in": "none"
+    },
+    {
+     "what": "taurus",
+     "x": 326,
+     "y": 1092,
+     "w": 648,
+     "tilt": 5.2,
+     "z": 4,
+     "in": "pop",
+     "at": 0.3
+    },
+    {
+     "what": "aries",
+     "x": 770,
+     "y": 1128,
+     "w": 575,
+     "tilt": -4.4,
+     "z": 3,
+     "in": "pop",
+     "at": 0.5
+    },
+    {
+     "what": "sun",
+     "x": 960,
+     "y": 1158,
+     "w": 140,
+     "z": 6,
+     "at": 0.9,
+     "path": [
+      [
+       0,
+       960,
+       1158
+      ],
+      [
+       2.6,
+       960,
+       1158
+      ],
+      [
+       3.3,
+       897,
+       1144
+      ],
+      [
+       4.0,
+       821,
+       1130
+      ],
+      [
+       4.6,
+       758,
+       1118
+      ],
+      [
+       5.2,
+       697,
+       1106
+      ],
+      [
+       5.7,
+       600,
+       1086
+      ],
+      [
+       9,
+       600,
+       1086
+      ]
+     ],
+     "in": "pop"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1500,
+     "w": 300,
+     "text": "April 20",
+     "size": 84,
+     "color": "#c8102e",
+     "at": 1.0,
+     "until": 3.3,
+     "z": 7,
+     "in": "none"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1500,
+     "w": 300,
+     "text": "April 25",
+     "size": 84,
+     "color": "#c8102e",
+     "at": 3.3,
+     "until": 4.0,
+     "z": 7,
+     "in": "none"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1500,
+     "w": 300,
+     "text": "May 1",
+     "size": 84,
+     "color": "#c8102e",
+     "at": 4.0,
+     "until": 4.6,
+     "z": 7,
+     "in": "none"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1500,
+     "w": 300,
+     "text": "May 6",
+     "size": 84,
+     "color": "#c8102e",
+     "at": 4.6,
+     "until": 5.2,
+     "z": 7,
+     "in": "none"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1500,
+     "w": 300,
+     "text": "May 11",
+     "size": 84,
+     "color": "#c8102e",
+     "at": 5.2,
+     "until": 5.7,
+     "z": 7,
+     "in": "none"
+    },
+    {
+     "what": "label",
+     "x": 540,
+     "y": 1500,
+     "w": 300,
+     "text": "May 15",
+     "size": 84,
+     "color": "#c8102e",
+     "at": 5.7,
+     "until": 99,
+     "z": 7,
+     "in": "none"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "moo",
+     "t": 6.0,
+     "d": 1.1
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": "#cdebd3",
+   "enter": "left",
+   "ink": "#2a0f18",
+   "words": [
+    {
+     "text": "Born April 20<br>to May 11?",
+     "size": 132,
+     "y": 214,
+     "at": 0.2
+    },
+    {
+     "text": "Half of you can’t sit still.<br>Half of you just sat down.",
+     "size": 74,
+     "y": 504,
+     "at": 1.3,
+     "color": "#a30a22"
+    }
+   ],
+   "art": [
+    {
+     "what": "taurus",
+     "x": 316,
+     "y": 1112,
+     "w": 640,
+     "tilt": 5.2,
+     "z": 4,
+     "move": "tug",
+     "in": "slap-left",
+     "at": 0.2
+    },
+    {
+     "what": "aries",
+     "x": 727,
+     "y": 1148,
+     "w": 568,
+     "tilt": -4.4,
+     "z": 3,
+     "move": "tug",
+     "in": "slap-right",
+     "at": 0.4
+    },
+    {
+     "what": "sofa-back",
+     "x": 300,
+     "y": 1140,
+     "w": 640,
+     "z": 2,
+     "at": 0.1,
+     "move": "tug",
+     "color": "#6b3fa0",
+     "in": "pop"
+    },
+    {
+     "what": "sofa",
+     "x": 300,
+     "y": 1380,
+     "w": 700,
+     "z": 5,
+     "at": 0.1,
+     "move": "tug",
+     "in": "pop"
+    },
+    {
+     "what": "tape",
+     "x": 545,
+     "y": 1060,
+     "w": 190,
+     "z": 6,
+     "at": 0.9,
+     "tilt": -14,
+     "move": "tug",
+     "in": "pop"
+    },
+    {
+     "what": "tape",
+     "x": 560,
+     "y": 1155,
+     "w": 190,
+     "z": 6,
+     "at": 1.05,
+     "tilt": 9,
+     "move": "tug",
+     "in": "pop"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "bleat",
+     "t": 1.5,
+     "d": 0.45,
+     "f": 420
+    },
+    {
+     "k": "moo",
+     "t": 2.1,
+     "d": 1
+    },
+    {
+     "k": "bleat",
+     "t": 3.0,
+     "d": 0.45,
+     "f": 420
+    },
+    {
+     "k": "moo",
+     "t": 3.5,
+     "d": 1.1,
+     "f": 100
+    }
+   ]
+  },
+  {
+   "dur": 4,
+   "bg": "#4d5f17",
+   "enter": "down",
+   "ink": "#fff6e4",
+   "words": [
+    {
+     "text": "Who’s telling your Taurus?",
+     "size": 136,
+     "y": 216,
+     "at": 0.2
+    },
+    {
+     "text": "vedacharts.com",
+     "size": 62,
+     "y": 516,
+     "at": 1.1,
+     "style": "italic"
+    }
+   ],
+   "art": [
+    {
+     "what": "taurus",
+     "x": 470,
+     "y": 1195,
+     "w": 900,
+     "z": 4,
+     "at": 0.3,
+     "move": "sway",
+     "in": "slap-left"
+    },
+    {
+     "what": "aries",
+     "x": 655,
+     "y": 1050,
+     "w": 800,
+     "z": 3,
+     "at": 1.5,
+     "tilt": -52,
+     "move": "sway",
+     "in": "rise"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "bleat",
+     "t": 1.8,
+     "d": 0.8
+    }
+   ]
+  }
+ ]
+}
