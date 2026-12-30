@@ -169,6 +169,18 @@ Places, distances and phases come from the Swiss Ephemeris, so the picture is ri
 - `lines`: speech bubbles with `text`, `at`, `until`, `x` (middle), `y`, `size`, `tail` (where it points), `f` (pitch of its pop), `shake`; or big words with `word: true` and a `color`. `<small>` gives a smaller second line.
 - `music`: `{beat, until, notes, bass}`. New sounds: `croak`, `scratch`, `thunder` and `rain` (`d`: seconds).
 
+### chat, in the nursery (added 2026-12-31)
+
+`"look": "chat"` with `"nursery": true` draws a hospital nursery (`nursery.html`; example: `video/2026/12/2026-12-31-first-baby-of-2027.json`). Each baby has a crib and a window, the sign's star-atlas figure rises in the window, and the babies talk in speech bubbles. The light in the room follows the hour of birth.
+
+- `len`, `lufs`, `colors`: `{wall, wall2, floor, floor2, accent, curtain}`.
+- `babies`: `sign`, `h` (hour of birth, 0 to 24; the card's time comes from it), `wrap`, `hat`, `skin`, `eyes` (`open`, `shut`, `squint`, `wide`, `half`), `mouth` (`flat`, `smile`, `smirk`, `frown`, `o`, `grin`). Optional: `party` (paper hat), `shades`, `prop` with `px`, `py`, `pw` (a Twemoji code and where it goes), `enter` (`roll` or `drop`), `wobble`, `card` (words in place of the time), `figH` and `figY` (height and middle of the figure), `rise` (when the figure starts to rise), `up` (it has already risen), `front` (heads or phones in front of the crib). Check every time against the real rising sign for that place and date.
+- `shots`: `[{at, bay, z, y, dx, tilt, cut}]`, which crib the camera is on and how close.
+- `outside`: `{from, to, next, clock: [h1, h2], signs}`, the hospital from outside with one sign rising after another.
+- `lines`: bubbles with `who`, `at`, `until`, `text`, `size`, `f` (pitch of the pop); or big words with `word: true`, `y` and `color`.
+- `grid`: `{at, of, bg, y, h}`, all the babies on one card. `fireworks`: `[[seconds, x, y, color, size], ...]`. `flash`: camera flashes, a list of seconds.
+- `music`: `{beat, pickup, tune: [[note, beats], ...], bass}`, on a toy piano. New sounds: `toy`, `burst` (a firework) and `coo` (a baby; `d`: seconds, `f`: pitch).
+
 ### Credits
 
 - Creatures: *Urania's Mirror* (1824), engraved by Sidney Hall, public domain.
@@ -176,3 +188,4 @@ Places, distances and phases come from the Swiss Ephemeris, so the picture is ri
 - Moon photo: NASA, iss017e011436.
 - Emoji: Twemoji (CC BY 4.0).
 - Every sound is made by `sound.js`, so there is nothing to license.
+- "Auld Lang Syne" in the nursery film: traditional tune, public domain.

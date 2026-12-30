@@ -1,0 +1,827 @@
+{
+ "look": "chat",
+ "nursery": true,
+ "file": "2026-12-31-first-baby-of-2027",
+ "len": 30.88,
+ "lufs": -17,
+ "colors": {
+  "wall": "#cfe39a",
+  "wall2": "#eef5d4",
+  "floor": "#fff7ea",
+  "floor2": "#f0a48b",
+  "accent": "#d3344d",
+  "curtain": "#ffb457"
+ },
+ "babies": [
+  {
+   "sign": "virgo",
+   "h": 0,
+   "wrap": "#5fc3a4",
+   "hat": "#5fc3a4",
+   "eyes": "half",
+   "mouth": "flat",
+   "skin": "#f3c9a5",
+   "party": 1,
+   "rise": 3.4
+  },
+  {
+   "sign": "libra",
+   "h": 2.5,
+   "wrap": "#ff9fc0",
+   "hat": "#ff9fc0",
+   "eyes": "open",
+   "mouth": "smile",
+   "skin": "#8a5638",
+   "front": [
+    {
+     "x": -385,
+     "y": 1620,
+     "hair": "#2b1b1b",
+     "skin": "#8a5638",
+     "top": "#f4f0e6",
+     "tilt": 5,
+     "long": 1
+    },
+    {
+     "x": 395,
+     "y": 1600,
+     "hair": "#1d1518",
+     "skin": "#6b4029",
+     "top": "#3c6fb5",
+     "tilt": -6
+    }
+   ]
+  },
+  {
+   "sign": "scorpio",
+   "h": 5,
+   "wrap": "#8c2f4f",
+   "hat": "#8c2f4f",
+   "eyes": "squint",
+   "mouth": "flat",
+   "skin": "#f7d7bd",
+   "figH": 350,
+   "figY": 440
+  },
+  {
+   "sign": "sagittarius",
+   "h": 7.25,
+   "wrap": "#f49b3f",
+   "hat": "#f49b3f",
+   "eyes": "wide",
+   "mouth": "grin",
+   "skin": "#c98f63",
+   "prop": "1f9f3",
+   "px": 250,
+   "py": -60,
+   "pw": 270
+  },
+  {
+   "sign": "capricorn",
+   "h": 9,
+   "wrap": "#7d8796",
+   "hat": "#7d8796",
+   "eyes": "half",
+   "mouth": "flat",
+   "skin": "#6b4029",
+   "prop": "1f454",
+   "px": -88,
+   "py": -306,
+   "pw": 176,
+   "figH": 360,
+   "figY": 400
+  },
+  {
+   "sign": "aquarius",
+   "h": 10.416666666666666,
+   "wrap": "#35b5d8",
+   "hat": "#35b5d8",
+   "eyes": "open",
+   "mouth": "smirk",
+   "skin": "#e8b48c",
+   "shades": true
+  },
+  {
+   "sign": "pisces",
+   "h": 11.583333333333334,
+   "wrap": "#8f86e0",
+   "hat": "#8f86e0",
+   "eyes": "wide",
+   "mouth": "o",
+   "skin": "#b87a50",
+   "wobble": 7
+  },
+  {
+   "sign": "aries",
+   "h": 12.833333333333334,
+   "wrap": "#ec4b3c",
+   "hat": "#ec4b3c",
+   "eyes": "wide",
+   "mouth": "grin",
+   "skin": "#f3c9a5",
+   "enter": "roll",
+   "prop": "1f947",
+   "px": -62,
+   "py": -296,
+   "pw": 124
+  },
+  {
+   "sign": "taurus",
+   "h": 14.5,
+   "wrap": "#5d9a4e",
+   "hat": "#5d9a4e",
+   "eyes": "shut",
+   "mouth": "frown",
+   "skin": "#a5683f",
+   "figH": 330,
+   "figY": 440
+  },
+  {
+   "sign": "gemini",
+   "h": 16.5,
+   "wrap": "#ffd447",
+   "hat": "#ffd447",
+   "eyes": "wide",
+   "mouth": "grin",
+   "skin": "#f7d7bd"
+  },
+  {
+   "sign": "cancer",
+   "h": 19,
+   "wrap": "#9fcbe8",
+   "hat": "#9fcbe8",
+   "eyes": "open",
+   "mouth": "frown",
+   "skin": "#7a4a30",
+   "figH": 380,
+   "figY": 400
+  },
+  {
+   "sign": "leo",
+   "h": 21.5,
+   "wrap": "#e9a51f",
+   "hat": "#e9a51f",
+   "eyes": "half",
+   "mouth": "smirk",
+   "skin": "#d9a072",
+   "prop": "1f451",
+   "px": -85,
+   "py": -640,
+   "pw": 170,
+   "front": [
+    {
+     "x": -370,
+     "y": 1540,
+     "skin": "#d9a072",
+     "tilt": 9
+    },
+    {
+     "x": 380,
+     "y": 1500,
+     "skin": "#f3c9a5",
+     "tilt": -10
+    },
+    {
+     "x": 40,
+     "y": 1740,
+     "skin": "#a5683f",
+     "tilt": 2
+    }
+   ],
+   "tall": -60
+  },
+  {
+   "sign": "virgo",
+   "h": 23,
+   "wrap": "#5fc3a4",
+   "hat": "#5fc3a4",
+   "eyes": "half",
+   "mouth": "flat",
+   "skin": "#f3c9a5",
+   "party": 1,
+   "up": true,
+   "card": "23 hours old"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "bay": 0
+  },
+  {
+   "at": 8.0,
+   "bay": 1,
+   "cut": true
+  },
+  {
+   "at": 9.63,
+   "bay": 2,
+   "z": 1.22,
+   "y": 1045
+  },
+  {
+   "at": 11.26,
+   "bay": 3,
+   "dx": 60
+  },
+  {
+   "at": 12.74,
+   "bay": 4,
+   "z": 1.15,
+   "y": 1010
+  },
+  {
+   "at": 14.22,
+   "bay": 5
+  },
+  {
+   "at": 15.75,
+   "bay": 6,
+   "tilt": -7,
+   "z": 1.08,
+   "y": 1000
+  },
+  {
+   "at": 17.23,
+   "bay": 7
+  },
+  {
+   "at": 19.33,
+   "bay": 8,
+   "z": 1.22,
+   "y": 1045
+  },
+  {
+   "at": 20.76,
+   "bay": 9,
+   "tilt": 4
+  },
+  {
+   "at": 22.39,
+   "bay": 10,
+   "z": 1.15,
+   "y": 1010
+  },
+  {
+   "at": 23.87,
+   "bay": 11
+  },
+  {
+   "at": 25.5,
+   "bay": 12
+  }
+ ],
+ "outside": {
+  "from": 3.45,
+  "to": 8.0,
+  "next": 2.2,
+  "clock": [
+   0,
+   2.5
+  ],
+  "signs": [
+   "virgo",
+   "libra"
+  ]
+ },
+ "grid": {
+  "at": 27.08,
+  "of": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "bg": "#cfe39a",
+  "y": 440,
+  "h": 236
+ },
+ "fireworks": [
+  [
+   -0.5,
+   215,
+   560,
+   "#ff5f8a",
+   170
+  ],
+  [
+   -0.35,
+   800,
+   545,
+   "#ffd447",
+   150
+  ],
+  [
+   0.4,
+   300,
+   520,
+   "#6fe0ff",
+   150
+  ],
+  [
+   1.0,
+   800,
+   560,
+   "#ff8a4a",
+   170
+  ],
+  [
+   1.4,
+   210,
+   480,
+   "#b79bff",
+   160
+  ],
+  [
+   2.1,
+   780,
+   520,
+   "#ff5f8a",
+   170
+  ]
+ ],
+ "flash": [
+  24.47,
+  24.67,
+  25.07
+ ],
+ "lines": [
+  {
+   "word": true,
+   "at": 0,
+   "until": 3.4,
+   "y": 190,
+   "size": 128,
+   "color": "#ffffff",
+   "text": "First baby<br>of 2027."
+  },
+  {
+   "who": 0,
+   "at": -1,
+   "until": 3.4,
+   "text": "I said midnight.<br>It’s midnight.",
+   "size": 100,
+   "f": 700
+  },
+  {
+   "word": true,
+   "at": 3.45,
+   "until": 5.95,
+   "y": 190,
+   "size": 92,
+   "color": "#ffffff",
+   "text": "Your rising sign is<br>the one coming up<br>when you’re born."
+  },
+  {
+   "word": true,
+   "at": 5.95,
+   "until": 8.01,
+   "y": 190,
+   "size": 92,
+   "color": "#ffffff",
+   "text": "A new one comes up<br>about every two hours."
+  },
+  {
+   "who": 1,
+   "at": 8.1,
+   "until": 9.63,
+   "text": "I look like you.<br>And you."
+  },
+  {
+   "who": 2,
+   "at": 9.73,
+   "until": 11.26,
+   "text": "who told you<br>my weight",
+   "f": 380
+  },
+  {
+   "who": 3,
+   "at": 11.36,
+   "until": 12.74,
+   "text": "nice place.<br>where next?",
+   "f": 820
+  },
+  {
+   "who": 4,
+   "at": 12.84,
+   "until": 14.22,
+   "text": "who do I<br>report to",
+   "f": 450
+  },
+  {
+   "who": 5,
+   "at": 14.32,
+   "until": 15.75,
+   "text": "I’ll pick my<br>own name"
+  },
+  {
+   "who": 6,
+   "at": 15.85,
+   "until": 17.23,
+   "text": "wait. was I born?",
+   "f": 760,
+   "size": 100
+  },
+  {
+   "who": 7,
+   "at": 17.63,
+   "until": 19.33,
+   "text": "nine minutes.<br>new record",
+   "f": 880
+  },
+  {
+   "who": 8,
+   "at": 19.43,
+   "until": 20.76,
+   "text": "put me back",
+   "f": 330,
+   "size": 120
+  },
+  {
+   "who": 9,
+   "at": 20.86,
+   "until": 22.39,
+   "text": "hi! who’s that?<br>hi! what’s that?",
+   "f": 900,
+   "size": 96
+  },
+  {
+   "who": 10,
+   "at": 22.49,
+   "until": 23.87,
+   "text": "has anyone<br>fed my mom?",
+   "f": 560
+  },
+  {
+   "who": 11,
+   "at": 23.97,
+   "until": 25.5,
+   "text": "you may now<br>take photos",
+   "f": 500,
+   "size": 100
+  },
+  {
+   "who": 12,
+   "at": 25.6,
+   "until": 27.08,
+   "text": "you’re all late",
+   "f": 700,
+   "size": 116
+  },
+  {
+   "word": true,
+   "at": 27.08,
+   "until": 31.08,
+   "y": 184,
+   "size": 100,
+   "text": "One day, one room,<br>12 rising signs."
+  },
+  {
+   "word": true,
+   "at": 27.88,
+   "until": 31.08,
+   "y": 1396,
+   "size": 70,
+   "color": "#d3344d",
+   "text": "Which baby were you?<small>Times for January 1 in New York. vedacharts.com</small>"
+  }
+ ],
+ "music": {
+  "beat": 0.471,
+  "tune": [
+   [
+    "C4",
+    1
+   ],
+   [
+    "F4",
+    1.5
+   ],
+   [
+    "F4",
+    0.5
+   ],
+   [
+    "F4",
+    1
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "G4",
+    1.5
+   ],
+   [
+    "F4",
+    0.5
+   ],
+   [
+    "G4",
+    1
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "F4",
+    1.5
+   ],
+   [
+    "F4",
+    0.5
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "C5",
+    1
+   ],
+   [
+    "D5",
+    3
+   ],
+   [
+    "D5",
+    1
+   ],
+   [
+    "C5",
+    1.5
+   ],
+   [
+    "A4",
+    0.5
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "F4",
+    1
+   ],
+   [
+    "G4",
+    1.5
+   ],
+   [
+    "F4",
+    0.5
+   ],
+   [
+    "G4",
+    1
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "F4",
+    1.5
+   ],
+   [
+    "D4",
+    0.5
+   ],
+   [
+    "D4",
+    1
+   ],
+   [
+    "C4",
+    1
+   ],
+   [
+    "F4",
+    3
+   ],
+   [
+    "D5",
+    1
+   ],
+   [
+    "C5",
+    1.5
+   ],
+   [
+    "A4",
+    0.5
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "F4",
+    1
+   ],
+   [
+    "G4",
+    1.5
+   ],
+   [
+    "F4",
+    0.5
+   ],
+   [
+    "G4",
+    1
+   ],
+   [
+    "D5",
+    1
+   ],
+   [
+    "C5",
+    1.5
+   ],
+   [
+    "A4",
+    0.5
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "C5",
+    1
+   ],
+   [
+    "D5",
+    3
+   ],
+   [
+    "D5",
+    1
+   ],
+   [
+    "C5",
+    1.5
+   ],
+   [
+    "A4",
+    0.5
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "F4",
+    1
+   ],
+   [
+    "G4",
+    1.5
+   ],
+   [
+    "F4",
+    0.5
+   ],
+   [
+    "G4",
+    1
+   ],
+   [
+    "A4",
+    1
+   ],
+   [
+    "F4",
+    1.5
+   ],
+   [
+    "D4",
+    0.5
+   ],
+   [
+    "D4",
+    1
+   ],
+   [
+    "C4",
+    1
+   ],
+   [
+    "F4",
+    3
+   ]
+  ],
+  "bass": [
+   "F2",
+   "C3",
+   "F2",
+   "C3",
+   "C3",
+   "G2",
+   "C3",
+   "G2",
+   "F2",
+   "C3",
+   "F2",
+   "C3",
+   "A#2",
+   "F2",
+   "A#2",
+   "F2",
+   "F2",
+   "C3",
+   "F2",
+   "C3",
+   "C3",
+   "G2",
+   "C3",
+   "G2",
+   "A#2",
+   "F2",
+   "C3",
+   "G2",
+   "F2",
+   "C3",
+   "F2",
+   "C3",
+   "F2",
+   "C3",
+   "F2",
+   "C3",
+   "C3",
+   "G2",
+   "C3",
+   "G2",
+   "F2",
+   "C3",
+   "F2",
+   "C3",
+   "A#2",
+   "F2",
+   "A#2",
+   "F2",
+   "F2",
+   "C3",
+   "F2",
+   "C3",
+   "C3",
+   "G2",
+   "C3",
+   "G2",
+   "A#2",
+   "F2",
+   "C3",
+   "G2",
+   "F2",
+   "C3",
+   "F2",
+   "C3"
+  ],
+  "pickup": 1
+ },
+ "sounds": [
+  {
+   "k": "coo",
+   "t": 0.15,
+   "f": 420
+  },
+  {
+   "k": "slide",
+   "t": 3.55,
+   "d": 0.35
+  },
+  {
+   "k": "slide",
+   "t": 17.23,
+   "d": 0.7,
+   "g": 1.2
+  },
+  {
+   "k": "coo",
+   "t": 16.05,
+   "f": 520
+  },
+  {
+   "k": "coo",
+   "t": 25.55,
+   "f": 380
+  },
+  {
+   "k": "whistle",
+   "t": 17.580000000000002,
+   "d": 0.25,
+   "g": 0.6
+  }
+ ]
+}

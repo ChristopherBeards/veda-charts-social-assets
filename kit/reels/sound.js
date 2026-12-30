@@ -23,6 +23,9 @@ function synth(wav,len,ev,bed){const sr=48000,n=Math.round(sr*len),L=new Float64
   if(e.k==='scratch'){const d=e.d||1;let lp=0,hp=0;put(e.t,d,x=>{lp+=.4*(rnd()-lp);hp+=.12*(lp-hp);return g*.3*(lp-hp)*Math.max(0,Math.sin(2*Math.PI*5*x))**2})}
   if(e.k==='thunder'){const d=e.d||2.6;let a=0,b=0;put(e.t,d,x=>{a+=.035*(rnd()-a);b+=.05*(a-b);return g*3.2*(b*(1+.7*Math.sin(x*13)*Math.sin(x*5))+.5*a*Math.exp(-9*x))*Math.exp(-1.5*x)*Math.min(1,x/.01)})}
   if(e.k==='rain'){const d=e.d||4;let a=0,b=0,c=0,h=0;put(e.t,d,x=>{const r=rnd();a+=.45*(r-a);b+=.05*(a-b);return g*.2*(a-b)*Math.min(1,x/.5)},-.3);put(e.t,d,x=>{const r=rnd();c+=.45*(r-c);h+=.05*(c-h);return g*.2*(c-h)*Math.min(1,x/.5)},.3)}
+  if(e.k==='toy'){put(e.t,.9,x=>g*.2*(Math.sin(2*Math.PI*e.f*x)*Math.exp(-5*x)+.5*Math.sin(2*Math.PI*e.f*3.01*x)*Math.exp(-13*x)+.25*Math.sin(2*Math.PI*e.f*6.2*x)*Math.exp(-30*x))*Math.min(1,x/.002),e.p||0)}
+  if(e.k==='burst'){let lp=0;put(e.t,1.3,x=>{const r=rnd();lp+=.09*(r-lp);return g*(1.5*lp*Math.exp(-9*x)+(x>.18&&Math.abs(rnd())>.985?.16*r*Math.exp(-2.6*x):0))},e.p||0)}
+  if(e.k==='coo'){const d=e.d||.45,f=e.f||430;let ph=0;put(e.t,d,x=>{ph+=f*(1+.28*Math.sin(Math.PI*x/d))/sr;return g*.16*(Math.sin(2*Math.PI*ph)+.45*Math.sin(4*Math.PI*ph)+.2*Math.sin(6*Math.PI*ph))*Math.sin(Math.PI*x/d)**.7},e.p||0)}
   if(e.k==='swell'){const d=e.d||4;for(const [m,a]of[[1,.2],[1.5,.12],[2,.1],[3,.04]])put(e.t,d,x=>g*a*Math.sin(2*Math.PI*e.f*m*x*(1+.0006*Math.sin(5*x)))*Math.sin(Math.PI*Math.min(1,x/d))**1.2)}
   if(e.k==='note'){put(e.t,3.2,x=>g*.2*(Math.sin(2*Math.PI*e.f*x)+.22*Math.sin(4*Math.PI*e.f*x)*Math.exp(-3*x))*Math.exp(-1.7*x)*Math.min(1,x/.03)*Math.min(1,(3.2-x)/.3),e.p||0)}
   if(e.k==='chime'){put(e.t,2.6,x=>g*.15*(Math.sin(2*Math.PI*e.f*x)+.35*Math.sin(2*Math.PI*e.f*2.76*x)*Math.exp(-4*x))*Math.exp(-2*x)*Math.min(1,x/.004),e.p||0)}}
