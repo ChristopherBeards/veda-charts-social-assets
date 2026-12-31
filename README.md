@@ -108,6 +108,10 @@ Pictures, for `what`: `aries` `taurus` `gemini` `cancer` `leo` `virgo` `libra` `
   - Sounds `moo` and `bleat` (`d`: seconds, `f`: pitch).
   - To keep a picture on screen while the words change, use one scene with `until` on the words. A new scene, even in the same colour, blinks.
 
+- Added 2027-01-01 (see `video/2027/01/2027-01-01-gemini-we-can-see-your-feet.json`), all optional:
+  - Art `costume` (`color`, `color2`): a bull costume with two people's bare feet under it. `walk: [[seconds, speed], ...]` moves the legs, `stretch: [[seconds, pixels], ...]` pulls the two halves apart.
+  - Art `stage` (`color`), `curtain` (`color`, `color2`) and `poster` (`top`, `pic`, `text`, `sub`, `color`, `ink`, `ink2`; `|` breaks a line in `sub`): a theatre and its posters. The word check leaves `stage` and `starfield` out.
+
 Plain discs and wheels look generic. Give the creatures the main part.
 
 ### sky
@@ -133,6 +137,11 @@ Plain discs and wheels look generic. Give the creatures the main part.
   - `flights`: planes crossing the sky, `[{from, to, a: [x, y], b: [x, y], w, climb}]`, in screen places.
   - `hero.at` also takes a planet's name, so the subject can be a planet that moves from month to month when the `cam` steps change `when`.
   - `noSun: true` hides the Sun while the clock runs from one date to another.
+- Added 2027-01-01 (see `video/2027/01/2027-01-01-another-new-year.json`), all optional:
+  - `ground: "garden"`: a back garden with a tree. `season`: `[[seconds, 0 to 1], ...]`, snow to spring flowers.
+  - `snowman`: `{x, y, h, wake}`, in a party hat, melts as `season` rises. `lamb`: `{at, x, y, w}` walks in and takes the hat. `party`: `[[seconds, x, y, colour], ...]`, bursts of confetti.
+  - `says`: speech bubbles, `[{at, to, x, y, text, tail}]`, at least 1.1 seconds each. The render checks that they stay clear of the words.
+  - A figure can have `bold` (draws it that many times). A label can have `size` and `left`.
 - `figures`: `name`, `at`, `to`, `strength`. `planets`: a list of names to draw. `noMoon`, `moonMin` (smallest size in pixels).
 - `labels`: `text`, `of` (anything `look` takes) or `x` and `y`, `dx`, `dy`, `at`, `to`.
 - `words`: `from`, `to`, `text`, `size`, `y`. `<small>` gives a smaller second line.

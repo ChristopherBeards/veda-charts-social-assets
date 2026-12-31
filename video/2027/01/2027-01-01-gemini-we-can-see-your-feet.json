@@ -1,0 +1,590 @@
+{
+ "look": "atlas",
+ "file": "2027-01-01-gemini-we-can-see-your-feet",
+ "tune": "b",
+ "beat": 0.17,
+ "scenes": [
+  {
+   "dur": 7.0,
+   "bg": "#ffb98a",
+   "enter": "none",
+   "ink": "#2b1a3f",
+   "words": [
+    {
+     "text": "Gemini,",
+     "size": 205,
+     "y": 222,
+     "until": 2.9
+    },
+    {
+     "text": "we can see<br>your feet.",
+     "size": 124,
+     "y": 430,
+     "until": 2.9
+    },
+    {
+     "text": "Both<br>of you.",
+     "size": 190,
+     "y": 222,
+     "at": 3.1,
+     "until": 4.7
+    },
+    {
+     "text": "Hi.",
+     "size": 240,
+     "y": 222,
+     "at": 5.3
+    }
+   ],
+   "art": [
+    {
+     "what": "stage",
+     "x": 540,
+     "y": 960,
+     "w": 1080,
+     "z": 0,
+     "at": 0,
+     "in": "none"
+    },
+    {
+     "what": "costume",
+     "x": 530,
+     "y": 1200,
+     "w": 950,
+     "z": 4,
+     "in": "none",
+     "move": "still",
+     "walk": [
+      [
+       0,
+       1
+      ],
+      [
+       2.9,
+       0
+      ]
+     ],
+     "path": [
+      [
+       0,
+       530,
+       1200
+      ],
+      [
+       4.7,
+       530,
+       1200
+      ],
+      [
+       5.15,
+       530,
+       -900
+      ]
+     ],
+     "until": 5.3
+    },
+    {
+     "what": "gemini",
+     "x": 540,
+     "y": 1170,
+     "w": 780,
+     "z": 3,
+     "at": 4.8,
+     "in": "none",
+     "move": "still"
+    },
+    {
+     "what": "curtain",
+     "x": -280,
+     "y": 900,
+     "w": 640,
+     "z": 7,
+     "at": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -280,
+       900
+      ]
+     ],
+     "in": "none"
+    },
+    {
+     "what": "curtain",
+     "x": 1360,
+     "y": 900,
+     "w": 640,
+     "z": 7,
+     "at": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1360,
+       900
+      ]
+     ],
+     "in": "none"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "moo",
+     "t": 0.25,
+     "d": 1.2,
+     "f": 170
+    },
+    {
+     "k": "slide",
+     "t": 4.75,
+     "d": 0.5,
+     "g": 1.6
+    },
+    {
+     "k": "tick",
+     "t": 0.2,
+     "g": 5
+    },
+    {
+     "k": "tick",
+     "t": 0.55,
+     "g": 5
+    },
+    {
+     "k": "tick",
+     "t": 0.8999999999999999,
+     "g": 5
+    },
+    {
+     "k": "tick",
+     "t": 1.2499999999999998,
+     "g": 5
+    },
+    {
+     "k": "tick",
+     "t": 1.5999999999999999,
+     "g": 5
+    },
+    {
+     "k": "tick",
+     "t": 1.95,
+     "g": 5
+    },
+    {
+     "k": "tick",
+     "t": 2.3,
+     "g": 5
+    },
+    {
+     "k": "tick",
+     "t": 2.65,
+     "g": 5
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": "#6a3fd0",
+   "enter": "right",
+   "ink": "#fff6e4",
+   "words": [
+    {
+     "text": "It suits you.",
+     "size": 128,
+     "y": 206,
+     "at": 0.1
+    },
+    {
+     "text": "You’re probably a",
+     "size": 92,
+     "y": 366,
+     "at": 1.2
+    },
+    {
+     "text": "Taurus.",
+     "size": 226,
+     "y": 462,
+     "at": 1.6,
+     "color": "#ffcf4a"
+    }
+   ],
+   "art": [
+    {
+     "what": "stage",
+     "x": 540,
+     "y": 960,
+     "w": 1080,
+     "z": 0,
+     "at": 0,
+     "in": "none",
+     "color": "#3b2085"
+    },
+    {
+     "what": "gemini",
+     "x": 540,
+     "y": 1170,
+     "w": 700,
+     "z": 3,
+     "at": 0,
+     "until": 1.05,
+     "in": "none"
+    },
+    {
+     "what": "costume",
+     "x": 530,
+     "y": 1200,
+     "w": 950,
+     "z": 4,
+     "in": "none",
+     "move": "still",
+     "at": 0.7,
+     "walk": [
+      [
+       0,
+       0
+      ],
+      [
+       1.9,
+       1.3
+      ]
+     ],
+     "path": [
+      [
+       0,
+       530,
+       -700
+      ],
+      [
+       0.7,
+       530,
+       -700
+      ],
+      [
+       1.15,
+       530,
+       1200
+      ]
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "k": "thud",
+     "t": 1.12,
+     "g": 1.6
+    },
+    {
+     "k": "moo",
+     "t": 1.9,
+     "d": 1.2,
+     "f": 170
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "bg": "#14224f",
+   "enter": "up",
+   "ink": "#fff6e4",
+   "words": [
+    {
+     "text": "Vedic charts follow the stars.",
+     "size": 104,
+     "y": 206,
+     "at": 0.2,
+     "until": 2.5
+    },
+    {
+     "text": "On May 21, the Sun is still at the bull’s show.",
+     "size": 86,
+     "y": 206,
+     "at": 2.6
+    }
+   ],
+   "art": [
+    {
+     "what": "starfield",
+     "x": 540,
+     "y": 1000,
+     "w": 1080,
+     "z": 0,
+     "at": 0,
+     "n": 130,
+     "seed": 5,
+     "in": "none"
+    },
+    {
+     "what": "poster",
+     "x": 290,
+     "y": 1130,
+     "w": 470,
+     "z": 2,
+     "tilt": -3,
+     "at": 0.3,
+     "pic": "taurus",
+     "top": "Now showing",
+     "text": "The Bull",
+     "sub": "Until|mid-June",
+     "color": "#ffd9a8"
+    },
+    {
+     "what": "poster",
+     "x": 795,
+     "y": 1160,
+     "w": 470,
+     "z": 2,
+     "tilt": 3,
+     "at": 0.6,
+     "pic": "gemini",
+     "top": "Coming soon",
+     "text": "The Twins",
+     "sub": "Opens|June 15",
+     "color": "#bfe8d8",
+     "ink2": "#5a2fc0"
+    },
+    {
+     "what": "sun",
+     "x": 290,
+     "y": 690,
+     "w": 230,
+     "z": 5,
+     "at": 1.2,
+     "move": "sway"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "chime",
+     "t": 1.3,
+     "f": 784
+    }
+   ]
+  },
+  {
+   "dur": 5.6,
+   "bg": "#ffc9de",
+   "enter": "left",
+   "ink": "#2b1a3f",
+   "words": [
+    {
+     "text": "Born May 21<br>to June 12?",
+     "size": 136,
+     "y": 210,
+     "at": 0.2
+    },
+    {
+     "text": "One of you is<br>the back half.",
+     "size": 104,
+     "y": 500,
+     "at": 1.5,
+     "color": "#6a2bbd"
+    }
+   ],
+   "art": [
+    {
+     "what": "stage",
+     "x": 540,
+     "y": 960,
+     "w": 1080,
+     "z": 0,
+     "at": 0,
+     "in": "none",
+     "color": "#c2577f"
+    },
+    {
+     "what": "costume",
+     "x": 530,
+     "y": 1210,
+     "w": 880,
+     "z": 4,
+     "in": "none",
+     "move": "still",
+     "at": 0.1,
+     "walk": [
+      [
+       0,
+       1
+      ],
+      [
+       4.1,
+       0
+      ]
+     ],
+     "stretch": [
+      [
+       0,
+       0
+      ],
+      [
+       1.6,
+       0
+      ],
+      [
+       3.9,
+       560
+      ],
+      [
+       4.05,
+       -40
+      ],
+      [
+       4.25,
+       60
+      ],
+      [
+       4.45,
+       0
+      ]
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "k": "slide",
+     "t": 1.7,
+     "d": 2.2,
+     "g": 1.8
+    },
+    {
+     "k": "pluck",
+     "t": 4.0,
+     "f": 98,
+     "g": 2.2
+    },
+    {
+     "k": "thud",
+     "t": 4.05,
+     "g": 1.5
+    },
+    {
+     "k": "moo",
+     "t": 4.4,
+     "d": 0.9,
+     "f": 180
+    }
+   ]
+  },
+  {
+   "dur": 4.1,
+   "bg": "#0f7a5a",
+   "enter": "down",
+   "ink": "#fff6e4",
+   "words": [
+    {
+     "text": "Tag a Gemini.<br>They’ll both answer.",
+     "size": 116,
+     "y": 214,
+     "at": 0.3,
+     "over": true
+    },
+    {
+     "text": "vedacharts.com",
+     "size": 62,
+     "y": 590,
+     "at": 1.2,
+     "style": "italic",
+     "over": true
+    }
+   ],
+   "art": [
+    {
+     "what": "curtain",
+     "x": 250,
+     "y": 900,
+     "w": 640,
+     "z": 1,
+     "at": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       250,
+       900
+      ]
+     ],
+     "in": "none"
+    },
+    {
+     "what": "curtain",
+     "x": 830,
+     "y": 900,
+     "w": 640,
+     "z": 1,
+     "at": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       830,
+       900
+      ]
+     ],
+     "in": "none"
+    },
+    {
+     "what": "gemini",
+     "x": 540,
+     "y": 1110,
+     "w": 850,
+     "z": 4,
+     "at": 0.4,
+     "move": "sway",
+     "in": "rise"
+    },
+    {
+     "what": "emoji",
+     "e": "🌹",
+     "x": 190,
+     "y": 1460,
+     "w": 150,
+     "z": 6,
+     "tilt": -40,
+     "at": 1.3,
+     "in": "drop"
+    },
+    {
+     "what": "emoji",
+     "e": "🌹",
+     "x": 880,
+     "y": 1430,
+     "w": 150,
+     "z": 6,
+     "tilt": 30,
+     "at": 1.6,
+     "in": "drop"
+    },
+    {
+     "what": "emoji",
+     "e": "🌹",
+     "x": 620,
+     "y": 1490,
+     "w": 150,
+     "z": 6,
+     "tilt": 80,
+     "at": 1.9,
+     "in": "drop"
+    },
+    {
+     "what": "emoji",
+     "e": "🌹",
+     "x": 400,
+     "y": 1500,
+     "w": 150,
+     "z": 6,
+     "tilt": 10,
+     "at": 2.2,
+     "in": "drop"
+    }
+   ],
+   "sounds": [
+    {
+     "k": "crowd",
+     "t": 0.6,
+     "d": 3.2,
+     "g": 1.6
+    }
+   ]
+  }
+ ]
+}
