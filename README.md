@@ -190,6 +190,16 @@ Places, distances and phases come from the Swiss Ephemeris, so the picture is ri
 - `grid`: `{at, of, bg, y, h}`, all the babies on one card. `fireworks`: `[[seconds, x, y, color, size], ...]`. `flash`: camera flashes, a list of seconds.
 - `music`: `{beat, pickup, tune: [[note, beats], ...], bass}`, on a toy piano. New sounds: `toy`, `burst` (a firework) and `coo` (a baby; `d`: seconds, `f`: pitch).
 
+### chat, supper (added 2027-01-02)
+
+`"look": "chat"` with `"supper": true` draws two flats, one above the other (`supper.html`; example: `video/2027/01/2027-01-02-cancer-dinners-getting-cold.json`). The crab downstairs has cooked for the Sun, who can't get away from the twins upstairs.
+
+- `len`, `lufs`, `colors`. `scenes`: `[{at, is, pan}]`, where `is` is `down`, `up` or `cut` (the whole building cut open, with the stairs). `pan` slides up through the floor.
+- `days`: `[[seconds, month, day], ...]`, the tear-off calendar. `food`: `[{e, x, y, w, at, r}]`, Twemoji codes that land on the table. `card`: the place card. `cold`: when the steam stops. `bangs`: when the broom hits the ceiling.
+- The Sun: `worry` (upstairs), `leave` and `arrive` (the stairs), `full` and `beg` (at the table). The crab's room lights up when it arrives.
+- `lines`: bubbles with `who` (`crab`, `twins`, `sun`), `x`, `y`, `tail`; or big words with `word: true`. `peek`: extra stills for the sheet.
+- `music`: `{beat, fast: [[seconds, 0 or 1], ...], notes, bass}`. `fast` adds a toy piano on top, for the party and the ending.
+
 ### Credits
 
 - Creatures: *Urania's Mirror* (1824), engraved by Sidney Hall, public domain.

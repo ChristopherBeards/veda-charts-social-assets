@@ -1,0 +1,405 @@
+{
+ "look": "chat",
+ "supper": true,
+ "file": "2027-01-02-cancer-dinners-getting-cold",
+ "len": 30.6,
+ "lufs": -17,
+ "colors": {
+  "wall": "#3f9d97",
+  "print": "#67bdb4",
+  "wood": "#2b7773",
+  "tile": "#d9573f",
+  "party": "#ffc32e",
+  "party2": "#ffad1f",
+  "rug": "#7b2f86",
+  "rug2": "#9a45a4",
+  "sofa": "#e2417c",
+  "sofa2": "#f0679a",
+  "night": "#1d1440",
+  "night2": "#140d30",
+  "brick": "#a63d2f",
+  "shaft": "#5b3a8c",
+  "ink": "#2a1330"
+ },
+ "scenes": [
+  {
+   "at": 0,
+   "is": "down"
+  },
+  {
+   "at": 9.3,
+   "is": "up",
+   "pan": true
+  },
+  {
+   "at": 16.2,
+   "is": "cut"
+  },
+  {
+   "at": 25.0,
+   "is": "down"
+  }
+ ],
+ "days": [
+  [
+   0,
+   "June",
+   "21"
+  ],
+  [
+   5.0,
+   "June",
+   "28"
+  ],
+  [
+   7.1,
+   "July",
+   "5"
+  ],
+  [
+   16.2,
+   "June",
+   "21"
+  ],
+  [
+   18.2,
+   "July",
+   "1"
+  ],
+  [
+   19.6,
+   "July",
+   "13"
+  ],
+  [
+   21.2,
+   "July",
+   "16"
+  ],
+  [
+   25.0,
+   "July",
+   "17"
+  ]
+ ],
+ "card": {
+  "x": 540,
+  "y": 1228,
+  "text": "the Sun"
+ },
+ "cold": 3.2,
+ "bangs": [
+  7.4,
+  7.95,
+  8.5
+ ],
+ "leave": 21.5,
+ "arrive": 24.1,
+ "full": 26.0,
+ "worry": 13.0,
+ "beg": 28.4,
+ "food": [
+  {
+   "e": "1f372",
+   "x": 250,
+   "y": 1240,
+   "w": 230,
+   "at": 0
+  },
+  {
+   "e": "1f35e",
+   "x": 955,
+   "y": 1240,
+   "w": 190,
+   "at": 0
+  },
+  {
+   "e": "1f957",
+   "x": 780,
+   "y": 1248,
+   "w": 160,
+   "at": 3.5
+  },
+  {
+   "e": "1f967",
+   "x": 100,
+   "y": 1100,
+   "w": 190,
+   "at": 5.2,
+   "r": -3
+  },
+  {
+   "e": "1f35d",
+   "x": 95,
+   "y": 1250,
+   "w": 170,
+   "at": 3.9
+  },
+  {
+   "e": "1f370",
+   "x": 108,
+   "y": 960,
+   "w": 140,
+   "at": 7.0,
+   "r": 4
+  },
+  {
+   "e": "1f35b",
+   "x": 660,
+   "y": 1250,
+   "w": 180,
+   "at": 28.45
+  },
+  {
+   "e": "1f9c1",
+   "x": 945,
+   "y": 1090,
+   "w": 140,
+   "at": 28.85,
+   "r": 5
+  },
+  {
+   "e": "1f95f",
+   "x": 800,
+   "y": 1262,
+   "w": 170,
+   "at": 29.25
+  }
+ ],
+ "lines": [
+  {
+   "word": true,
+   "at": 0,
+   "until": 3.3,
+   "y": 190,
+   "size": 136,
+   "text": "Cancer, dinner’s<br>getting cold."
+  },
+  {
+   "who": "crab",
+   "at": 3.4,
+   "until": 5.0,
+   "x": 620,
+   "y": 300,
+   "tail": 560,
+   "text": "he’s probably<br>parking"
+  },
+  {
+   "who": "crab",
+   "at": 5.1,
+   "until": 7.05,
+   "x": 620,
+   "y": 300,
+   "tail": 560,
+   "text": "I made a<br>backup pie"
+  },
+  {
+   "who": "crab",
+   "at": 7.3,
+   "until": 9.3,
+   "x": 560,
+   "y": 420,
+   "tail": 560,
+   "size": 92,
+   "text": "I’m not upset",
+   "f": 430
+  },
+  {
+   "word": true,
+   "at": 9.6,
+   "until": 12.0,
+   "y": 190,
+   "size": 122,
+   "color": "#2a1330",
+   "text": "The Sun is<br>still upstairs."
+  },
+  {
+   "who": "twins",
+   "at": 12.1,
+   "until": 16.2,
+   "x": 330,
+   "y": 220,
+   "tail": 300,
+   "text": "one more story",
+   "f": 700,
+   "size": 92
+  },
+  {
+   "who": "sun",
+   "at": 13.1,
+   "until": 16.2,
+   "x": 790,
+   "y": 700,
+   "tail": 820,
+   "text": "I really<br>should go",
+   "f": 480,
+   "size": 84
+  },
+  {
+   "who": "twins",
+   "at": 14.6,
+   "until": 16.2,
+   "x": 560,
+   "y": 400,
+   "tail": 420,
+   "text": "no, I’LL tell it",
+   "f": 760,
+   "size": 92
+  },
+  {
+   "word": true,
+   "at": 16.3,
+   "until": 21.1,
+   "y": 180,
+   "size": 80,
+   "text": "Born June 21 to July 13?<br>You’re probably a Gemini.<small>In a Vedic chart, the Sun is<br>still at the twins’ place.</small>"
+  },
+  {
+   "word": true,
+   "at": 21.2,
+   "until": 25.0,
+   "y": 180,
+   "size": 80,
+   "text": "The Sun gets downstairs<br>around July 16.<small>Born July 17 or later?<br>You’re still a Cancer.</small>"
+  },
+  {
+   "who": "sun",
+   "at": 25.2,
+   "until": 26.9,
+   "x": 800,
+   "y": 620,
+   "tail": 800,
+   "size": 80,
+   "text": "I already ate",
+   "f": 560
+  },
+  {
+   "who": "crab",
+   "at": 26.95,
+   "until": 28.2,
+   "x": 420,
+   "y": 390,
+   "tail": 400,
+   "text": "sit.",
+   "f": 300,
+   "size": 150
+  },
+  {
+   "word": true,
+   "at": 28.3,
+   "until": 30.6,
+   "y": 190,
+   "size": 86,
+   "text": "Tag a Cancer who’ll<br>send you home with pie.<small>vedacharts.com</small>"
+  }
+ ],
+ "peek": [
+  22.8,
+  24.5
+ ],
+ "music": {
+  "beat": 0.25,
+  "fast": [
+   [
+    0,
+    0
+   ],
+   [
+    9.2,
+    0
+   ],
+   [
+    9.3,
+    1
+   ],
+   [
+    16.2,
+    1
+   ],
+   [
+    16.3,
+    0
+   ],
+   [
+    24.0,
+    0
+   ],
+   [
+    24.1,
+    1
+   ],
+   [
+    31,
+    1
+   ]
+  ],
+  "notes": [
+   "E4",
+   null,
+   "G4",
+   "C5",
+   null,
+   "G4",
+   "E4",
+   null,
+   "F4",
+   null,
+   "A4",
+   "D5",
+   null,
+   "A4",
+   "F4",
+   null,
+   "D4",
+   null,
+   "G4",
+   "B4",
+   null,
+   "D5",
+   "B4",
+   null,
+   "C5",
+   "B4",
+   "A4",
+   "G4",
+   "E4",
+   null,
+   null,
+   null
+  ],
+  "bass": [
+   "C3",
+   null,
+   null,
+   null,
+   "G2",
+   null,
+   null,
+   null,
+   "D3",
+   null,
+   null,
+   null,
+   "A2",
+   null,
+   null,
+   null,
+   "G2",
+   null,
+   null,
+   null,
+   "D3",
+   null,
+   null,
+   null,
+   "C3",
+   null,
+   null,
+   null,
+   "G2",
+   null,
+   "B2",
+   null
+  ]
+ }
+}
