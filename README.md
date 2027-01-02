@@ -111,6 +111,12 @@ Pictures, for `what`: `aries` `taurus` `gemini` `cancer` `leo` `virgo` `libra` `
 - Added 2027-01-01 (see `video/2027/01/2027-01-01-gemini-we-can-see-your-feet.json`), all optional:
   - Art `costume` (`color`, `color2`): a bull costume with two people's bare feet under it. `walk: [[seconds, speed], ...]` moves the legs, `stretch: [[seconds, pixels], ...]` pulls the two halves apart.
   - Art `stage` (`color`), `curtain` (`color`, `color2`) and `poster` (`top`, `pic`, `text`, `sub`, `color`, `ink`, `ink2`; `|` breaks a line in `sub`): a theatre and its posters. The word check leaves `stage` and `starfield` out.
+- Added 2027-01-03 (see `video/2027/01/2027-01-03-sun-is-the-dad.json`), all optional:
+  - Art `dad`: an engraved Sun with glasses, a moustache, shorts and slippers. `arms` is `hips`, `reach`, `down` or `none`; `legs: false`, `shut: true` (eyes), `eye` (where it looks, in pixels), `color`, `color2`.
+  - Art `earth` (hat and scarf), `thermostat` (`turn: [[seconds, degrees], ...]`), `lamp` (`off: true`), `chair-back` and `chair` (put a figure between them), `kundli` (an empty North Indian chart) and `stripes` (`color`, `color2`: wallpaper and floor; left out of the word check).
+  - Art `bubble`: `text`, `size`, `tail` (percent from the left), `lean: "right"`.
+  - `grow: [[seconds, scale], ...]` on any art, and the moves `shiver` and `snooze`.
+  - Sounds `click`, `snore` (`d`) and `punch`.
 
 Plain discs and wheels look generic. Give the creatures the main part.
 
@@ -199,6 +205,15 @@ Places, distances and phases come from the Swiss Ephemeris, so the picture is ri
 - The Sun: `worry` (upstairs), `leave` and `arrive` (the stairs), `full` and `beg` (at the table). The crab's room lights up when it arrives.
 - `lines`: bubbles with `who` (`crab`, `twins`, `sun`), `x`, `y`, `tail`; or big words with `word: true`. `peek`: extra stills for the sheet.
 - `music`: `{beat, fast: [[seconds, 0 or 1], ...], notes, bass}`. `fast` adds a toy piano on top, for the party and the ending.
+
+### chat, the shift (added 2027-01-03)
+
+`"look": "chat"` with `"shift": true` draws the planets' staff room, with a window and a time clock (`shift.html`; example: `video/2027/01/2027-01-03-night-shift-or-day-shift.json`).
+
+- `len`, `lufs`, `colors`. `day`: `[[seconds, 0 to 1], ...]`, from night through dusk to noon. `clock`: `[[seconds, hour], ...]`; hours may run past 24. `cam`: `[[seconds, x, y, zoom], ...]`; keep y at 960 when the zoom is under 1.1, or the floor runs out. `punches`: when a card goes in the clock.
+- `actors`: any of `sun`, `moon`, `mars`, `mercury`, `jupiter`, `venus`, `saturn`, each with `x: [[seconds, x], ...]` (it walks when x changes), `side` (which hand holds things: 1, -1 or a list over time), `hold: [[seconds, Twemoji code, width], ...]`, `arm`, `mood`, `sleepy`, `fast`, `twitch`.
+- `props`: `[{e, x, y, w, at, to}]`, Twemoji that land in the room. `board`: `{at, to, bg}`, the day and night table.
+- `lines`, `music`, `peek`: as in supper.
 
 ### Credits
 
